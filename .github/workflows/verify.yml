@@ -1,0 +1,44 @@
+name: Verification
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: Install Lean and Rust
+        run: |
+          version=$(cut -d: -f2 lean-toolchain)
+          curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst" \
+            | tar --zstd -x -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-${version#v}-linux/bin" >> "$GITHUB_PATH"
+          rustup toolchain install 1.90.0 --profile minimal
+          rustup default 1.90.0
+      - name: Check out pinned sources and build Stateright-TL
+        run: make bootstrap
+      - name: Regenerate in memory, check proofs, run controls and replay traces
+        run: make bench
+      - name: Replay project declarations in the Lean kernel
+        run: make kernel
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verification-results
+          path: results/
+          if-no-files-found: warn

@@ -1,0 +1,10 @@
+name = "python-lean"
+version = "0.1.0"
+defaultTargets = ["PyLean", "heft"]
+
+[[lean_lib]]
+name = "PyLean"
+
+[[lean_exe]]
+name = "heft"
+root = "Main"

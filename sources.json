@@ -1,0 +1,11 @@
+{
+  "ANRGUSC/saga": "5b20e8d31aec029b0a4d785b8d55d49d9444ea13",
+  "ANRGUSC/stateright-frontends": "94417d7d7a6c2ba6d3488f12ac5584562983e4d9",
+  "siddhartha-gadgil/PastaLean": "cb7bae468344cf75178723e8fdf02c96ab4e3218",
+  "conao3/lean-leanfran": "6a3027e41fe2cdf86f70692b8a36e4648aff955a",
+  "sha256": {
+    "saga/schedulers/heft.py": "a9d5a4023e9229c27de387df33472d0f98c2a684ec228f5df709ab99f8676619",
+    "saga/schedulers/cpop.py": "6a8751a6db8b69cfbdbf693a93c7e8f5d7ca45fdfd671c68577f96c746cb28cf",
+    "saga/__init__.py": "0ec1bf09405d2e23e92a9a4fec8d89208b54d40dbdae711b3b5b50861308c82e"
+  }
+}
