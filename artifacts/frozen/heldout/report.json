@@ -1,0 +1,416 @@
+{
+  "metrics": {
+    "all_cases": 9,
+    "attempted": 64,
+    "authoring_tokens": null,
+    "cases": 112,
+    "certified": 11,
+    "generated_sha256": "e2af39bae13f879a4b8137bb58fa5ad4341eaaeae774e549be29151770aa8bb9",
+    "inference_tokens": 0,
+    "manual_edits_at_run": 0,
+    "matched": 61,
+    "rejected": {
+      "boolean sequence": 1,
+      "call factorial": 1,
+      "call log2": 1,
+      "call random.randint": 1,
+      "call round": 1,
+      "effectful helper": 1,
+      "expression Slice": 1,
+      "nested container": 1,
+      "statement Expr": 1,
+      "statement Try": 1,
+      "unresolved global PLANCK_CONSTANT_EVS": 1,
+      "unresolved global c": 2
+    },
+    "split": "heldout",
+    "total": 24
+  },
+  "rows": [
+    {
+      "cases": 5,
+      "certificate": false,
+      "file": "physics/relativistic_kinetic_energy.py",
+      "id": "p096",
+      "matched": 0,
+      "name": "relativistic_kinetic_energy",
+      "reason": "unresolved global c"
+    },
+    {
+      "cases": 4,
+      "certificate": false,
+      "file": "physics/horizontal_projectile_motion.py",
+      "id": "p097",
+      "matched": 0,
+      "name": "horizontal_distance",
+      "reason": "statement Expr"
+    },
+    {
+      "cases": 4,
+      "certificate": false,
+      "file": "maths/special_numbers/weird_number.py",
+      "id": "p098",
+      "matched": 0,
+      "name": "semi_perfect",
+      "reason": "effectful helper"
+    },
+    {
+      "cases": 4,
+      "certificate": false,
+      "file": "physics/mass_energy_equivalence.py",
+      "id": "p099",
+      "matched": 0,
+      "name": "mass_from_energy",
+      "reason": "unresolved global c"
+    },
+    {
+      "cases": 8,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Mod",
+        "Mult",
+        "NotEq",
+        "Return",
+        "While",
+        "len",
+        "list",
+        "range",
+        "sorted"
+      ],
+      "file": "dynamic_programming/largest_divisible_subset.py",
+      "id": "p100",
+      "matched": 8,
+      "name": "largest_divisible_subset"
+    },
+    {
+      "cases": 7,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "If",
+        "Lt",
+        "Return",
+        "Sub",
+        "While",
+        "len"
+      ],
+      "file": "maths/two_pointer.py",
+      "id": "p101",
+      "matched": 7,
+      "name": "two_pointer"
+    },
+    {
+      "cases": 8,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "BitAnd",
+        "Expr",
+        "If",
+        "Lt",
+        "Raise",
+        "Return",
+        "Sub",
+        "While"
+      ],
+      "file": "bit_manipulation/count_1s_brian_kernighan_method.py",
+      "id": "p102",
+      "matched": 8,
+      "name": "get_1s_count"
+    },
+    {
+      "cases": 5,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "If",
+        "Raise",
+        "Return",
+        "While",
+        "linked"
+      ],
+      "file": "maths/next_prime_number.py",
+      "id": "p103",
+      "matched": 5,
+      "name": "next_prime"
+    },
+    {
+      "cases": 8,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "If",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub"
+      ],
+      "file": "physics/doppler_frequency.py",
+      "id": "p104",
+      "matched": 8,
+      "name": "doppler_effect"
+    },
+    {
+      "cases": 6,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "If",
+        "RShift",
+        "Raise",
+        "Return",
+        "While"
+      ],
+      "file": "bit_manipulation/highest_set_bit.py",
+      "id": "p105",
+      "matched": 6,
+      "name": "get_highest_set_bit_position"
+    },
+    {
+      "cases": 2,
+      "certificate": false,
+      "file": "physics/photoelectric_effect.py",
+      "id": "p106",
+      "matched": 0,
+      "name": "maximum_kinetic_energy",
+      "reason": "unresolved global PLANCK_CONSTANT_EVS"
+    },
+    {
+      "cases": 2,
+      "certificate": false,
+      "file": "physics/newtons_second_law_of_motion.py",
+      "id": "p107",
+      "matched": 0,
+      "name": "newtons_second_law_of_motion",
+      "reason": "statement Try"
+    },
+    {
+      "cases": 6,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "AnnAssign",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "Gt",
+        "If",
+        "Lt",
+        "Mod",
+        "Mult",
+        "Return",
+        "While"
+      ],
+      "file": "maths/is_int_palindrome.py",
+      "id": "p108",
+      "matched": 6,
+      "name": "is_int_palindrome"
+    },
+    {
+      "cases": 1,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "If",
+        "Raise",
+        "Return",
+        "Sub"
+      ],
+      "file": "physics/lens_formulae.py",
+      "id": "p109",
+      "matched": 1,
+      "name": "focal_length_of_lens"
+    },
+    {
+      "cases": 3,
+      "certificate": false,
+      "file": "maths/solovay_strassen_primality_test.py",
+      "id": "p110",
+      "matched": 0,
+      "name": "solovay_strassen",
+      "reason": "call random.randint"
+    },
+    {
+      "cases": 7,
+      "certificate": true,
+      "faithful": false,
+      "features": [
+        "Expr",
+        "If",
+        "In",
+        "Raise",
+        "Return"
+      ],
+      "file": "boolean_algebra/multiplexer.py",
+      "id": "p111",
+      "matched": 6,
+      "name": "mux"
+    },
+    {
+      "cases": 3,
+      "certificate": true,
+      "faithful": false,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "Gt",
+        "GtE",
+        "If",
+        "Lt",
+        "LtE",
+        "Mult",
+        "Pow",
+        "Raise",
+        "Return"
+      ],
+      "file": "physics/relativistic_velocity_summation.py",
+      "id": "p112",
+      "matched": 1,
+      "name": "relativistic_velocity_summation"
+    },
+    {
+      "cases": 8,
+      "certificate": false,
+      "file": "bit_manipulation/binary_count_trailing_zeros.py",
+      "id": "p113",
+      "matched": 0,
+      "name": "binary_count_trailing_zeros",
+      "reason": "call log2"
+    },
+    {
+      "cases": 5,
+      "certificate": false,
+      "file": "maths/prime_sieve_eratosthenes.py",
+      "id": "p114",
+      "matched": 0,
+      "name": "prime_sieve_eratosthenes",
+      "reason": "boolean sequence"
+    },
+    {
+      "cases": 5,
+      "certificate": false,
+      "file": "searches/simple_binary_search.py",
+      "id": "p115",
+      "matched": 0,
+      "name": "binary_search",
+      "reason": "expression Slice"
+    },
+    {
+      "cases": 2,
+      "certificate": false,
+      "file": "conversions/molecular_chemistry.py",
+      "id": "p116",
+      "matched": 0,
+      "name": "moles_to_volume",
+      "reason": "call round"
+    },
+    {
+      "cases": 2,
+      "certificate": false,
+      "file": "sorts/radix_sort.py",
+      "id": "p117",
+      "matched": 0,
+      "name": "radix_sort",
+      "reason": "nested container"
+    },
+    {
+      "cases": 2,
+      "certificate": false,
+      "file": "maths/binomial_distribution.py",
+      "id": "p118",
+      "matched": 0,
+      "name": "binomial_distribution",
+      "reason": "call factorial"
+    },
+    {
+      "cases": 5,
+      "certificate": true,
+      "faithful": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "Lt",
+        "Return",
+        "Sub",
+        "linked",
+        "recursion"
+      ],
+      "file": "searches/ternary_search.py",
+      "id": "p119",
+      "matched": 5,
+      "name": "rec_ternary_search"
+    }
+  ],
+  "witnesses": [
+    {
+      "args": [
+        0,
+        1,
+        1.1
+      ],
+      "id": "p111",
+      "lean": "error TypeError|i0|i1|f4607632778762754458",
+      "python": "error ValueError|i0|i1|f4607632778762754458"
+    },
+    {
+      "args": [
+        200000000,
+        200000000
+      ],
+      "id": "p112",
+      "lean": "error !integer conversion|i200000000|i200000000",
+      "python": "f4733423627877239538|i200000000|i200000000"
+    },
+    {
+      "args": [
+        299792458,
+        100000000
+      ],
+      "id": "p112",
+      "lean": "error !integer conversion|i299792458|i100000000",
+      "python": "f4733809291562057728|i299792458|i100000000"
+    }
+  ]
+}
