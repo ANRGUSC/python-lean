@@ -113,4 +113,37 @@ theorem negative_target (a n : Int) (h : n < 0) (fuel : Nat) :
     result (target p053 fuel [.i a,.i n]) = .error "!recursion" := by
   rw [← p053_preserves, negative_power a n h]
 
+/-- Every nonnegative power succeeds if the depth covers all recursive calls. -/
+theorem power_value (a : Int) (n spare : Nat) :
+    result (source p053 (spare+n+1) [.i a,.i n]) = .ok (.i (a^n)) := by
+  induction n with
+  | zero =>
+    rw [Int.pow_zero]
+    rfl
+  | succ n ih =>
+    let f := source p053 (spare+n+1)
+    let t := powInit a (↑(n+1 : Nat))
+    change result {t with done := some (Py.cond (varE "exponent") (multiply f) (lit (.i 1)) t)} = _
+    rw [nonzero_step a (↑(n+1 : Nat)) (by omega)]
+    have next : invoke f [varE "base", op "Sub" (varE "exponent") (lit (.i 1))] t =
+        .ok (.i (a^n)) := by
+      change result (f [.i a, .i (↑(n+1 : Nat) - 1)]) = _
+      rw [show (↑(n+1 : Nat) - 1 : Int) = ↑n by omega]
+      exact ih
+    have m : multiply f t = .ok (.i (a * a^n)) := by
+      have readA : readE (varE "base") t = .ok (.i a) := rfl
+      have ok (g : E) (hg : g t = .ok (.i (a^n))) :
+          op "Mult" (varE "base") g t = .ok (.i (a * a^n)) := by
+        unfold op
+        rw [readA]
+        simp only [readE,hg]
+        rfl
+      exact ok _ next
+    rw [m, Int.pow_succ, Int.mul_comm (a^n) a]
+    rfl
+
+theorem compiled_power (a : Int) (n spare : Nat) :
+    result (target p053 (spare+n+1) [.i a,.i n]) = .ok (.i (a^n)) := by
+  rw [← p053_preserves, power_value]
+
 end PyLean.Apps

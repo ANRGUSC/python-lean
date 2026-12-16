@@ -38,6 +38,10 @@ jobs:
         run: make schedules
       - name: Regenerate all 120 outcomes and verify controls
         run: make corpus
+      - name: Validate dashboard data and JavaScript
+        run: |
+          python -m pythonlean.dashboard --check
+          node --check site/explore.js
       - name: Replay project declarations in the Lean kernel
         run: make kernel
       - uses: actions/upload-artifact@v4

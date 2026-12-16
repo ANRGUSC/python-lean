@@ -2,6 +2,18 @@
 
 A new routine needs a description of its Python behavior, a translation, a certificate relating the two and an independently stated property. The trusted part is smallest when both sides can be generated from audited, separately inspectable representations.
 
+## General command compiler
+
+After setup, run the following on a function that mutates a dictionary through an alias.
+
+```sh
+python -m pythonlean.compiler examples/effects.py post > /tmp/Post.lean
+echo '#eval IO.println (display (target extracted 8 [.fields false [("sbalance",5)], .i (-3)]))' >> /tmp/Post.lean
+lake env lean /tmp/Post.lean
+```
+
+The result includes `error ValueError` and a balance of 2. The function writes before raising. String keys carry an `s` prefix and integer keys carry an `i` prefix. The generated `extracted_preserves` theorem is quantified over every recursion depth. Choose a sufficient depth for your application theorem, or prove a result for every bound as in [negative power](../PyLean/Applications.lean). Check [the domain](framework.md) before interpreting any theorem as a statement about Python.
+
 ## A scalar example
 
 After [setup](../README.md#reproduce), save this function in `energy.py`.
@@ -35,7 +47,7 @@ Keep application theorems in a separate importing module for continued developme
 
 The frontend rejects other constructs including calls, defaults, imports, decorators, loops, indexing, division, floats and dynamic dispatch. Lean name conflicts and unsupported translation forms may also prevent compilation. Always run Lean on generated output. The input is a trusted local source file. Validation precedes loading function definitions for Leanfran inspection.
 
-## Stateful routines
+## Specialized adapters for stateful routines
 
 1. Pin files and review the exact slice. Declare an input snapshot, observable return, exceptions, post-state and assumptions about external operations. For HEFT see [Types](../PyLean/Types.lean) and [Schedule](../PyLean/Schedule.lean).
 2. Decode only supported constructs. Generate the source semantics and module-specific proof obligations. Reject unreviewed syntax. The [SAGA adapter](../pythonlean/generate.py) specializes a fixed control-flow pattern. Updating a digest alone does not validate a new revision.
@@ -52,4 +64,4 @@ The frontend rejects other constructs including calls, defaults, imports, decora
 | [PySem, Brunswic et al.](https://arxiv.org/pdf/2612.07467) | Sections 2–3 and Appendix A describe executable Python 3.13 semantics, result/state relations, exception preservation and equivalence of successive interpreters. The paper separates parser, CPython agreement and compiled floating-point assumptions. | Adopt the explicit observation and preservation pattern. This was a paper-level investigation. No PySem interpreter was linked or theorem imported. A future integration would need a pinned implementation, an encoding of the schedule heap, and specifications for imported Python packages. |
 | [Stateright Frontends](https://github.com/ANRGUSC/stateright-frontends/tree/94417d7d7a6c2ba6d3488f12ac5584562983e4d9) | The Python Model API, TL engine and replay protocol ran against real Python and the native Lean executable. | Keep bounded checks independent of the proof kernel. [Results and Nagini](experiment.md). |
 
-The Python frontends are pinned by revision in [sources.json](../sources.json). Their own Lean toolchains differ. Only their Python components are used here, and the generated Lean modules build together with the repository toolchain.
+The Python frontends are pinned by revision in [sources.json](../sources.json). Their own Lean toolchains differ. The polynomial path uses their Python components. The benchmark also elaborates Leanfran definitions with the pinned Py.lean runtime under this repository’s Lean toolchain.

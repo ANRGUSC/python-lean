@@ -56,3 +56,5 @@ open PyLean PyLean.Heft
 #print axioms Apps.p053_preserves
 #print axioms Apps.negative_power
 #print axioms Apps.negative_target
+#print axioms Apps.power_value
+#print axioms Apps.compiled_power

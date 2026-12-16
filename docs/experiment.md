@@ -2,6 +2,8 @@
 
 **Finding.** Existence of a feasible processor is insufficient in [SAGA 5b20e8d](https://github.com/ANRGUSC/saga/tree/5b20e8d31aec029b0a4d785b8d55d49d9444ea13). A task restricted to one of two idle processors fails before any assignment is committed. HEFT scans all processors and the availability helper raises on the forbidden one.
 
+For the PR comparison, additional schedulers and the 120-routine study see the [new results](benchmark.md). This page preserves the original experiment and original timings.
+
 ## Evidence levels
 
 | Level | What we established |

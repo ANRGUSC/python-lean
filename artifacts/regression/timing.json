@@ -1,0 +1,10 @@
+{
+  "dev": {
+    "peak_rss_mib": 963.4,
+    "seconds": 5.883
+  },
+  "heldout": {
+    "peak_rss_mib": 886.9,
+    "seconds": 1.867
+  }
+}

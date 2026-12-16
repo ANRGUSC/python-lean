@@ -1,0 +1,43 @@
+{
+  "system": [
+    "Linux",
+    "x86_64"
+  ],
+  "python": "3.13.18",
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "measurement": "One run. Process tree RSS sampled every 10 ms. Shared pages may count more than once.",
+  "stages": {
+    "validate_generation": {
+      "seconds": 0.396,
+      "peak_rss_mib": 34.4
+    },
+    "lean_proofs": {
+      "seconds": 6.202,
+      "peak_rss_mib": 3111.3
+    },
+    "lean_executable_incremental": {
+      "seconds": 2.991,
+      "peak_rss_mib": 1024.3
+    },
+    "audit": {
+      "seconds": 0.734,
+      "peak_rss_mib": 858.9
+    },
+    "tests": {
+      "seconds": 5.282,
+      "peak_rss_mib": 915.1
+    },
+    "bounded": {
+      "seconds": 6.238,
+      "peak_rss_mib": 183.6
+    },
+    "replay": {
+      "seconds": 0.562,
+      "peak_rss_mib": 109.2
+    },
+    "nagini_argmin": {
+      "seconds": 19.158,
+      "peak_rss_mib": 920.4
+    }
+  }
+}
