@@ -162,6 +162,9 @@ theorem query_preserves (now : Nat) (p : Row) : Python.query now p = query now p
 theorem decision_preserves (i : Input) : Python.decision i = run i :=
   lower_decision Python.query query_preserves i
 
+def decisionCertificate : Certificate Input Observation :=
+  ⟨Python.decision, run, decision_preserves⟩
+
 end PyLean.Heft
 """
     )

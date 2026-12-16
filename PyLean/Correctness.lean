@@ -33,9 +33,8 @@ theorem target_optimal (i : Input) (valid : Valid i) (allowed : Unrestricted i) 
 
 /-- Transport the application theorem through the generated validation proof. -/
 theorem source_optimal (i : Input) (valid : Valid i) (allowed : Unrestricted i) :
-    Optimal i (Python.decision i) := by
-  rw [decision_preserves]
-  exact target_optimal i valid allowed
+    Optimal i (Python.decision i) :=
+  decisionCertificate.transfer Optimal i (target_optimal i valid allowed)
 
 /-- A forbidden processor anywhere aborts the scan, even after a finite bid. -/
 theorem rejects (now : Nat) (rows : List Row) (blocked : ¬ ∀ p ∈ rows, p.allowed = true) :
@@ -85,11 +84,26 @@ theorem refutation :
     ¬ ∀ i, Valid i → HasFeasible i → Optimal i (Python.decision i) :=
   fun h => counterexample.2.2 (h witness counterexample.1 counterexample.2.1)
 
--- The same proof pattern applies to independent, generated scalar translations.
+end PyLean.Heft
+
+namespace PyLean.Pure
+
+theorem finish_spec (start duration : Int) :
+    finishSource.eval [start, duration] - start = duration := by
+  rw [finish_preserves]
+  change start + duration - start = _
+  omega
+
 theorem slack_spec (deadline start duration : Int) :
-    0 ≤ Pure.slackSource.eval [deadline, start, duration] ↔ start + duration ≤ deadline := by
-  rw [Pure.slack_preserves]
+    0 ≤ slackSource.eval [deadline, start, duration] ↔ start + duration ≤ deadline := by
+  rw [slack_preserves]
   change 0 ≤ deadline - (start + duration) ↔ _
   omega
 
-end PyLean.Heft
+theorem distance_spec (x y : Int) :
+    0 ≤ square_distanceSource.eval [x, y] := by
+  rw [square_distance_preserves]
+  change 0 ≤ (x - y) * (x - y)
+  simpa [Int.pow_succ] using Int.sq_nonneg (x - y)
+
+end PyLean.Pure

@@ -6,6 +6,18 @@ The index environment is populated by the generator after checking all bindings.
 
 namespace PyLean
 
+/-- A translation certificate is about observations, including any state
+one wants the application theorem to constrain. -/
+structure Certificate (I O : Type) where
+  source : I → O
+  target : I → O
+  preserves : ∀ i, source i = target i
+
+theorem Certificate.transfer {I O : Type} (c : Certificate I O)
+    (spec : I → O → Prop) (i : I) (h : spec i (c.target i)) : spec i (c.source i) := by
+  rw [c.preserves]
+  exact h
+
 inductive Expr where
   | arg (index : Nat)
   | lit (value : Int)

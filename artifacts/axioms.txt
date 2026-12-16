@@ -1,7 +1,10 @@
 'PyLean.Pure.finish_preserves' depends on axioms: [propext]
 'PyLean.Pure.slack_preserves' depends on axioms: [propext]
 'PyLean.Pure.square_distance_preserves' depends on axioms: [propext]
-'PyLean.Heft.slack_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PyLean.Pure.finish_spec' depends on axioms: [propext, Quot.sound]
+'PyLean.Pure.slack_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PyLean.Pure.distance_spec' depends on axioms: [propext]
+'PyLean.Certificate.transfer' does not depend on any axioms
 'PyLean.Scan.compile' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PyLean.Scan.minimum' depends on axioms: [propext, Quot.sound]
 'PyLean.Heft.start_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -20,6 +20,8 @@ def audit():
     if not lines or len(lines) != Path("Audit.lean").read_text().count("#print axioms"):
         raise SystemExit(text)
     for line in lines:
+        if re.fullmatch(r"'[^']+' does not depend on any axioms", line):
+            continue
         match = re.fullmatch(r"'[^']+' depends on axioms: \[([^\]]*)\]", line)
         if not match or set(match[1].split(", ")) - ALLOWED:
             raise SystemExit(f"Unexpected axiom report: {line}")

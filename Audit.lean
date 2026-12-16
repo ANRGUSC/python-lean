@@ -5,7 +5,10 @@ open PyLean PyLean.Heft
 #print axioms Pure.finish_preserves
 #print axioms Pure.slack_preserves
 #print axioms Pure.square_distance_preserves
-#print axioms slack_spec
+#print axioms Pure.finish_spec
+#print axioms Pure.slack_spec
+#print axioms Pure.distance_spec
+#print axioms Certificate.transfer
 #print axioms Scan.compile
 #print axioms Scan.minimum
 #print axioms start_preserves
