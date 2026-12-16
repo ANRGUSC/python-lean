@@ -64,3 +64,13 @@ heldout:
 
 controls:
 	python -m pythonlean.experiment controls
+
+.PHONY: corpus full
+corpus: development heldout controls
+	python -m pythonlean.regression
+
+full:
+	$(MAKE) bench
+	$(MAKE) schedules
+	$(MAKE) corpus
+	$(MAKE) kernel

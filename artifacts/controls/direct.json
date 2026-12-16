@@ -1,0 +1,12 @@
+{
+  "application_theorems": 3,
+  "authoring_tokens": null,
+  "development": [
+    "p036",
+    "p052",
+    "p056"
+  ],
+  "integer_cases": 13,
+  "matched": 13,
+  "preservation_proofs": 0
+}

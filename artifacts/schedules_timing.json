@@ -1,0 +1,10 @@
+{
+  "machine": "x86_64",
+  "python": "3.13.18",
+  "stages": {
+    "schedules": {
+      "peak_rss_mib": 946.8,
+      "seconds": 14.993
+    }
+  }
+}

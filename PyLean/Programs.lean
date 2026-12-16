@@ -10,6 +10,11 @@ def p036 : Fn := routine ["position"] (fun _ =>
 theorem p036_preserves (depth : Nat) : source p036 depth = target p036 depth :=
   link p036 depth
 
+def p053 : Fn := routine ["base", "exponent"] (fun recur =>
+  (seq [(seq []), (ret (cond (varE "exponent") (op "Mult" (varE "base") (invoke recur [(varE "base"), (op "Sub" (varE "exponent") (lit (.i (1))))])) (lit (.i (1)))))]))
+theorem p053_preserves (depth : Nat) : source p053 depth = target p053 depth :=
+  link p053 depth
+
 def p056 : Fn := routine ["num"] (fun _ =>
   (seq [(seq []), (branch (op "Lt" (varE "num") (lit (.i (0)))) (seq [(ret (call "neg" [(lit (.i (1)))]))]) (seq [])), (ret (cond (varE "num") (lit (.i (1))) (lit (.i (0)))))]))
 theorem p056_preserves (depth : Nat) : source p056 depth = target p056 depth :=

@@ -65,6 +65,43 @@ class CompilerTests(unittest.TestCase):
             actual = dict(s.split(" ", 1) for s in out.splitlines() if s.startswith("@"))
             self.assertEqual(expected, actual)
 
+    def test_integer_division_rounding(self):
+        import random
+
+        rng = random.Random(1729)
+        source = "def ratio_test(x,y): return x/y"
+        m = ast.parse(source)
+        pairs = [
+            [0, -1],
+            [1, 0],
+            [1, 2**1075],
+            [3, 2**1075],
+            [5, 2**1075],
+            [2**1024, 1],
+            [2**53 + 1, 1],
+            [2**53 + 3, 1],
+            [1, -(2**1076)],
+            [2**1024 - 2**970 - 1, 1],
+            [2**1024 - 2**970, 1],
+        ]
+        for _ in range(60):
+            pairs.append(
+                [rng.choice([-1, 1]) * rng.getrandbits(rng.randrange(1, 1200)) for _ in range(2)]
+            )
+
+        def div(x, y):
+            return x / y
+
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "Division.lean"
+            p.write_text(
+                HEADER + Compiler(m, m.body[0]).generate("rat") + evaluations("rat", pairs)
+            )
+            out = lean(p)
+            actual = dict(s.split(" ", 1) for s in out.splitlines() if s.startswith("@"))
+            for j, args in enumerate(pairs):
+                self.assertEqual(python_call(div, args), actual[f"@rat.{j}"])
+
     def test_recursion_and_fuel(self):
         source = """def f(x):
     while x > 0:

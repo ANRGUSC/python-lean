@@ -262,12 +262,14 @@ class Compiler:
         require(
             not g.ifs and not g.is_async and isinstance(g.target, ast.Name), "filtered generator"
         )
-        items = self.expr(g.iter)
+        tuple_iter = isinstance(g.iter, ast.Tuple)
+        items = ls(map(self.expr, g.iter.elts)) if tuple_iter else self.expr(g.iter)
         names = self.names
         self.names = names | {g.target.id}
         value = self.expr(n.elt)
         self.names = names
-        return f"(comprehension {q(mode)} {q(g.target.id)} {items} {value})"
+        fold = "tupleFold" if tuple_iter else "comprehension"
+        return f"({fold} {q(mode)} {q(g.target.id)} {items} {value})"
 
     def put(self, target, value):
         e = self.expr

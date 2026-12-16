@@ -10,7 +10,7 @@ from .patch import fetch
 def programs():
     yield HEADER + "\nnamespace PyLean.Apps\n"
     for r, _path, m, f in corpus("dev"):
-        if r["id"] in {"p036", "p056"}:
+        if r["id"] in {"p036", "p053", "p056"}:
             yield Compiler(m, f).generate(r["id"])
     m = ast.parse(fetch("saga/__init__.py"))
     yield Compiler(m, select(m, "_finish_time")).generate("finish75")

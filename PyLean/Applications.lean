@@ -75,4 +75,42 @@ theorem exception_keeps_write :
     resolve s (.ref 0) = .fields false [("sbalance",2)] := by
   exact ⟨rfl,rfl⟩
 
+
+private def powInit (a n : Int) := enter ["base","exponent"] [.i a,.i n]
+private def multiply (recFn : List V → S) : E :=
+  op "Mult" (varE "base") (invoke recFn [varE "base", op "Sub" (varE "exponent") (lit (.i 1))])
+
+private theorem nonzero_step (a n : Int) (h : n ≠ 0) (recFn : List V → S) :
+    Py.cond (varE "exponent") (multiply recFn) (lit (.i 1)) (powInit a n) =
+    multiply recFn (powInit a n) := by
+  have readN : readE (varE "exponent") (powInit a n) = .ok (.i n) := rfl
+  simp [Py.cond, readN, truth, h, Except.bind, Bind.bind]
+
+theorem negative_power (a n : Int) (h : n < 0) (fuel : Nat) :
+    result (source p053 fuel [.i a,.i n]) = .error "!recursion" := by
+  induction fuel generalizing n with
+  | zero => rfl
+  | succ k ih =>
+    let f := source p053 k
+    let t := powInit a n
+    change result {t with done := some (Py.cond (varE "exponent") (multiply f) (lit (.i 1)) (powInit a n))} = _
+    rw [nonzero_step a n (by omega)]
+    have next : invoke f [varE "base", op "Sub" (varE "exponent") (lit (.i 1))] (powInit a n)
+        = .error "!recursion" := ih (n-1) (by omega)
+    have m : multiply f (powInit a n) = .error "!recursion" := by
+      have readA : readE (varE "base") (powInit a n) = .ok (.i a) := rfl
+      have err (g : E) (hg : g (powInit a n) = .error "!recursion") :
+          op "Mult" (varE "base") g (powInit a n) = .error "!recursion" := by
+        unfold op
+        rw [readA]
+        simp only [readE,hg]
+        rfl
+      exact err _ next
+    rw [m]
+    rfl
+
+theorem negative_target (a n : Int) (h : n < 0) (fuel : Nat) :
+    result (target p053 fuel [.i a,.i n]) = .error "!recursion" := by
+  rw [← p053_preserves, negative_power a n h]
+
 end PyLean.Apps

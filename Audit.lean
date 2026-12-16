@@ -51,3 +51,8 @@ open PyLean PyLean.Heft
 #print axioms Apps.signum_range
 #print axioms Apps.alias_record
 #print axioms Apps.exception_keeps_write
+#print axioms Py.nearest
+#print axioms Machine.invariant
+#print axioms Apps.p053_preserves
+#print axioms Apps.negative_power
+#print axioms Apps.negative_target

@@ -48,6 +48,15 @@ theorem correctness (c : Cmd σ) (k : σ → σ) (s : σ) :
     have h : compile a id = eval a := funext (ha id)
     simp [compile, h, fold_iterate, eval]
 
+/-- A local invariant is also an invariant of the compiled iteration. -/
+theorem invariant (body : Cmd σ) (I : σ → Prop)
+    (step : ∀ s, I s → I (eval body s)) (s : σ) (h : I s) (n : Nat) :
+    I (compile (.rep n body) id s) := by
+  rw [correctness, id, eval]
+  induction n generalizing s with
+  | zero => exact h
+  | succ n ih => exact ih _ (step s h)
+
 /-- A module body may depend on a recursively linked environment. -/
 structure Module (ι ο : Type) where
   init : ι → σ

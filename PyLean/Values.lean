@@ -19,11 +19,46 @@ def asInt : V → Except String Int
   | .b p => .ok (if p then 1 else 0)
   | _ => .error "TypeError"
 
+def bump (q r d : Nat) : Bool :=
+  decide (r+r > d) || (r+r == d && q%2 == 1)
+
+theorem nearest (q r d : Nat) (valid : r < d) :
+    (if bump q r d then d-r else r) ≤
+    (if bump q r d then r else d-r) ∧
+    (r+r = d → (if bump q r d then q+1 else q)%2 = 0) := by
+  by_cases h : bump q r d = true
+  · simp [h]
+    simp [bump] at h
+    omega
+  · simp [h]
+    simp [bump] at h
+    omega
+
+/-- Binary64 conversion of a rational. Keep both operands exact through the
+    final rounding, including ties to even, signed zero and subnormals. -/
+def ratio (a b : Int) : Except String Float := do
+  if b == 0 then throw "ZeroDivisionError"
+  let sign : Nat := if decide (a < 0) != decide (b < 0) then 2^63 else 0
+  let n := a.natAbs
+  let d := b.natAbs
+  if n == 0 then return Float.ofBits sign.toUInt64
+  let k : Int := ↑n.log2 - ↑d.log2
+  let e := if (n <<< (-k).toNat) < (d <<< k.toNat) then k-1 else k
+  if e > 1023 then throw "OverflowError"
+  let shift := 52 - max e (-1022)
+  let x := n <<< shift.toNat
+  let y := d <<< (-shift).toNat
+  let q := x / y
+  let rounded := if bump q (x%y) y then q+1 else q
+  let mag := ((e+1022).toNat <<< 52) + rounded
+  if mag ≥ (2047 <<< 52) then throw "OverflowError"
+  return Float.ofBits (sign+mag).toUInt64
+
 def asFloat : V → Except String Float
   | .f x => .ok x
   | v => do
     let i ← asInt v
-    if i.natAbs > 2^53 then throw "!integer conversion"
+    if i.natAbs > 2^53 then return ← ratio i 1
     return i.toFloat
 
 def truth : V → Bool
@@ -100,9 +135,15 @@ def floatOp (op : String) (a b : Float) : R := do
   | _ => throw "!float operator"
 
 def binary (op : String) (x y : V) : R := do
+  if op == "Div" && kind x != "float" && kind y != "float" then
+    return .f (← ratio (← asInt x) (← asInt y))
   if op == "In" || op == "NotIn" then
     match y with
-    | .vec xs => return .b (xs.contains (← asInt x) == (op == "In"))
+    | .vec xs =>
+      if let .f z := x then
+        if xs.any (fun i => i.natAbs > 2^53) then throw "!comparison"
+        return .b (xs.any (fun i => i.toFloat == z) == (op == "In"))
+      return .b (xs.contains (← asInt x) == (op == "In"))
     | .fields false xs =>
       let k ← match x with
         | .str s => pure ("s" ++ s)

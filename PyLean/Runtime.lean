@@ -85,6 +85,16 @@ def comprehension (mode x : String) (items value : E) : E := fun s => do
   | "sum" => xs.foldlM (fun acc v => do binary "Add" acc (← item v)) (.i 0)
   | _ => return .vec (← xs.mapM (fun v => do asInt (← item v)))
 
+/-- A tuple evaluates all elements before starting a lazy generator. -/
+def tupleFold (mode x : String) (items : List E) (value : E) : E := fun s => do
+  let xs ← items.mapM (readE · s)
+  let item := fun v => readE value (store s x v)
+  match mode with
+  | "all" => return .b (← xs.allM (fun v => do return truth (← item v)))
+  | "any" => return .b (← xs.anyM (fun v => do return truth (← item v)))
+  | "sum" => xs.foldlM (fun acc v => do binary "Add" acc (← item v)) (.i 0)
+  | _ => return .vec (← xs.mapM (fun v => do asInt (← item v)))
+
 def active (s : S) := s.done.isNone
 def step (f : S → S) : C := .step fun s => if active s then f s else s
 def seq (xs : List C) := xs.foldr Cmd.seq (.step id)
