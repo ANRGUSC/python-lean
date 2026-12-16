@@ -7,5 +7,18 @@
     "saga/schedulers/heft.py": "a9d5a4023e9229c27de387df33472d0f98c2a684ec228f5df709ab99f8676619",
     "saga/schedulers/cpop.py": "6a8751a6db8b69cfbdbf693a93c7e8f5d7ca45fdfd671c68577f96c746cb28cf",
     "saga/__init__.py": "0ec1bf09405d2e23e92a9a4fec8d89208b54d40dbdae711b3b5b50861308c82e"
+  },
+  "ANRGUSC/property-scout": "ab75148e733707f9dd5325bf62017e5e6bd5c243",
+  "TheAlgorithms/Python": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
+  "pr75": {
+    "revision": "e48e9aef4064147afcd5777f4fd99821eca8a434",
+    "sha256": {
+      "saga/__init__.py": "6d571f9c9b9e12ae29a09fffa42f86a9babba8e0fa7a15794055a17f32f79316",
+      "saga/schedulers/cpop.py": "6a8751a6db8b69cfbdbf693a93c7e8f5d7ca45fdfd671c68577f96c746cb28cf",
+      "saga/schedulers/etf.py": "4de86af0333cc01d899231646b390f0b3139dac03ce9210d7555d8fbd304ae8e",
+      "saga/schedulers/fastest_node.py": "0cc16ce1f562edf0b85a86ff9a28fc016b1d01cc0f241d4c85b52032496d6c03",
+      "saga/schedulers/heft.py": "dd0e6a0ae3b930c7291ba12e220f96925b50f744fd261b42288455d493ff047f",
+      "saga/schedulers/peft.py": "5928d2ce5ff9f56bd7d7a134bd4d80a52ece2d6987e591905d34844f08f5536e"
+    }
   }
 }

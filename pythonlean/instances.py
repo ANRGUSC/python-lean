@@ -5,7 +5,7 @@ from itertools import combinations, product
 import re
 import warnings
 
-from .sources import check_source
+from .sources import PATCHED, check_source
 
 check_source()
 
@@ -131,7 +131,7 @@ def python_run(c):
             choice = dict(node=int(t.node), start=t.start, stop=t.end)
     except ConstraintViolation as err:
         exc = type(err).__name__
-        offender = int(re.search(r"cannot run on node (\d+)", str(err))[1])
+        offender = None if PATCHED else int(re.search(r"cannot run on node (\d+)", str(err))[1])
     except StopIteration:
         exc = "StopIteration"
     timeline = [

@@ -13,6 +13,7 @@ import sys
 import stateright as sr
 
 from . import ROOT
+from .sources import PATCHED
 from .instances import Case, HeftScheduler, ROUNDING, Schedule, cases, oracle, python_run
 
 
@@ -26,9 +27,12 @@ def save(path, data):
 
 
 @contextmanager
-def lean_process():
+def lean_process(mode=None):
     with subprocess.Popen(
-        [ROOT / ".lake/build/bin/heft"], stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True
+        [ROOT / ".lake/build/bin/heft", *([mode] if mode else ["pr75"] if PATCHED else [])],
+        stdin=subprocess.PIPE,
+        stdout=subprocess.PIPE,
+        text=True,
     ) as proc:
 
         def run(inp):
@@ -121,7 +125,21 @@ PROPERTIES.update(
 )
 
 
-def explore(domain, lean, out, expected_failures):
+def eligible_failure(r):
+    i = r["input"]
+    if i["already"] or any(p["allowed"] for p in i["rows"]):
+        return True
+    return r["python"]["exception"] == "ConstraintViolation" and r["python"]["schedule"] == [
+        dict(node=p["node"], tasks=p["busy"]) for p in i["rows"]
+    ]
+
+
+if PATCHED:
+    del PROPERTIES["first_forbidden_aborts"]
+    PROPERTIES["no_eligible_aborts"] = eligible_failure
+
+
+def explore(domain, lean, out, expected_failures, collect=None):
     groups = {}
     for c in domain:
         groups.setdefault(len(c.speeds), []).append(c)
@@ -165,6 +183,8 @@ def explore(domain, lean, out, expected_failures):
 
     counts = Counter()
     for rec in results.values():
+        if collect is not None:
+            collect.append(rec)
         inp, py = rec["input"], rec["python"]
         counts[py["exception"] or ("skip" if inp["already"] else "commit")] += 1
         counts["ties_on_success"] += int(rec["tie"] and py["choice"] is not None)

@@ -24,3 +24,12 @@ open PyLean PyLean.Heft
 #print axioms exact_boundary
 #print axioms counterexample
 #print axioms refutation
+#print axioms Patched.exact_progress
+#print axioms Patched.bid_eq
+#print axioms Patched.equivalent
+#print axioms Patched.target_minimum
+#print axioms Patched.source_minimum
+#print axioms Patched.no_candidate
+#print axioms Patched.regression_fixed
+#print axioms Selector.preserves
+#print axioms Selector.minimum

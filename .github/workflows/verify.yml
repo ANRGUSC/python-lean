@@ -34,6 +34,8 @@ jobs:
         run: make bootstrap
       - name: Regenerate in memory, check proofs, run controls and replay traces
         run: make bench
+      - name: Check both HEFT revisions, Property Scout guards, ETF and PEFT
+        run: make schedules
       - name: Replay project declarations in the Lean kernel
         run: make kernel
       - uses: actions/upload-artifact@v4

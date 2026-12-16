@@ -185,8 +185,11 @@ def main():
     source, model = extract(
         (SAGA / "saga/schedulers/heft.py").read_text(), (SAGA / "saga/__init__.py").read_text()
     )
+    from .patch import patched
+
     for name, code in [
         ("Source", source),
+        ("PatchSource", patched(ir)),
         ("Generated", model),
         ("Pure", pure.generate(ROOT / "examples/arithmetic.py")),
     ]:

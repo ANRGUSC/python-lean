@@ -42,3 +42,15 @@ nagini:
 bench:
 	python -m pythonlean.bench
 	cmp results/summary.json artifacts/summary.json
+
+.PHONY: schedules
+schedules:
+	python -m pythonlean.discover
+	SAGA_REVISION=pr75 python -m pythonlean.discover
+	SAGA_REVISION=pr75 python -m pythonlean.selectors
+	@for d in base pr75; do \
+		cmp results/$$d/report.json artifacts/$$d/report.json && \
+		cmp results/$$d/Discovered.lean artifacts/$$d/Discovered.lean && \
+		cmp results/$$d/rounding/choice.json artifacts/$$d/rounding.json || exit 1; \
+	done
+	cmp results/selectors.json artifacts/selectors.json
