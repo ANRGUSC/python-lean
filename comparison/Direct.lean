@@ -10,7 +10,7 @@ def triangular (n : Int) : Except String Int :=
 theorem triangular_step (n : Nat) :
     triangular (n+1 : Nat) = .ok ((n : Int)*(n+1)/2 + n+1) := by
   simp [triangular, Int.add_mul, Int.mul_add]
-  rw [if_neg (by omega)]
+  rw [ite_eq_right (by omega)]
   congr 1
   omega
 

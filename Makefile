@@ -54,3 +54,13 @@ schedules:
 		cmp results/$$d/rounding/choice.json artifacts/$$d/rounding.json || exit 1; \
 	done
 	cmp results/selectors.json artifacts/selectors.json
+
+.PHONY: development heldout controls
+development:
+	python -m pythonlean.experiment dev
+
+heldout:
+	python -m pythonlean.experiment heldout
+
+controls:
+	python -m pythonlean.experiment controls
