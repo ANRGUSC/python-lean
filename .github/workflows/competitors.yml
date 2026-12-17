@@ -1,0 +1,93 @@
+name: Independent translators and Nagini
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/competitors.yml
+      - pythonlean/compet_audit.py
+
+permissions:
+  contents: read
+
+jobs:
+  comparison:
+    strategy:
+      fail-fast: false
+      matrix:
+        method: [pasta, leanfran, nagini, py2lean]
+    runs-on: ubuntu-24.04
+    timeout-minutes: ${{ matrix.method == 'py2lean' && 300 || 35 }}
+    env:
+      METHOD: ${{ matrix.method }}
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-java@v4
+        if: matrix.method == 'nagini'
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Resolve source pins and run harness regression tests
+        run: |
+          mkdir -p results/competitors
+          sha256sum -c artifacts/competitors/frozen.sha256
+          python -m pip install -r requirements.txt
+          python -m pythonlean.compet_setup
+          python -m unittest discover -s tests -p test_competitors.py
+      - name: Install the selected Lean toolchain
+        if: matrix.method == 'py2lean' || matrix.method == 'leanfran'
+        run: |
+          if [ "$METHOD" = py2lean ]; then cd .deps/PastaLean; fi
+          version=$(cut -d: -f2 lean-toolchain)
+          url="https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst"
+          curl -fsSL --retry 3 "$url" | tar --zstd -x -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-${version#v}-linux/bin" >> "$GITHUB_PATH"
+      - name: Build the complete PastaLean backend and runtime
+        if: matrix.method == 'py2lean'
+        working-directory: .deps/PastaLean
+        run: |
+          set -o pipefail
+          { lean --version && lake exe cache get && lake build; } 2>&1 | tee "$GITHUB_WORKSPACE/results/competitors/build.log"
+          test -x .lake/build/bin/py2lean
+      - name: Run each frozen split and retain individual failures
+        shell: bash
+        run: |
+          set -o pipefail
+          status=0
+          groups=(dev eval humaneval)
+          if [ "$METHOD" = nagini ]; then groups+=(contracts gcd); fi
+          for group in "${groups[@]}"; do
+            if [ "$METHOD" = nagini ]; then
+              cmd=(python -m pythonlean.compet_contracts nagini "$group")
+            else
+              cmd=(python -m pythonlean.competitors "$group" --method "$METHOD")
+            fi
+            "${cmd[@]}" 2>&1 | tee "results/competitors/$METHOD-$group.log" || status=1
+          done
+          exit "$status"
+      - name: Require reports with all planned subjects
+        run: |
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          method = os.environ["METHOD"]
+          sizes = ({"dev": 12, "eval": 12, "humaneval": 3, "contracts": 4, "gcd": 1}
+                   if method == "nagini" else {"dev": 800, "eval": 200, "humaneval": 164})
+          for split, size in sizes.items():
+              data = json.loads(Path(f"results/competitors/{method}-{split}.json").read_text())
+              counts = data["counts"]
+              print(split, counts)
+              assert len({r["id"] for r in data["rows"]}) == size == sum(counts.values())
+              assert not counts.get("unavailable") and counts.get("tool error", 0) < size
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.method }}-records
+          path: results/competitors
+          if-no-files-found: error

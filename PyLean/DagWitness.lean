@@ -39,6 +39,13 @@ theorem feasible : Safe graph alternative := by
 theorem covers (x : Nat) : x ∈ alternative.map Job.name ↔ x ∈ graph.tasks := by
   simp [alternative, graph, or_comm, or_left_comm, or_assoc]
 
+theorem priority : order graph = [0, 2, 1, 3] := by
+  change ([0, 1] ++ [2, 3]).mergeSort
+    (fun a b => decide (scores graph graph.tasks b ≤ scores graph graph.tasks a)) = _
+  rw [List.mergeSort_append _ _ (by decide) (by decide),
+    List.mergeSort_pair, List.mergeSort_pair]
+  simp [scores, graph, work]
+
 set_option maxHeartbeats 1000000 in
 theorem counterexample :
     Complete graph [] (execute Patched.source graph []) ∧
@@ -48,9 +55,9 @@ theorem counterexample :
     makespan (execute Patched.source graph []).ledger = 10 ∧
     makespan (execute Python.decision graph []).ledger = 10 := by
   refine ⟨from_empty graph input_valid, feasible, covers, rfl, ?_, ?_⟩
-  · rw [patched_preserves]
+  · rw [patched_preserves, execute, priority]
     decide +kernel
-  · rw [original_preserves]
+  · rw [original_preserves, execute, priority]
     decide +kernel
 
 end PyLean.Heft.Whole.Diamond

@@ -5,10 +5,20 @@ the parser on its exact source string in the kernel, with no host AST premise. -
 namespace PyLean.Text
 abbrev Tokens := List String
 
+-- Read the actual byte sequence. No abstract UTF-8 decoder enters a reduction.
+-- All callers of chars operate on ASCII, checked once at entry to parse.
+private def chars (s : String) : List Char :=
+  s.toByteArray.data.toList.map fun b => Char.ofNat b.toNat
+
+private def linesOf : List Char → List Char → List String
+  | [], acc => [String.ofList acc.reverse]
+  | '\n' :: xs, acc => String.ofList acc.reverse :: linesOf xs []
+  | c :: xs, acc => linesOf xs (c :: acc)
+
 private def nameChar (c : Char) := c.isAlphanum || c == '_'
 
 private def ident (x : String) : Bool :=
-  (x.toList.head?.any Char.isAlpha) && x.toList.all nameChar &&
+  ((chars x).head?.any Char.isAlpha) && (chars x).all nameChar &&
   !["False","None","True","and","as","assert","async","await","break","class","continue",
     "def","del","elif","else","except","finally","for","from","global","if","import","in",
     "is","lambda","nonlocal","not","or","pass","raise","return","try","while","with",
@@ -25,10 +35,10 @@ private def lex : Nat → List Char → Option Tokens
       let w := String.ofList (c :: xs.takeWhile nameChar)
       return w :: (← lex k (xs.dropWhile nameChar))
     else
-      guard ("()+-*,%:<>".toList.contains c)
-      return String.singleton c :: (← lex k xs)
+      guard ((chars "()+-*,%:<>").contains c)
+      return String.ofList [c] :: (← lex k xs)
 
-private def tokens (s : String) := lex (s.length + 1) s.toList
+private def tokens (s : String) := lex ((chars s).length + 1) (chars s)
 
 private def parameters : Tokens → Option (List String)
   | [x,":",ty,")","->","int",":"] => do
@@ -50,8 +60,10 @@ private def bin : String → Option (Bin × Nat)
   | _ => none
 
 private def decimal (s : String) : Option Nat := do
-  guard (decide (s.length ≤ 640) && (s == "0" || !(s.startsWith "0")))
-  s.toNat?
+  let digits := chars s
+  guard (!digits.isEmpty && decide (digits.length ≤ 640) && digits.all Char.isDigit)
+  guard (s == "0" || digits.head? != some '0')
+  return digits.foldl (fun n c => n*10+(c.toNat - 48)) 0
 
 mutual
   private def expr (names : List String) : Nat → Nat → Tokens → Option (Term × Tokens)
@@ -89,12 +101,12 @@ private def ret (args : List String) (line : String) : Option Term := do
   return .choose .nonzero c t e
 
 private def indent (n : Nat) (s : String) : Option String := do
-  let blanks := s.toList.takeWhile (· == ' ')
+  let blanks := (chars s).takeWhile (· == ' ')
   guard (blanks.length == n)
-  return String.ofList (s.toList.drop n)
+  return String.ofList ((chars s).drop n)
 
 private def inLiteral (s : String) : Bool :=
-  s.toList.all fun c => c != '"' && c != '\\' && c != '\x00' && c != '\r'
+  (chars s).all fun c => c != '"' && c != '\\' && c != '\x00' && c != '\r'
 
 private def doc : List String → Option (List String)
   | [] => none
@@ -102,10 +114,12 @@ private def doc : List String → Option (List String)
   | x :: xs => do guard (inLiteral x); doc xs
 
 private def raiseOrReturn (args : List String) (line : String) : Option Term := do
-  let opener := "raise ValueError(\""
-  if line.startsWith opener then
-    guard (line.endsWith "\")" && decide (line.length ≥ opener.length + 2))
-    guard (inLiteral (((line.drop opener.length).dropEnd 2).toString))
+  let opener := chars "raise ValueError(\""
+  let text := chars line
+  if text.take opener.length == opener then
+    let rest := (text.drop opener.length).reverse
+    guard (rest.take 2 == [')','"'])
+    guard (inLiteral (String.ofList (rest.drop 2)))
     return .valueError
   ret args line
 
@@ -119,7 +133,8 @@ private def suite (args : List String) : List String → Option Term
   | _ => none
 
 def parse (source : String) : Option Definition := do
-  let head :: tail := source.splitOn "\n" | none
+  guard (source.toByteArray.data.toList.all fun b => b.toNat < 128)
+  let head :: tail := linesOf (chars source) [] | none
   let "def" :: id :: "(" :: xs ← tokens (← indent 0 head) | none
   guard (ident id)
   let args ← parameters xs

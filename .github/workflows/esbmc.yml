@@ -1,0 +1,57 @@
+name: ESBMC 8.9 independent checks
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/esbmc.yml
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Resolve the source pins and panel dependencies
+        run: |
+          sha256sum -c artifacts/competitors/frozen.sha256
+          python -m pip install -r requirements.txt
+          python -m pythonlean.compet_setup
+      - name: Check and extract the official ESBMC 8.9 executable
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl --retry 3 -fsSL https://github.com/esbmc/esbmc/releases/download/v8.9/esbmc-linux.zip -o esbmc.zip
+          echo '883c96da91183c53225a1b8d063e9351f8e7049c6add30d2eb6dbfe13add90c3  esbmc.zip' | sha256sum -c -
+          unzip -p esbmc.zip release/bin/esbmc > esbmc
+          echo '6207f6462ba081245d54c539dbf1b428da430edd8b88c8f090328c2822912594  esbmc' | sha256sum -c -
+          chmod 755 esbmc
+          ./esbmc --version
+          echo "$RUNNER_TEMP" >> "$GITHUB_PATH"
+      - name: Run the GCD positive control and paired samples
+        run: |
+          for group in gcd dev eval humaneval; do
+            python -m pythonlean.compet_contracts esbmc "$group"
+          done
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          for split, count in {"gcd": 1, "dev": 12, "eval": 12, "humaneval": 3}.items():
+              report = json.loads(Path(f"results/competitors/esbmc-{split}.json").read_text())
+              assert len(report["rows"]) == count and "unavailable" not in report["counts"]
+              if split == "gcd":
+                  assert report["counts"] == {"bounded failure": 1}
+                  assert "ZeroDivisionError" in report["rows"][0]["property"]
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: esbmc-8.9-records
+          path: results/competitors/esbmc-*.json
+          if-no-files-found: error

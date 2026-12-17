@@ -38,6 +38,10 @@ def compareMixed (op : String) (x : Float) (i : Int) (swap : Bool) : R := do
 def extendedBinary (name : String) (x y : V) : R := do
   if ["Eq","NotEq","Lt","Gt","LtE","GtE"].contains name then
     match x,y with
+    | .fields false a,.fields false b =>
+      if name != "Eq" && name != "NotEq" then throw "TypeError"
+      let same := a.length == b.length && a.all (fun p => b.lookup p.1 == some p.2)
+      return .b (if name == "Eq" then same else !same)
     | .i i,.f b => return ← compareMixed name b i true
     | .f b,.i i => return ← compareMixed name b i false
     | .str s,.str t =>
@@ -80,6 +84,8 @@ def cut (len : Nat) (a b c : V) : Except String (List Nat) := do
 
 def extra (name : String) (args : List V) : R := do
   match name,args with
+  | "pos",[.f x] => return .f x
+  | "pos",[x] => return .i (← asInt x)
   | "slice",[.vec xs,a,b,c] => return .vec ((← cut xs.length a b c).map (fun j => xs[j]!))
   | "slice",[.str t,a,b,c] =>
     let xs := t.toList
@@ -164,7 +170,7 @@ def iterE (mode x : String) (items pred value : E) : E := fun s => do
 /-- Exception handlers preserve the heap and clear only matching exceptions. -/
 def catchE (tags : List String) (handler : C) : C :=
   .branch (fun s => match s.done with
-    | some (.error e) => !e.startsWith "!" && (tags.contains e || tags.contains "Exception")
+    | some (.error e) => e.toList.head? != some '!' && (tags.contains e || tags.contains "Exception")
     | _ => false) (.seq (.step (fun s => {s with done := none})) handler) (.step id)
 
 def resetCtrl (tag : String) : C := .step fun s => match s.done with
@@ -189,6 +195,14 @@ def preserveRef (f : List V → S) (xs : List E) : E := fun s => do
     if let some pair := (t.inputs.zip args).find? (fun p => p.1 == retVal) then
       return pair.2
   return resolve t retVal
+
+/-- Name augmentation mutates a list in place, preserving every alias. -/
+def augment (x name : String) (rhs : E) (helper : Bool) : C := step fun s =>
+  match varE x s, binE name (varE x) rhs s with
+  | .ok (.ref a),.ok (.vec ys) =>
+    if helper then stop s "!effectful helper" else write s a (.vec ys)
+  | _,.ok v => bindVar s x v
+  | _,.error e => stop s e
 
 def unpackE (ks : List String) (rhs : E) : C := step fun s =>
   match readE rhs s with
@@ -232,7 +246,8 @@ theorem caught_write (s : S) (a : Nat) (v : V) :
     let t := stop (write s a v) "ValueError"
     let u := eval (catchE ["ValueError"] (seq [])) t
     resolve u (.ref a) = v ∧ u.done = none := by
-  exact ⟨read_after_write s a v,rfl⟩
+  simp [catchE, seq, eval, stop, resolve, write]
+  <;> decide
 
 def encode (v : V) : String := match v with
   | .str x => "s" ++ toString (x.toList.map Char.toNat)
