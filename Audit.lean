@@ -119,3 +119,4 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Py.integer_round_correct
 #print axioms PyLean.Py.round_nan
 #print axioms PyLean.Py.round_infinity
+#print axioms PyLean.Py.round_finite

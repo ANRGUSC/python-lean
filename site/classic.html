@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore the proof boundary for Python programs translated to Lean 4, including the original and corrected HEFT scheduler.">
+<title>Python–Lean · Verification results</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="data.js"></script>
+<script defer src="explore.js"></script>
+</head>
+<body>
+<header><nav><a href="#home" class="logo"><span aria-hidden="true">∀</span> Python–Lean</a><div><a href="#scheduler">HEFT</a><a href="#corpus">Routines</a><a href="#methods">Methods</a></div><a class="code" href="https://github.com/ANRGUSC/python-lean">GitHub ↗</a></nav></header>
+<main id="home">
+<section class="hero">
+<div class="kicker"><i></i> ANRG · University of Southern California</div>
+<h1>What does the<br>proof cover?</h1>
+<p>Follow 120 Python routines from source to Lean 4. Inspect the compiler certificates, replay differences with CPython and see where the mathematical guarantees end.</p>
+<div class="actions"><a class="primary" href="#corpus">Explore routines ↓</a><a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/framework.md">Read the semantics ↗</a></div>
+<div class="herofig"><div class="kicker">Frozen evaluation</div>
+<svg viewBox="0 0 330 130" role="img" aria-label="One cell per routine. 74 have certificates and match every call, 3 have discrepancies, 43 are unsupported." id="grid"></svg>
+<div class="legend"><span><b>74</b> agreed on all attempted calls</span><span><b>3</b> had a difference</span><span><b>43</b> were rejected</span></div></div>
+</section>
+
+<section class="evidence">
+<article><div class="kicker">01 · Closed proofs</div><strong>77 / 120</strong><p>Lean checks that compiling the modeled commands preserves their full state for every recursion fuel. The Python frontend remains trusted.</p><a href="https://github.com/ANRGUSC/python-lean/blob/main/PyLean/Compiler.lean">Compiler theorem ↗</a></article>
+<article><div class="kicker">02 · Bounded checks</div><strong>373 / 377</strong><p>Observed calls that agreed on the first evaluation. The other 195 frozen calls belong to unsupported routines. The same calls are available for regression testing.</p><a href="#corpus">See all results ↓</a></article>
+<article><div class="kicker">03 · Conditional proofs</div><strong>HEFT</strong><p>The corrected model picks a minimum among eligible processors under explicit timing and schedule assumptions. The original fails on two idle processors.</p><a href="#scheduler">Replay the decision ↓</a></article>
+</section>
+
+<section id="scheduler">
+<div class="kicker">Case study / SAGA</div>
+<h2>One task. Two idle processors.</h2>
+<p class="intro">Only processor 0 may run the job. It needs one tick. Both implementations see the eligible processor first. The choice is provisional until the loop finishes.</p>
+<div class="dark">
+<div class="track"><div class="spread"><h3>Decision trace</h3><div class="switch" id="rev"><button aria-pressed="true">Original</button><button aria-pressed="false">PR #75</button></div></div>
+<div class="axis"><span>Time</span><span>0</span><span>1</span><span>2</span></div>
+<div class="lane"><span>CPU 0</span><div id="booking">Tentative</div></div>
+<div class="lane"><span>CPU 1</span><div>Forbidden</div></div>
+<p id="outcome" aria-live="polite"></p>
+</div>
+<div class="counts"><div class="kicker">Of 5,684 feasible inputs</div><strong id="violations"></strong><span>failed minimum selection</span><div class="bar"><i id="portion"></i></div><p id="finding"></p><a id="theorem">Inspect the proof ↗</a></div>
+</div>
+<div class="notes"><p><b>Exact time.</b> On 6,736 cases per revision, choice, exception and schedule matched the corresponding Lean model. The corrected version commits on all feasible cases. Another 1,080 cases exercise ETF and PEFT selection.</p>
+<p><b>At 2⁵³.</b> A one-tick addition rounds away. The original moves the start back a tick. The patch keeps the start and advances to the next float, two ticks later. Exact arithmetic gives a third answer. <a href="https://github.com/ANRGUSC/python-lean/blob/main/artifacts/pr75/rounding.json">Trace ↗</a></p></div>
+</section>
+
+<section id="corpus">
+<div class="kicker">Benchmark / TheAlgorithms Python</div>
+<div class="spread"><h2>Routine explorer</h2><div class="switch" id="run"><button aria-pressed="true">Frozen</button><button aria-pressed="false">After fixes</button></div></div>
+<p class="intro" id="runNote"></p>
+<div id="splits"></div>
+<div class="toolbar">
+<input type="search" id="query" aria-label="Find routines" placeholder="Search name, path or ID">
+<select id="split" aria-label="Choose split"><option value="">All splits</option><option value="dev">Development</option><option value="heldout">Held out</option></select>
+<select id="status" aria-label="Filter outcomes"><option value="">All outcomes</option><option>Agreement</option><option>Difference</option><option>Rejected</option></select>
+<button class="reset" id="reset">Reset</button>
+</div>
+<div class="tablewrap"><table><thead><tr><th>Routine ↗</th><th>Split</th><th>Certificate</th><th>Calls matched</th><th>Evidence</th></tr></thead><tbody id="routines"></tbody></table></div>
+<div class="spread pager"><span id="total" aria-live="polite"></span><div><button id="back">← Previous</button><button id="more">Next →</button></div></div>
+</section>
+
+<section id="methods">
+<div class="kicker">Methods / Interpretation</div>
+<h2>Different checks answer different questions.</h2>
+<div class="notes"><div><h3>Translation controls</h3><p>PastaLean produced JSON for 120 routines. We did not run its full backend. Leanfran emitted 10 definitions that elaborated, with 39 of 43 typed calls agreeing. Four integer returns became floats.</p></div>
+<div><h3>Proof controls</h3><p>Nagini verified 2 of 10 unannotated bodies. The annotated minimum kernel passed separately. Direct LLM transcription yielded three application proofs on a selected integer subset and no source-preservation certificates.</p></div></div>
+<details><summary>Timing and memory</summary><p>Linux x86-64, CPython 3.13.18, Lean 4.36.0. Single runs with process-tree RSS sampled every 10 ms. Shared pages can be counted twice. Offline replay uses zero inference tokens. Authoring tokens were unavailable.</p>
+<table><thead><tr><th>Stage</th><th>Wall time</th><th>Peak RSS</th></tr></thead><tbody id="timing"></tbody></table></details>
+<details><summary>What still requires trust?</summary><p>The parser, AST elaboration, scheduler projections and primitive library contracts form the main boundary. The compiler proof covers explicit states, exceptions and budget exhaustion. It does not validate arbitrary CPython behavior, native floating-point operations, dynamic dispatch or whole DAG scheduling.</p>
+<a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/framework.md">Scope and reproduction ↗</a></details>
+</section>
+</main><footer><div>ANRG USC · Python–Lean</div><a href="https://github.com/ANRGUSC/python-lean/tree/main/artifacts">Downloadable evidence ↗</a></footer>
+</body></html>

@@ -37,6 +37,19 @@ theorem integer_round_correct (x : Float) (n : Int) (d : Nat)
       omega
     · omega
 
+/-- No nonzero-denominator precondition is needed from a finite caller. -/
+theorem round_finite (x : Float) (nan : x.isNaN = false) (inf : x.isInf = false) :
+    ∃ (n : Int) (d : Nat) (z : Int), dyadic x = .ok (n,d) ∧ 0 < d ∧
+      integerRound "round" x = .ok (.i z) ∧ NearestEven n d z := by
+  have decoded : ∃ (n : Int) (d : Nat), dyadic x = .ok (n,d) ∧ 0 < d := by
+    unfold dyadic
+    simp only [nan, inf, Bool.false_eq_true, ite_false]
+    refine ⟨_, _, rfl, ?_⟩
+    exact Nat.pow_pos (by decide)
+  obtain ⟨n,d,hn,hd⟩ := decoded
+  obtain ⟨z,hz,h⟩ := integer_round_correct x n d hn hd
+  exact ⟨n,d,z,hn,hd,hz,h⟩
+
 theorem round_nan (x : Float) (bad : x.isNaN = true) :
     integerRound "round" x = .error "ValueError" := by
   unfold integerRound dyadic

@@ -8,6 +8,29 @@ Python–Lean takes an existing Python function, expresses its behavior as a sta
 
 **What is trusted?** Lean checks the translation from the elaborated command language to executable functions. The Python parser, elaborator and primitive contracts must still be reviewed. A successful certificate alone says nothing about whether the original algorithm solves the right problem.
 
+## Results on new programs
+
+[Research paper](paper/Python-Lean-Transfer.pdf) · [LaTeX source](paper/Python-Lean-Transfer.tex) · [Program explorer](https://anrgusc.github.io/python-lean/) · [Reproducibility guide](docs/transfer.md) · [Comparison protocols](docs/competitors.md)
+
+We froze 1,000 public functions from four projects before optimization. The wider compiler checked **25 of 200** held-out command translations. **18 of 200** matched every available probe. No held-out production library routine received a certificate. The principal barriers are Python binding, dynamic containers, decorators and missing library semantics. We have no evidence for a 95% coverage claim or an overall lead over the alternatives.
+
+| Population | Earlier certificates | Extended certificates | Extended routines matching all probes | Matched / executed / available calls |
+|---|---:|---:|---:|---:|
+| Development, 800 | 64 | 100 | 68 | 330 / 340 / 1,262 |
+| Held out, 200 | 17 | 25 | 18 | 103 / 113 / 316 |
+| HumanEval canonical solutions, 164 | 49 | 69 | 59 | 391 / 407 / 1,007 |
+
+* [Source strings](docs/text.md) now enter a restricted Lean parser, an independently defined integer interpreter and the command compiler. Five successful parse witnesses include two exact Python algorithm definitions. The general compiler still trusts its frontend.
+* [Synthesis](docs/synth.md) uses Property Scout, Stateright and Z3. Lean checked all eight learned contracts in two selected families. A wrong XOR coefficient failed. A separate [halving proof](PyLean/SynthPower.lean) derives an explicit recursion budget.
+* [Pydantic](PyLean/NameContracts.lean) supplies two real name predicates. The Lean model proves disjointness on arbitrary strings. A separate replay covers 682 calls. [Rounding](PyLean/Rounding.lean) proves a half-unit error bound and even ties against a decoded binary rational.
+* [Baselines](docs/competitors.md) include Leanfran, PastaLean, Nagini, ESBMC and a [separate agent](docs/independent.md). Unmatched endpoints and scopes are labeled. [Raw evidence](artifacts/transfer/) includes every rejection and disagreement.
+
+## HEFT on whole graphs
+
+For a well-formed finite graph, positive durations and rank weights, exact time and a safe initial ledger, Lean proves the [original scheduler model](docs/whole.md) succeeds exactly when **every unplaced task may use every processor**. The [PR #75](https://github.com/ANRGUSC/saga/pull/75) model requires at least one eligible processor per task. It preserves earlier assignments, respects transfer delays and nonoverlap, and chooses a minimum feasible finish time at each new placement. The graph adapter and normalization to integer costs remain trusted.
+
+In [1,094 paired graph executions per revision](docs/dags.md), Python and Lean agreed on final schedules or failure prefixes. The original finished 157 of 938 feasible graphs and the patch finished all 938. A [closed Lean witness](PyLean/DagWitness.lean) gives both revisions a makespan of 10 despite a feasible plan of 8. Across 39 scheduler classes there are 4,056 additional bounded Python calls. Five other policy models agreed with Python on 390 executions. [A two-task trace](artifacts/dags/lookahead.json) records a depth-one scheduler choosing the candidate with forecast 4 when 2 was available.
+
 ## The first bug and the fix
 
 One job can run on CPU 0 and would finish at time 1. CPU 1 is forbidden. [Original HEFT](https://github.com/ANRGUSC/saga/tree/5b20e8d31aec029b0a4d785b8d55d49d9444ea13) queries both, raises and leaves the job unassigned. [SAGA PR #75](https://github.com/ANRGUSC/saga/pull/75) filters first and preserves the chosen start.
@@ -19,9 +42,9 @@ One job can run on CPU 0 and would finish at time 1. CPU 1 is forbidden. [Origin
 | Bounded CPython vs Lean | 6,736 cases, no discrepancies on exact ticks | 6,736 cases, no discrepancies on exact ticks |
 | Feasible but failed | 4,634 of 5,684 | 0 of 5,684 |
 
-The result covers one fresh task, distinct processors, well-formed bookings, positive durations, stable inputs and exact natural-number time. The [arithmetic counterexample](artifacts/pr75/rounding.json) at 2⁵³ survives as a model boundary. This work makes no claim of global makespan optimality. [Property discovery](pythonlean/discover.py) also tests weaker guards. [ETF and PEFT](PyLean/Selectors.lean) reuse the selection theorem on their own scores.
+This one-step result covers one fresh task, distinct processors, well-formed bookings, positive durations, stable inputs and exact natural-number time. The [arithmetic counterexample](artifacts/pr75/rounding.json) at 2⁵³ survives as a model boundary. This work makes no claim of global makespan optimality. [Property discovery](pythonlean/discover.py) also tests weaker guards. [ETF and PEFT](PyLean/Selectors.lean) reuse the selection theorem on their own scores.
 
-## A frozen benchmark of 120 routines
+## Earlier benchmark of 120 routines
 
 | Split | Lean certificates | All attempted calls agreed per routine | Calls agreeing | Rejected routines |
 | --- | ---: | ---: | ---: | ---: |

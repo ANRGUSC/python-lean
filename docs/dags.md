@@ -163,3 +163,7 @@ Runs use CPython 3.13.18, Linux x86-64 and Lean 4.36.0. Times include Lean proce
 | [24 schedulers and SMT control](../artifacts/dags/suite-resources.json) | 61.804 | 87.97 |
 | [Five-policy replay](../artifacts/dags/policies-resources.json) | 10.269 | 786.12 |
 | [15 nested classes](../artifacts/dags/nested-resources.json) | 9.893 | 91.75 |
+
+### Native solver isolation
+
+A subsequent [CI execution](https://github.com/ANRGUSC/python-lean/actions/runs/50034912609) terminated with a native fault after the main scheduler matrix. The finite-link control now uses a separate Python interpreter with fault diagnostics, isolated solver state and a parent process for RSS sampling. A nonzero child exit aborts the run. The original measured timings above precede isolation. All 26 controls must pass independent schedule and objective validation, including any alternate optimal assignments selected by the solver.

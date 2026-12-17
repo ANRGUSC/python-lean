@@ -46,6 +46,9 @@ jobs:
         run: |
           python -m pythonlean.dashboard --check
           node --check site/explore.js
+          python -m pythonlean.atlas --check
+          node --check site/atlas.js
+          node --check site/study.js
       - name: Replay project declarations in the Lean kernel
         run: make kernel
       - uses: actions/upload-artifact@v4

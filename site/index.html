@@ -1,74 +1,51 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore the proof boundary for Python programs translated to Lean 4, including the original and corrected HEFT scheduler.">
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Python–Lean · Verification results</title>
-<link rel="stylesheet" href="style.css">
-<script defer src="data.js"></script>
-<script defer src="explore.js"></script>
-</head>
-<body>
-<header><nav><a href="#home" class="logo"><span aria-hidden="true">∀</span> Python–Lean</a><div><a href="#scheduler">HEFT</a><a href="#corpus">Routines</a><a href="#methods">Methods</a></div><a class="code" href="https://github.com/ANRGUSC/python-lean">GitHub ↗</a></nav></header>
-<main id="home">
-<section class="hero">
-<div class="kicker"><i></i> ANRG · University of Southern California</div>
-<h1>What does the<br>proof cover?</h1>
-<p>Follow 120 Python routines from source to Lean 4. Inspect the compiler certificates, replay differences with CPython and see where the mathematical guarantees end.</p>
-<div class="actions"><a class="primary" href="#corpus">Explore routines ↓</a><a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/framework.md">Read the semantics ↗</a></div>
-<div class="herofig"><div class="kicker">Frozen evaluation</div>
-<svg viewBox="0 0 330 130" role="img" aria-label="One cell per routine. 74 have certificates and match every call, 3 have discrepancies, 43 are unsupported." id="grid"></svg>
-<div class="legend"><span><b>74</b> agreed on all attempted calls</span><span><b>3</b> had a difference</span><span><b>43</b> were rejected</span></div></div>
-</section>
-
-<section class="evidence">
-<article><div class="kicker">01 · Closed proofs</div><strong>77 / 120</strong><p>Lean checks that compiling the modeled commands preserves their full state for every recursion fuel. The Python frontend remains trusted.</p><a href="https://github.com/ANRGUSC/python-lean/blob/main/PyLean/Compiler.lean">Compiler theorem ↗</a></article>
-<article><div class="kicker">02 · Bounded checks</div><strong>373 / 377</strong><p>Observed calls that agreed on the first evaluation. The other 195 frozen calls belong to unsupported routines. The same calls are available for regression testing.</p><a href="#corpus">See all results ↓</a></article>
-<article><div class="kicker">03 · Conditional proofs</div><strong>HEFT</strong><p>The corrected model picks a minimum among eligible processors under explicit timing and schedule assumptions. The original fails on two idle processors.</p><a href="#scheduler">Replay the decision ↓</a></article>
-</section>
-
-<section id="scheduler">
-<div class="kicker">Case study / SAGA</div>
-<h2>One task. Two idle processors.</h2>
-<p class="intro">Only processor 0 may run the job. It needs one tick. Both implementations see the eligible processor first. The choice is provisional until the loop finishes.</p>
-<div class="dark">
-<div class="track"><div class="spread"><h3>Decision trace</h3><div class="switch" id="rev"><button aria-pressed="true">Original</button><button aria-pressed="false">PR #75</button></div></div>
-<div class="axis"><span>Time</span><span>0</span><span>1</span><span>2</span></div>
-<div class="lane"><span>CPU 0</span><div id="booking">Tentative</div></div>
-<div class="lane"><span>CPU 1</span><div>Forbidden</div></div>
-<p id="outcome" aria-live="polite"></p>
-</div>
-<div class="counts"><div class="kicker">Of 5,684 feasible inputs</div><strong id="violations"></strong><span>failed minimum selection</span><div class="bar"><i id="portion"></i></div><p id="finding"></p><a id="theorem">Inspect the proof ↗</a></div>
-</div>
-<div class="notes"><p><b>Exact time.</b> On 6,736 cases per revision, choice, exception and schedule matched the corresponding Lean model. The corrected version commits on all feasible cases. Another 1,080 cases exercise ETF and PEFT selection.</p>
-<p><b>At 2⁵³.</b> A one-tick addition rounds away. The original moves the start back a tick. The patch keeps the start and advances to the next float, two ticks later. Exact arithmetic gives a third answer. <a href="https://github.com/ANRGUSC/python-lean/blob/main/artifacts/pr75/rounding.json">Trace ↗</a></p></div>
-</section>
-
-<section id="corpus">
-<div class="kicker">Benchmark / TheAlgorithms Python</div>
-<div class="spread"><h2>Routine explorer</h2><div class="switch" id="run"><button aria-pressed="true">Frozen</button><button aria-pressed="false">After fixes</button></div></div>
-<p class="intro" id="runNote"></p>
-<div id="splits"></div>
+<meta name="description" content="Explore the evidence for verified Python compilation, conjecture synthesis and HEFT scheduling.">
+<link rel="stylesheet" href="atlas.css"><script defer src="study.js"></script><script defer src="atlas.js"></script>
+</head><body>
+<header><div class="wrap">
+<nav><strong><i>λ</i> Python–Lean</strong><a href="#panel">Programs</a><a href="#saga">SAGA</a><a href="#proofs">Proofs</a><a href="https://github.com/ANRGUSC/python-lean">GitHub ↗</a></nav>
+<small>ANRG · University of Southern California &nbsp; / &nbsp; 17 December 2026</small>
+<h1>Which Python programs<br>can we verify in Lean?</h1>
+<p>On 200 held-out functions, 25 compiled with a proof about the intermediate program. Only 18 matched every available Python example. The strongest application result is a theorem about an entire HEFT schedule.</p>
+<div class="links"><a class="primary" href="https://github.com/ANRGUSC/python-lean/blob/main/paper/Python-Lean-Transfer.pdf">Read the paper ↗</a><a href="classic.html">Earlier 120-routine study →</a></div>
+</div></header>
+<main class="wrap">
+<section id="panel"><small>01 &nbsp; / &nbsp; Frozen benchmark</small>
+<h2>From source to observed behavior</h2>
+<p>Compare two compilers on the same inputs. The certificate covers execution of the generated command language. Python elaboration and primitive operations are trusted here.</p>
+<div class="switch" id="splits" aria-label="Benchmark population"><button data-set="eval">Held out · 200</button><button data-set="dev">Development · 800</button><button data-set="humaneval">HumanEval · 164</button></div>
+<div id="scores" aria-live="polite"></div>
+<div class="legend"><span>Extended</span><span>Earlier compiler</span><span id="runtime"></span></div>
+<p id="calls"></p>
 <div class="toolbar">
-<input type="search" id="query" aria-label="Find routines" placeholder="Search name, path or ID">
-<select id="split" aria-label="Choose split"><option value="">All splits</option><option value="dev">Development</option><option value="heldout">Held out</option></select>
-<select id="status" aria-label="Filter outcomes"><option value="">All outcomes</option><option>Agreement</option><option>Difference</option><option>Rejected</option></select>
-<button class="reset" id="reset">Reset</button>
-</div>
-<div class="tablewrap"><table><thead><tr><th>Routine ↗</th><th>Split</th><th>Certificate</th><th>Calls matched</th><th>Evidence</th></tr></thead><tbody id="routines"></tbody></table></div>
-<div class="spread pager"><span id="total" aria-live="polite"></span><div><button id="back">← Previous</button><button id="more">Next →</button></div></div>
-</section>
-
-<section id="methods">
-<div class="kicker">Methods / Interpretation</div>
-<h2>Different checks answer different questions.</h2>
-<div class="notes"><div><h3>Translation controls</h3><p>PastaLean produced JSON for 120 routines. We did not run its full backend. Leanfran emitted 10 definitions that elaborated, with 39 of 43 typed calls agreeing. Four integer returns became floats.</p></div>
-<div><h3>Proof controls</h3><p>Nagini verified 2 of 10 unannotated bodies. The annotated minimum kernel passed separately. Direct LLM transcription yielded three application proofs on a selected integer subset and no source-preservation certificates.</p></div></div>
-<details><summary>Timing and memory</summary><p>Linux x86-64, CPython 3.13.18, Lean 4.36.0. Single runs with process-tree RSS sampled every 10 ms. Shared pages can be counted twice. Offline replay uses zero inference tokens. Authoring tokens were unavailable.</p>
-<table><thead><tr><th>Stage</th><th>Wall time</th><th>Peak RSS</th></tr></thead><tbody id="timing"></tbody></table></details>
-<details><summary>What still requires trust?</summary><p>The parser, AST elaboration, scheduler projections and primitive library contracts form the main boundary. The compiler proof covers explicit states, exceptions and budget exhaustion. It does not validate arbitrary CPython behavior, native floating-point operations, dynamic dispatch or whole DAG scheduling.</p>
-<a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/framework.md">Scope and reproduction ↗</a></details>
-</section>
-</main><footer><div>ANRG USC · Python–Lean</div><a href="https://github.com/ANRGUSC/python-lean/tree/main/artifacts">Downloadable evidence ↗</a></footer>
-</body></html>
+<input id="query" type="search" placeholder="Find a function or ID" aria-label="Find a function or ID">
+<select id="project" aria-label="Project"></select>
+<select id="filter" aria-label="Evidence filter">
+<option value="all">All outcomes</option><option value="cert">Certificate</option><option value="miss">Disagreement</option><option value="clean">All probes matched</option><option value="none">No replay</option><option value="rejected">Rejected</option><option value="only">Leanfran only</option></select>
+<button id="download">CSV ↓</button></div>
+<div class="scroll"><table><thead><tr><th>Program</th><th>Python–Lean</th><th>Matches / probes</th><th>Leanfran</th><th>PastaLean</th></tr></thead><tbody id="grid"></tbody></table></div>
+<div class="pages"><span id="count" aria-live="polite"></span><button id="prev">← Back</button><button id="next">Next →</button></div>
+<aside>Select a function to inspect its recorded failure or result. Leanfran checks elaboration. PastaLean checks named intermediate representations. Dashes mark an endpoint the adapter did not reach. <a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/competitors.md">Comparison protocol ↗</a></aside>
+<dialog><form method="dialog"><button>Close ×</button></form><h3 id="subject"></h3><p id="detail"></p><pre id="trace"></pre></dialog></section>
+<section id="saga"><small>02 &nbsp; / &nbsp; SAGA</small><h2>One forbidden processor can stop HEFT</h2>
+<p>For every unplaced task, the original model requires all processors to be eligible. The patch needs at least one. This result assumes a well-formed DAG, a safe starting schedule and exact timing.</p>
+<div class="pair" id="graphs"></div>
+<h3>A local minimum can cost two ticks</h3>
+<p>Both HEFT revisions move task 1 to the other processor to finish it at tick 6. Its output then takes three ticks to reach task 3. Keeping both branches together finishes the graph earlier.</p>
+<div id="chart"></div>
+<aside>Four tasks, two processors. Task 0 feeds tasks 1 and 2, which both feed task 3. The Lean witness proves feasibility at 8 and a HEFT makespan of 10. <a href="https://github.com/ANRGUSC/python-lean/blob/main/PyLean/DagWitness.lean">Inspect the proof ↗</a></aside>
+<details><summary>Inspect bounded runs for all 39 scheduler classes</summary>
+<p>Valid schedules out of 26 per deterministic profile. Some schedulers ignore optional inputs. A failed probe need not violate the published contract. Stochastic results use 52 trials per transfer model.</p>
+<div class="scroll"><table><thead><tr><th>Scheduler</th><th>Plain</th><th>Release</th><th>Pinned</th><th>Resume</th></tr></thead><tbody id="matrix"></tbody></table></div>
+<table><thead><tr><th>Stochastic</th><th>Default</th><th>Finite</th></tr></thead><tbody id="stochastic"></tbody></table>
+<a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/dags.md">Scope and counterexamples ↗</a></details></section>
+<section id="proofs"><small>03 &nbsp; / &nbsp; Reading the claims</small><h2>What can each result establish?</h2>
+<div class="cards">
+<article><small>Closed in Lean</small><h3>Source semantics</h3><p>Five exact strings parse to the proposed trees. All accepted integer definitions preserve their reference result or exception through compilation.</p><a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/text.md">Grammar and assumptions ↗</a></article>
+<article><small>Conditional</small><h3>Application laws</h3><p>Eight learned contracts passed Lean on selected development functions. Signed sequences and bit gates require explicit domains. Python extraction remains trusted.</p><a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/synth.md">Search and ablations ↗</a></article>
+<article><small>Bounded</small><h3>Python agreement</h3><p>972 arithmetic calls, 361 directed effects and 682 Pydantic calls matched. No finite test suite establishes the adequacy of a Python semantics.</p><a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/transfer.md">Reproduce the experiments ↗</a></article>
+</div></section>
+<footer>Python–Lean &nbsp; / &nbsp; Research snapshot &nbsp; · &nbsp; <a href="https://github.com/ANRGUSC/python-lean/actions">CI history</a> &nbsp; · &nbsp; <a href="#panel">Back to programs ↑</a></footer>
+</main></body></html>
