@@ -19,12 +19,14 @@ def build():
         name = "transfer/extended-" + split
         ext = load(name)
         old = load("transfer/legacy-" + split)
-        controls = [load(f"competitors/actions/{p}-{split}") for p in ("leanfran", "pasta")]
+        controls = [
+            load(f"competitors/actions/{p}-{split}") for p in ("leanfran", "pasta", "py2lean")
+        ]
         lookups = [{x["id"]: x for x in m["rows"]} for m in [old, *controls]]
         rows = []
         for x in ext["rows"]:
             k = x["id"]
-            y, leanfran, p = [m[k] for m in lookups]
+            y, leanfran, p, backend = [m[k] for m in lookups]
             rows.append(
                 [
                     k,
@@ -37,6 +39,8 @@ def build():
                     int("reject" not in y),
                     int(leanfran["status"] == "elaborated"),
                     int(p["status"] == "named IR"),
+                    backend["status"],
+                    int(x.get("emitted", False)),
                 ]
             )
         data[split] = dict(

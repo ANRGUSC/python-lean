@@ -15,3 +15,4 @@ import PyLean.SynthPower
 import PyLean.Streaming
 import PyLean.IndexContracts
 import PyLean.DispatchWhole
+import PyLean.FoldExamples

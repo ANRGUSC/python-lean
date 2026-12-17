@@ -7,17 +7,17 @@ abbrev Tokens := List String
 
 -- Read the actual byte sequence. No abstract UTF-8 decoder enters a reduction.
 -- All callers of chars operate on ASCII, checked once at entry to parse.
-private def chars (s : String) : List Char :=
+def chars (s : String) : List Char :=
   s.toByteArray.data.toList.map fun b => Char.ofNat b.toNat
 
-private def linesOf : List Char → List Char → List String
+def linesOf : List Char → List Char → List String
   | [], acc => [String.ofList acc.reverse]
   | '\n' :: xs, acc => String.ofList acc.reverse :: linesOf xs []
   | c :: xs, acc => linesOf xs (c :: acc)
 
-private def nameChar (c : Char) := c.isAlphanum || c == '_'
+def nameChar (c : Char) := c.isAlphanum || c == '_'
 
-private def ident (x : String) : Bool :=
+def ident (x : String) : Bool :=
   ((chars x).head?.any Char.isAlpha) && (chars x).all nameChar &&
   !["False","None","True","and","as","assert","async","await","break","class","continue",
     "def","del","elif","else","except","finally","for","from","global","if","import","in",
@@ -38,7 +38,7 @@ private def lex : Nat → List Char → Option Tokens
       guard ((chars "()+-*,%:<>").contains c)
       return String.ofList [c] :: (← lex k xs)
 
-private def tokens (s : String) := lex ((chars s).length + 1) (chars s)
+def tokens (s : String) := lex ((chars s).length + 1) (chars s)
 
 private def parameters : Tokens → Option (List String)
   | [x,":",ty,")","->","int",":"] => do
@@ -90,7 +90,7 @@ mutual
         more names k floor (.binary b a rhs) tail
 end
 
-private def ret (args : List String) (line : String) : Option Term := do
+def ret (args : List String) (line : String) : Option Term := do
   let "return" :: xs ← tokens line | none
   let fuel := 3*xs.length + 4
   let (t,tail) ← expr args fuel 0 xs
@@ -100,7 +100,7 @@ private def ret (args : List String) (line : String) : Option Term := do
   let (e,[]) ← expr args fuel 0 zs | none
   return .choose .nonzero c t e
 
-private def indent (n : Nat) (s : String) : Option String := do
+def indent (n : Nat) (s : String) : Option String := do
   let blanks := (chars s).takeWhile (· == ' ')
   guard (blanks.length == n)
   return String.ofList ((chars s).drop n)
@@ -113,12 +113,12 @@ private def safeDoc : List Char → Bool
   | '"' :: '"' :: _ => false
   | c :: xs => c != '\\' && c != '\x00' && c != '\r' && safeDoc xs
 
-private def doc : List String → Option (List String)
+def doc : List String → Option (List String)
   | [] => none
   | "    \"\"\"" :: xs => some xs
   | x :: xs => do guard (safeDoc (chars x)); doc xs
 
-private def raiseOrReturn (args : List String) (line : String) : Option Term := do
+def raiseOrReturn (args : List String) (line : String) : Option Term := do
   let opener := chars "raise ValueError(\""
   let text := chars line
   if text.take opener.length == opener then

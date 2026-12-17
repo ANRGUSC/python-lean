@@ -47,10 +47,14 @@ class PublishedEvidence(unittest.TestCase):
     def test_whole_denominator_and_shared_sample(self):
         for split, size in SIZES.items():
             keys = [split[0] + f"{i:04d}" for i in range(size)]
-            for method in ("pasta", "leanfran"):
+            for method in ("pasta", "leanfran", "py2lean"):
                 report = read(HOST / f"{method}-{split}.json")
                 self.assertEqual([r["id"] for r in report["rows"]], keys)
-                self.assertEqual(sum(r["cases"] for r in report["rows"]), report["cases"])
+                if method == "py2lean":
+                    for r in report["rows"]:
+                        self.assertEqual("sha256" in r, r["status"] in {"Lean error", "elaborated"})
+                else:
+                    self.assertEqual(sum(r["cases"] for r in report["rows"]), report["cases"])
             arms = []
             for method in ("nagini", "esbmc"):
                 report = read(HOST / f"{method}-{split}.json")
