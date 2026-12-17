@@ -8,7 +8,13 @@ Python–Lean takes an existing Python function, expresses its behavior as a sta
 
 **What is trusted?** Lean checks the translation from the elaborated command language to executable functions. The Python parser, elaborator and primitive contracts must still be reviewed. A successful certificate alone says nothing about whether the original algorithm solves the right problem.
 
-## Results on new programs
+## Four new repositories and all 39 SAGA scheduler classes
+
+* [Frozen transfer study](docs/blind.md) · 816 declarations. The new compiler increased gated command certificates from 41 to 57. [Scan a package](docs/production.md) with `python -m pythonlean.verify /path/to/package --out results/new-scan`. Two later exact-source proofs cover escaping and the subfactorial recurrence.
+* [SAGA audit](docs/ledger.md) · 4,056 calls. Lean checked all 3,304 returned schedules. Of 2,888 valid schedules, 2,174 attain the minimum possible makespan on their inputs and 714 have verified faster alternatives. The proofs concern concrete schedules under integer timing. General correctness of all 39 Python classes remains open.
+* [Matched correctness experiment](docs/production.md#matched-finite-verification) · Python–Lean, Nagini and ESBMC on the same nine values and a false control.
+
+## Earlier results on new programs
 
 [Research paper](paper/Python-Lean-Transfer.pdf) · [LaTeX source](paper/Python-Lean-Transfer.tex) · [Program explorer](https://anrgusc.github.io/python-lean/) · [Reproducibility guide](docs/transfer.md) · [Comparison protocols](docs/competitors.md)
 

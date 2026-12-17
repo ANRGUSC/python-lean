@@ -1,0 +1,9 @@
+{
+  "blind-py2lean-2": "sha256:e9b7ff39fb90a3febcd498d2c26cc00d2d809fb77dd1aa2451f49985f222fbd5",
+  "blind-py2lean-1": "sha256:a0bc687c8e1b3adebc9ae8c83ac87b8583d508751311278c38e10fb554be09e9",
+  "blind-py2lean-3": "sha256:e61846e75e93c51122532b5c808afddb316f7019fd4e00dba0b54f4cd9179a3b",
+  "blind-py2lean-0": "sha256:4b41baeb0188bd8498e3698be7bdfd98ed0792da352653cc1c103e8d9c7ca972",
+  "blind-current-all": "sha256:b81cc084d26c3c915ff8714b7977bc3ee36f55fee252ef72322c462e7094e9ae",
+  "blind-leanfran-all": "sha256:53d33275cd62da4dac7fa81131390d66e559b790bdb6f4cd1194c32cb175bc06",
+  "blind-packages-all": "sha256:a2319c48b222575a6a361594fbbae1f3b15a17fb177c302c9ad6164feef407d0"
+}

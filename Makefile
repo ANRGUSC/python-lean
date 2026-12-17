@@ -93,6 +93,7 @@ graphs:
 
 .PHONY: evidence transfer
 evidence:
+	python -m pythonlean.blind_report
 	python -m pythonlean.refine --check
 	python -m pythonlean.refine --sweep --check
 	python -m pythonlean.supplement --check

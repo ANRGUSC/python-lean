@@ -1,0 +1,93 @@
+{
+  "costs": {
+    "current": [
+      1.438,
+      805.7
+    ],
+    "leanfran": [
+      0.959,
+      60.3
+    ],
+    "packages": [
+      1.727,
+      809.9
+    ],
+    "py2lean": [
+      1961.168,
+      15079.2
+    ]
+  },
+  "pairs": "997c280867e1e108d8a07b419d675ffcdbecfac4eaaff550939dae3d7f2df334",
+  "projects": {
+    "more-itertools/more-itertools": {
+      "both": 1,
+      "current": 19,
+      "current_gate": 19,
+      "current_tool_errors": 0,
+      "leanfran": 0,
+      "leanfran_tool_errors": 1,
+      "n": 280,
+      "packages": 19,
+      "packages_gate": 19,
+      "packages_tool_errors": 0,
+      "py2lean": 9,
+      "py2lean_tool_errors": 2
+    },
+    "pallets/markupsafe": {
+      "both": 0,
+      "current": 1,
+      "current_gate": 0,
+      "current_tool_errors": 0,
+      "leanfran": 0,
+      "leanfran_tool_errors": 0,
+      "n": 53,
+      "packages": 7,
+      "packages_gate": 5,
+      "packages_tool_errors": 0,
+      "py2lean": 0,
+      "py2lean_tool_errors": 0
+    },
+    "psf/requests": {
+      "both": 3,
+      "current": 18,
+      "current_gate": 13,
+      "current_tool_errors": 0,
+      "leanfran": 0,
+      "leanfran_tool_errors": 0,
+      "n": 268,
+      "packages": 23,
+      "packages_gate": 18,
+      "packages_tool_errors": 0,
+      "py2lean": 5,
+      "py2lean_tool_errors": 4
+    },
+    "python-attrs/attrs": {
+      "both": 1,
+      "current": 9,
+      "current_gate": 9,
+      "current_tool_errors": 0,
+      "leanfran": 0,
+      "leanfran_tool_errors": 2,
+      "n": 215,
+      "packages": 15,
+      "packages_gate": 15,
+      "packages_tool_errors": 0,
+      "py2lean": 4,
+      "py2lean_tool_errors": 1
+    }
+  },
+  "total": {
+    "both": 5,
+    "current": 47,
+    "current_gate": 41,
+    "current_tool_errors": 0,
+    "leanfran": 0,
+    "leanfran_tool_errors": 3,
+    "n": 816,
+    "packages": 64,
+    "packages_gate": 57,
+    "packages_tool_errors": 0,
+    "py2lean": 18,
+    "py2lean_tool_errors": 7
+  }
+}

@@ -49,6 +49,11 @@ jobs:
           python -m pythonlean.atlas --check
           node --check site/atlas.js
           node --check site/study.js
+          node --check site/repositories.js
+          node --check site/review.js
+          google-chrome --headless --no-sandbox --disable-dev-shm-usage --dump-dom "file://$PWD/site/index.html" > "$RUNNER_TEMP/dashboard.html"
+          grep -Fq '<td>4,056</td><td>2,174</td><td>714</td>' "$RUNNER_TEMP/dashboard.html"
+          grep -Fq '<td>816</td><td>47</td><td>64</td>' "$RUNNER_TEMP/dashboard.html"
       - name: Replay project declarations in the Lean kernel
         run: make kernel
       - uses: actions/upload-artifact@v4
