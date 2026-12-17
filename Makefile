@@ -80,6 +80,7 @@ full:
 
 .PHONY: graphs
 graphs:
+	$(MAKE) ledger
 	python -m pythonlean.dags --check
 	python -m venv .deps/dag-env
 	.deps/dag-env/bin/pip install networkx==3.6.1 numpy==2.4.1 pydantic==2.12.5 pysmt==0.9.6 z3-solver==4.15.4.0 psutil==7.2.2 scipy==1.17.0
@@ -111,3 +112,9 @@ transfer:
 	python -m pythonlean.transfer dev --check
 	python -m pythonlean.transfer eval --check
 	python -m pythonlean.transfer humaneval --check
+
+.PHONY: ledger
+ledger:
+	lake build PyLean.Ledger PyLean.Hybrid
+	python -m pythonlean.ledger
+	cmp results/ledger/counts.json artifacts/ledger/counts.json

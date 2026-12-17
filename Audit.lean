@@ -170,3 +170,11 @@ open PyLean PyLean.Heft
 
 #print axioms PyLean.Py.dispatch_exact
 #print axioms PyLean.Py.short_circuit
+#print axioms PyLean.Ledger.reflect
+#print axioms PyLean.Ledger.disjoint
+#print axioms PyLean.Ledger.arrives
+#print axioms PyLean.Ledger.duration
+#print axioms PyLean.Heft.Hybrid.preserves
+#print axioms PyLean.Heft.Hybrid.optimal
+#print axioms PyLean.Heft.Hybrid.first_failure
+#print axioms PyLean.Heft.Hybrid.pair
