@@ -35,3 +35,24 @@ Run `python -m pythonlean.textchecks` after building the parser. The [differenti
 Both interpreters use Lean’s integer division and remainder operations. A separate proof in [TextTests](../PyLean/TextTests.lean) characterizes the exact source functions for `x // y` and `x % y` without using these operations in the specification. For every nonzero divisor the joint result is `(q, r)` if and only if `x = y*q + r` and the remainder satisfies `0 ≤ r < y` for positive divisors or `y < r ≤ 0` for negative divisors.
 
 The [kernel regressions](../PyLean/TextTests.lean) check rejection of unsupported syntax, a malformed signature and a forged parse tree as well as concrete observations including bad arity. [Python tests](../tests/test_textcert.py) check reproducibility and that the generator does not execute submitted code.
+
+## Discover and check an integer polynomial identity
+
+The [second generator](../pythonlean/laws.py) accepts one exact definition with a polynomial return over positional inputs. It handles one to eight parameters. Degree three is the default, with a configurable upper bound of four for discovery. Use it on a new file as follows.
+
+```sh
+printf 'def energy(x: int, y: int) -> int:\n    return (x - y) * (x - y)\n' >/tmp/energy.py
+python -m pythonlean.laws /tmp/energy.py --degree 2 >/tmp/Energy.lean
+lake env lean /tmp/Energy.lean
+```
+
+A small arithmetic evaluator supplies observations to multivariate Newton interpolation. The solver uses nonnegative points of total degree at most the requested bound, subtracts lower binomial terms and converts the result to a polynomial in ordinary powers using exact rationals. Nonintegral coefficients and failed challenges stop generation. An independent Lean reduction checks the actual syntax. The proof normalizes the returned expression in the integer ring, derives an executable result via preservation and proves the exact change for an arbitrary simultaneous shift of every argument. Every hypothesis remains provisional until Lean succeeds. Unsupported Python syntax and expensive expressions can fail to check.
+
+The [overfitting control](../tests/test_laws.py) uses a nonzero polynomial with roots at every training and challenge point of the constant fit. Inference proposes zero. At 3 the value is −1,920. The test requires Lean to reject the identity by failing to prove the algebraic goal, and separately checks a valid nontrivial polynomial. This control tests the separation between finite discovery and universal proof.
+
+The [four additional exact definitions](../PyLean/Laws.lean) come from two development files in TheAlgorithms/Python ([MIT license](../benchmark/LICENSE.md)). Two are panel members d0461 and d0611, and two are unscored neighbors. Inference recovers three polynomial functions. The parent routine uses floor division and receives only the parser and compiler proofs automatically. The [separate application proofs](../PyLean/IndexContracts.lean) specify the intended uses.
+
+* In word search, the key for row i and column j is m·n·i + j on a grid of height m and width n. Lean proves equal keys exactly characterize equal positions if m is positive and both columns are in [0,n). Its proof works even for arbitrary integer rows. A concrete collision outside the admissible columns explains the restriction.
+* In the priority queue used by Prim’s algorithm, both child indices exceed their nonnegative parent, they are consecutive, and applying the original parent function to either returns the parent. This composition holds for all nonnegative indices in the exact source semantics and for the three compiled functions. The proof makes no claim about the rest of either algorithm.
+
+Run `python -m pythonlean.laws --check` to verify the source selection and regeneration, then `lake build PyLean.IndexContracts` to check the proofs. This is a directed study on known programs, separate from the eight contracts in the [synthesis experiment](synth.md).

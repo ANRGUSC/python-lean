@@ -13,3 +13,4 @@ import PyLean.TextTests
 import PyLean.TextApplications
 import PyLean.SynthPower
 import PyLean.Streaming
+import PyLean.IndexContracts

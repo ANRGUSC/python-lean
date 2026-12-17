@@ -95,6 +95,7 @@ evidence:
 	python -m pythonlean.refine --sweep --check
 	python -m pythonlean.ablate --check
 	python -m pythonlean.textcert --check
+	python -m pythonlean.laws --check
 	python -m pythonlean.textchecks
 	python -m pythonlean.synthbench
 	python -m pythonlean.names --check

@@ -20,7 +20,7 @@ We froze 1,000 public functions from four projects before optimization. The wide
 | Held out, 200 | 17 | 25 | 18 | 103 / 113 / 316 |
 | HumanEval canonical solutions, 164 | 49 | 69 | 59 | 391 / 407 / 1,007 |
 
-* [Source strings](docs/text.md) now enter a restricted Lean parser, an independently defined integer interpreter and the command compiler. Five successful parse witnesses include two exact Python algorithm definitions. The general compiler still trusts its frontend.
+* [Source strings](docs/text.md) now enter a restricted Lean parser, an independently defined integer interpreter and the command compiler. Nine exact definitions include a [grid key and a heap index family](PyLean/IndexContracts.lean). The new [polynomial generator](pythonlean/laws.py) infers and proves finite differences on source strings. The general compiler still trusts its frontend.
 * [Synthesis](docs/synth.md) uses Property Scout, Stateright and Z3. Lean checked all eight learned contracts in two selected families. A wrong XOR coefficient failed. A separate [halving proof](PyLean/SynthPower.lean) derives an explicit recursion budget.
 * [Pydantic](PyLean/NameContracts.lean) supplies two real name predicates. The Lean model proves disjointness on arbitrary strings. A separate replay covers 682 calls. [Rounding](PyLean/Rounding.lean) proves a half-unit error bound and even ties against a decoded binary rational.
 * [Baselines](docs/competitors.md) include Leanfran, PastaLean, Nagini, ESBMC and a [separate agent](docs/independent.md). Unmatched endpoints and scopes are labeled. [Raw evidence](artifacts/transfer/) includes every rejection and disagreement.

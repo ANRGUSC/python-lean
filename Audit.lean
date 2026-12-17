@@ -130,3 +130,15 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Py.stream_equiv
 #print axioms PyLean.Py.indices_length
 #print axioms PyLean.Py.remainder_rule
+#print axioms PyLean.Text.d0461_change
+#print axioms PyLean.Text.d0461_executable
+#print axioms PyLean.Text.d0611_change
+#print axioms PyLean.Text.d0611_executable
+#print axioms PyLean.Text.rightChild_change
+#print axioms PyLean.Text.rightChild_executable
+#print axioms PyLean.Text.grid_injective
+#print axioms PyLean.Text.outside_columns
+#print axioms PyLean.Text.parent_value
+#print axioms PyLean.Text.transfer_ok
+#print axioms PyLean.Text.heap_edges
+#print axioms PyLean.Text.heap_executable
