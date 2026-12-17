@@ -36,6 +36,10 @@ jobs:
         run: make bench
       - name: Check both HEFT revisions, Property Scout guards, ETF and PEFT
         run: make schedules
+      - name: Check both whole graphs and the scheduler inventory
+        run: make graphs
+      - name: Compare directed observations including negative zero and aliases
+        run: python -m pythonlean.effect_checks
       - name: Regenerate all 120 outcomes and verify controls
         run: make corpus
       - name: Validate dashboard data and JavaScript

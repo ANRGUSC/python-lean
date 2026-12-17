@@ -1,0 +1,2028 @@
+[
+  {
+    "epsilon_pass": true,
+    "makespan": 5.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 5.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 6.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 6.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 9.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 9.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 10.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 10.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 9.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 9.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 10.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 10.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 10.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "optimum": 10.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 11.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 11.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "optimum": 11.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 10.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 2
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "optimum": 10.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 11.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 11.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 2
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "optimum": 11.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 13.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 5.0,
+                "task": 1
+              },
+              {
+                "start": 8.0,
+                "stop": 9.0,
+                "task": 2
+              },
+              {
+                "start": 12.0,
+                "stop": 13.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 13.0
+  },
+  {
+    "epsilon_pass": true,
+    "makespan": 15.0,
+    "observation": {
+      "input": {
+        "cost": [
+          2,
+          4,
+          2,
+          4
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            0,
+            3,
+            3
+          ],
+          [
+            1,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": true,
+        "masks": [],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "issues": [],
+      "python": {
+        "exception": null,
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 1
+              },
+              {
+                "start": 9.0,
+                "stop": 10.0,
+                "task": 2
+              },
+              {
+                "start": 13.0,
+                "stop": 15.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      }
+    },
+    "optimum": 15.0
+  }
+]

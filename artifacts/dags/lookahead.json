@@ -1,0 +1,153 @@
+{
+  "chosen_source_node": 1,
+  "forecasts": [
+    {
+      "makespan": 4.0,
+      "node": 1,
+      "prediction": [
+        {
+          "node": 0,
+          "tasks": []
+        },
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            },
+            {
+              "start": 2.0,
+              "stop": 4.0,
+              "task": 1
+            }
+          ]
+        }
+      ],
+      "task": 0
+    },
+    {
+      "makespan": 2.0,
+      "node": 0,
+      "prediction": [
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            },
+            {
+              "start": 1.0,
+              "stop": 2.0,
+              "task": 1
+            }
+          ]
+        },
+        {
+          "node": 1,
+          "tasks": []
+        }
+      ],
+      "task": 0
+    },
+    {
+      "makespan": 4.0,
+      "node": 1,
+      "prediction": [
+        {
+          "node": 0,
+          "tasks": []
+        },
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            },
+            {
+              "start": 2.0,
+              "stop": 4.0,
+              "task": 1
+            }
+          ]
+        }
+      ],
+      "task": 1
+    },
+    {
+      "makespan": 6.0,
+      "node": 0,
+      "prediction": [
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 5.0,
+              "stop": 6.0,
+              "task": 1
+            }
+          ]
+        },
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ],
+      "task": 1
+    }
+  ],
+  "job": {
+    "cost": [
+      2,
+      2
+    ],
+    "edges": [
+      [
+        0,
+        1,
+        3
+      ]
+    ],
+    "finite_local": false,
+    "masks": [],
+    "now": 0,
+    "prefix": false,
+    "speed": [
+      2,
+      1
+    ]
+  },
+  "optimum": 2.0,
+  "result": [
+    {
+      "node": 0,
+      "tasks": []
+    },
+    {
+      "node": 1,
+      "tasks": [
+        {
+          "start": 0.0,
+          "stop": 2.0,
+          "task": 0
+        },
+        {
+          "start": 2.0,
+          "stop": 4.0,
+          "task": 1
+        }
+      ]
+    }
+  ]
+}

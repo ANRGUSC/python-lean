@@ -1,0 +1,765 @@
+{
+  "counts": {
+    "assignments": 1842,
+    "complete": 157,
+    "failures_with_prefix": 468,
+    "feasible": 938,
+    "feasible_aborted": 781,
+    "graphs": 1094,
+    "lean_agreement": 1094,
+    "oracle_agreement": 157,
+    "rank_agreement": 1094,
+    "successful_gap_insertions": 1
+  },
+  "examples": {
+    "branching": {
+      "independent": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 2,
+                "task": 0
+              },
+              {
+                "start": 2,
+                "stop": 4,
+                "task": 1
+              },
+              {
+                "start": 4,
+                "stop": 6,
+                "task": 2
+              },
+              {
+                "start": 6,
+                "stop": 8,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "job": {
+        "cost": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            1,
+            3,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ]
+        ],
+        "finite_local": false,
+        "masks": [
+          3,
+          3,
+          3,
+          3
+        ],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          1
+        ]
+      },
+      "lean": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 2,
+                "task": 0
+              },
+              {
+                "start": 2,
+                "stop": 4,
+                "task": 1
+              },
+              {
+                "start": 4,
+                "stop": 6,
+                "task": 2
+              },
+              {
+                "start": 6,
+                "stop": 8,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "nodes": [
+        1,
+        0
+      ],
+      "oracle_insertions": 0,
+      "python": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 2.0,
+                "task": 0
+              },
+              {
+                "start": 2.0,
+                "stop": 4.0,
+                "task": 1
+              },
+              {
+                "start": 4.0,
+                "stop": 6.0,
+                "task": 2
+              },
+              {
+                "start": 6.0,
+                "stop": 8.0,
+                "task": 3
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "topo": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    "impossible": {
+      "independent": {
+        "failed": true,
+        "offender": null,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 2,
+                "task": 0
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "job": {
+        "cost": [
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "finite_local": false,
+        "masks": [
+          3,
+          0
+        ],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          1
+        ]
+      },
+      "lean": {
+        "failed": true,
+        "offender": 1,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 2,
+                "task": 0
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "nodes": [
+        1,
+        0
+      ],
+      "oracle_insertions": 0,
+      "python": {
+        "failed": true,
+        "offender": 1,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 2.0,
+                "task": 0
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "topo": [
+        0,
+        1
+      ]
+    },
+    "inserted": {
+      "independent": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 1,
+                "task": 0
+              },
+              {
+                "start": 1,
+                "stop": 17,
+                "task": 1
+              },
+              {
+                "start": 21,
+                "stop": 22,
+                "task": 3
+              },
+              {
+                "start": 24,
+                "stop": 32,
+                "task": 4
+              },
+              {
+                "start": 32,
+                "stop": 36,
+                "task": 5
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 10,
+                "stop": 18,
+                "task": 2
+              }
+            ]
+          }
+        ]
+      },
+      "job": {
+        "cost": [
+          2,
+          32,
+          8,
+          2,
+          16,
+          8
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            2,
+            9
+          ],
+          [
+            1,
+            3,
+            9
+          ],
+          [
+            1,
+            5,
+            3
+          ],
+          [
+            2,
+            3,
+            3
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            5,
+            9
+          ],
+          [
+            3,
+            5,
+            6
+          ],
+          [
+            4,
+            5,
+            3
+          ]
+        ],
+        "finite_local": false,
+        "masks": [
+          3,
+          3,
+          3,
+          3,
+          3,
+          3
+        ],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          2
+        ]
+      },
+      "lean": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 1,
+                "task": 0
+              },
+              {
+                "start": 1,
+                "stop": 17,
+                "task": 1
+              },
+              {
+                "start": 21,
+                "stop": 22,
+                "task": 3
+              },
+              {
+                "start": 24,
+                "stop": 32,
+                "task": 4
+              },
+              {
+                "start": 32,
+                "stop": 36,
+                "task": 5
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 10,
+                "stop": 18,
+                "task": 2
+              }
+            ]
+          }
+        ]
+      },
+      "nodes": [
+        1,
+        0
+      ],
+      "oracle_insertions": 1,
+      "python": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1,
+          2,
+          4,
+          3,
+          5
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 1.0,
+                "task": 0
+              },
+              {
+                "start": 1.0,
+                "stop": 17.0,
+                "task": 1
+              },
+              {
+                "start": 21.0,
+                "stop": 22.0,
+                "task": 3
+              },
+              {
+                "start": 24.0,
+                "stop": 32.0,
+                "task": 4
+              },
+              {
+                "start": 32.0,
+                "stop": 36.0,
+                "task": 5
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 10.0,
+                "stop": 18.0,
+                "task": 2
+              }
+            ]
+          }
+        ]
+      },
+      "topo": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "lost_first": {
+      "independent": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": []
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 2,
+                "task": 0
+              },
+              {
+                "start": 2,
+                "stop": 4,
+                "task": 1
+              }
+            ]
+          }
+        ]
+      },
+      "job": {
+        "cost": [
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "finite_local": false,
+        "masks": [
+          1,
+          3
+        ],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          1
+        ]
+      },
+      "lean": {
+        "failed": true,
+        "offender": 1,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": []
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "nodes": [
+        1,
+        0
+      ],
+      "oracle_insertions": 0,
+      "python": {
+        "failed": true,
+        "offender": 1,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": []
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "topo": [
+        0,
+        1
+      ]
+    },
+    "lost_prefix": {
+      "independent": {
+        "failed": false,
+        "offender": null,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 2,
+                "task": 0
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": [
+              {
+                "start": 5,
+                "stop": 7,
+                "task": 1
+              }
+            ]
+          }
+        ]
+      },
+      "job": {
+        "cost": [
+          2,
+          2
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "finite_local": false,
+        "masks": [
+          3,
+          1
+        ],
+        "now": 0,
+        "prefix": false,
+        "speed": [
+          1,
+          1
+        ]
+      },
+      "lean": {
+        "failed": true,
+        "offender": 1,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0,
+                "stop": 2,
+                "task": 0
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "nodes": [
+        1,
+        0
+      ],
+      "oracle_insertions": 0,
+      "python": {
+        "failed": true,
+        "offender": 1,
+        "order": [
+          0,
+          1
+        ],
+        "schedule": [
+          {
+            "node": 1,
+            "tasks": [
+              {
+                "start": 0.0,
+                "stop": 2.0,
+                "task": 0
+              }
+            ]
+          },
+          {
+            "node": 0,
+            "tasks": []
+          }
+        ]
+      },
+      "topo": [
+        0,
+        1
+      ]
+    }
+  },
+  "revision": "5b20e8d31aec029b0a4d785b8d55d49d9444ea13"
+}

@@ -1,0 +1,16 @@
+{
+  "deterministic_seconds": {
+    "FIFOScheduler": 0.191364,
+    "FrontierHeftScheduler": 0.434029,
+    "InspiritFIFOScheduler": 0.379004,
+    "InspiritScheduler": 0.221745,
+    "MTScheduler": 0.128708,
+    "MaxTPScheduler": 0.14114,
+    "MultiObjScheduler": 0.1557,
+    "ParametricKDepthScheduler": 1.674784,
+    "ParametricScheduler": 0.063248,
+    "ParametricSufferageScheduler": 0.132721
+  },
+  "peak_rss_mib": 91.75,
+  "seconds": 9.893
+}

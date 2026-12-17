@@ -1,0 +1,30 @@
+{
+  "peak_rss_mib": 87.97,
+  "scheduler_seconds": {
+    "BILScheduler": 0.114651,
+    "BruteForceScheduler": 0.649269,
+    "CpopScheduler": 0.131515,
+    "DPSScheduler": 0.046322,
+    "DuplexScheduler": 0.040052,
+    "ETFScheduler": 0.02585,
+    "FCPScheduler": 26.11793,
+    "FLBScheduler": 0.046247,
+    "FastestNodeScheduler": 0.020509,
+    "GDLScheduler": 0.097624,
+    "HbmctScheduler": 0.048786,
+    "HeftScheduler": 0.027139,
+    "HybridScheduler": 0.127617,
+    "MCTScheduler": 0.021768,
+    "METScheduler": 0.019056,
+    "MSTScheduler": 0.019962,
+    "MaxMinScheduler": 0.026647,
+    "MinMinScheduler": 0.038559,
+    "MsbcScheduler": 0.06729,
+    "OLBScheduler": 0.021374,
+    "PEFTScheduler": 0.042924,
+    "SMTScheduler": 0.059048,
+    "SufferageScheduler": 0.030975,
+    "WBAScheduler": 0.026456
+  },
+  "seconds": 61.804
+}

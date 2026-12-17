@@ -1,0 +1,1558 @@
+{
+  "BILScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "BILScheduler/resume/exception:KeyError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": true,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:KeyError"
+    ],
+    "python": {
+      "exception": "KeyError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "BruteForceScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "CpopScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "DPSScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "DPSScheduler/release/release": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 2,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "release"
+    ],
+    "python": {
+      "exception": null,
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            },
+            {
+              "start": 1.0,
+              "stop": 2.0,
+              "task": 1
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "DuplexScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "ETFScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "FCPScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "FCPScheduler/resume/exception:TimeoutError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": true,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:TimeoutError"
+    ],
+    "python": {
+      "exception": "TimeoutError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "FLBScheduler/resume/exception:RuntimeError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": true,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:RuntimeError"
+    ],
+    "python": {
+      "exception": "RuntimeError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "GDLScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "HbmctScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "HbmctScheduler/release/release": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 2,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "release"
+    ],
+    "python": {
+      "exception": null,
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            },
+            {
+              "start": 1.0,
+              "stop": 2.0,
+              "task": 1
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "HbmctScheduler/resume/exception:ValueError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": true,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ValueError"
+    ],
+    "python": {
+      "exception": "ValueError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "HybridScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "MCTScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "METScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "MSTScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "MaxMinScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "MinMinScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "MsbcScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "MsbcScheduler/release/release": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 2,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "release"
+    ],
+    "python": {
+      "exception": null,
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            },
+            {
+              "start": 1.0,
+              "stop": 2.0,
+              "task": 1
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "MsbcScheduler/resume/missing": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": true,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "missing"
+    ],
+    "python": {
+      "exception": null,
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "OLBScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 4.0,
+              "stop": 6.0,
+              "task": 1
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "PEFTScheduler/pinned/eligibility": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "eligibility"
+    ],
+    "python": {
+      "exception": null,
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            },
+            {
+              "start": 1.0,
+              "stop": 2.0,
+              "task": 1
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "PEFTScheduler/resume/prefix": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": true,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "prefix"
+    ],
+    "python": {
+      "exception": null,
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            },
+            {
+              "start": 1.0,
+              "stop": 2.0,
+              "task": 1
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "SMTScheduler/pinned/exception:OverflowError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:OverflowError"
+    ],
+    "python": {
+      "exception": "OverflowError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "SMTScheduler/plain/exception:OverflowError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:OverflowError"
+    ],
+    "python": {
+      "exception": "OverflowError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "SMTScheduler/release/exception:OverflowError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 2,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:OverflowError"
+    ],
+    "python": {
+      "exception": "OverflowError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "SMTScheduler/resume/exception:OverflowError": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [],
+      "now": 0,
+      "prefix": true,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:OverflowError"
+    ],
+    "python": {
+      "exception": "OverflowError",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": []
+        },
+        {
+          "node": 0,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 2.0,
+              "task": 0
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "SufferageScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  },
+  "WBAScheduler/pinned/exception:ConstraintViolation": {
+    "input": {
+      "cost": [
+        2,
+        2
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          3
+        ]
+      ],
+      "finite_local": false,
+      "masks": [
+        3,
+        1
+      ],
+      "now": 0,
+      "prefix": false,
+      "speed": [
+        1,
+        2
+      ]
+    },
+    "issues": [
+      "exception:ConstraintViolation"
+    ],
+    "python": {
+      "exception": "ConstraintViolation",
+      "schedule": [
+        {
+          "node": 1,
+          "tasks": [
+            {
+              "start": 0.0,
+              "stop": 1.0,
+              "task": 0
+            }
+          ]
+        },
+        {
+          "node": 0,
+          "tasks": []
+        }
+      ]
+    }
+  }
+}

@@ -3,3 +3,7 @@ import PyLean.Runtime
 import PyLean.Selectors
 import PyLean.Update
 import PyLean.Patched
+import PyLean.Extended
+import PyLean.Whole
+import PyLean.DagPolicy
+import PyLean.DagWitness

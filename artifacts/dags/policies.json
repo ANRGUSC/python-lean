@@ -1,0 +1,41 @@
+{
+  "FastestNodeScheduler": {
+    "matches": 78,
+    "outcomes": {
+      "success": 78
+    },
+    "policy": "fastest"
+  },
+  "MCTScheduler": {
+    "matches": 78,
+    "outcomes": {
+      "ConstraintViolation": 26,
+      "success": 52
+    },
+    "policy": "completion"
+  },
+  "METScheduler": {
+    "matches": 78,
+    "outcomes": {
+      "ConstraintViolation": 26,
+      "success": 52
+    },
+    "policy": "execution"
+  },
+  "MSTScheduler": {
+    "matches": 78,
+    "outcomes": {
+      "ConstraintViolation": 26,
+      "success": 52
+    },
+    "policy": "start"
+  },
+  "OLBScheduler": {
+    "matches": 78,
+    "outcomes": {
+      "ConstraintViolation": 8,
+      "success": 70
+    },
+    "policy": "available"
+  }
+}

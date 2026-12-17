@@ -71,6 +71,18 @@ corpus: development heldout controls
 
 full:
 	$(MAKE) bench
+	$(MAKE) graphs
 	$(MAKE) schedules
 	$(MAKE) corpus
 	$(MAKE) kernel
+
+.PHONY: graphs
+graphs:
+	python -m pythonlean.dags --check
+	python -m venv .deps/dag-env
+	.deps/dag-env/bin/pip install networkx==3.6.1 numpy==2.4.1 pydantic==2.12.5 pysmt==0.9.6 z3-solver==4.15.4.0 psutil==7.2.2 scipy==1.17.0
+	git init -q .deps/dag-saga
+	git -C .deps/dag-saga fetch --depth=1 https://github.com/ANRGUSC/saga.git e48e9aef4064147afcd5777f4fd99821eca8a434
+	git -C .deps/dag-saga checkout -q --detach FETCH_HEAD
+	.deps/dag-env/bin/python -m pythonlean.dags_suite --saga .deps/dag-saga --check
+	.deps/dag-env/bin/python -m pythonlean.dags_nested --saga .deps/dag-saga --check

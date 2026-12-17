@@ -1,0 +1,512 @@
+{
+  "revision": "e48e9aef4064147afcd5777f4fd99821eca8a434",
+  "schedulers": {
+    "BILScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 2,
+        "valid": 76
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 2,
+          "valid": 24
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "exception:KeyError": 26
+        }
+      }
+    },
+    "BruteForceScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "CpopScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "DPSScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 52
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "release": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "DuplexScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "ETFScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "FCPScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 52
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "exception:TimeoutError": 26
+        }
+      }
+    },
+    "FLBScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 0,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "valid": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "exception:RuntimeError": 26
+        }
+      }
+    },
+    "FastestNodeScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 104
+      },
+      "profiles": {
+        "pinned": {
+          "valid": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "GDLScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 0,
+        "valid": 84
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 20,
+          "valid": 6
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "HbmctScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 26
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "release": 26
+        },
+        "resume": {
+          "exception:ValueError": 26
+        }
+      }
+    },
+    "HeftScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 104
+      },
+      "profiles": {
+        "pinned": {
+          "valid": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "HybridScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "MCTScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "METScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "MSTScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "MaxMinScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "MinMinScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "MsbcScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 26
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "release": 26
+        },
+        "resume": {
+          "missing": 26
+        }
+      }
+    },
+    "OLBScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 0,
+        "valid": 96
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 8,
+          "valid": 18
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "PEFTScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 52
+      },
+      "profiles": {
+        "pinned": {
+          "eligibility": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "prefix": 26
+        }
+      }
+    },
+    "SMTScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 0,
+        "valid": 0
+      },
+      "profiles": {
+        "pinned": {
+          "exception:OverflowError": 26
+        },
+        "plain": {
+          "exception:OverflowError": 26
+        },
+        "release": {
+          "exception:OverflowError": 26
+        },
+        "resume": {
+          "exception:OverflowError": 26
+        }
+      }
+    },
+    "SufferageScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "WBAScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    }
+  }
+}

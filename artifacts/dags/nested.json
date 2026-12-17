@@ -1,0 +1,312 @@
+{
+  "deterministic": {
+    "FIFOScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 0,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "valid": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "release": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "FrontierHeftScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 26
+      },
+      "profiles": {
+        "pinned": {
+          "eligibility": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "release": 26
+        },
+        "resume": {
+          "prefix": 26
+        }
+      }
+    },
+    "InspiritFIFOScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 0,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "valid": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "release": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "InspiritScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 26
+      },
+      "profiles": {
+        "pinned": {
+          "eligibility": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "release": 26
+        },
+        "resume": {
+          "prefix": 26
+        }
+      }
+    },
+    "MTScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 52
+      },
+      "profiles": {
+        "pinned": {
+          "eligibility": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "prefix": 26
+        }
+      }
+    },
+    "MaxTPScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 8,
+        "valid": 104
+      },
+      "profiles": {
+        "pinned": {
+          "valid": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "MultiObjScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 0,
+        "valid": 100
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 4,
+          "valid": 22
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "ParametricKDepthScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 18,
+        "valid": 36
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 18,
+          "exception:ValueError": 8
+        },
+        "plain": {
+          "exception:ValueError": 8,
+          "valid": 18
+        },
+        "release": {
+          "exception:ValueError": 8,
+          "valid": 18
+        },
+        "resume": {
+          "exception:ValueError": 26
+        }
+      }
+    },
+    "ParametricScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 104
+      },
+      "profiles": {
+        "pinned": {
+          "valid": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    },
+    "ParametricSufferageScheduler": {
+      "counts": {
+        "calls": 104,
+        "plain_optimal": 26,
+        "valid": 78
+      },
+      "profiles": {
+        "pinned": {
+          "exception:ConstraintViolation": 26
+        },
+        "plain": {
+          "valid": 26
+        },
+        "release": {
+          "valid": 26
+        },
+        "resume": {
+          "valid": 26
+        }
+      }
+    }
+  },
+  "inventory": {
+    "BILScheduler": "bil.py",
+    "BruteForceScheduler": "brute_force.py",
+    "CpopScheduler": "cpop.py",
+    "DPSScheduler": "dps.py",
+    "DuplexScheduler": "duplex.py",
+    "ETFScheduler": "etf.py",
+    "EstimateStochasticScheduler": "stochastic/estimate_stochastic_scheduler.py",
+    "FCPScheduler": "fcp.py",
+    "FIFOScheduler": "online/algorithms/fifo.py",
+    "FLBScheduler": "flb.py",
+    "FastestNodeScheduler": "fastest_node.py",
+    "FrontierHeftScheduler": "online/algorithms/frontier_heft.py",
+    "GDLScheduler": "gdl.py",
+    "HbmctScheduler": "hbmct.py",
+    "HeftScheduler": "heft.py",
+    "HybridScheduler": "hybrid.py",
+    "InspiritFIFOScheduler": "online/algorithms/fifo.py",
+    "InspiritScheduler": "throughput/inspirit.py",
+    "MCTScheduler": "mct.py",
+    "METScheduler": "met.py",
+    "MSTScheduler": "mst.py",
+    "MTScheduler": "throughput/mt_scheduler.py",
+    "MaxMinScheduler": "maxmin.py",
+    "MaxTPScheduler": "throughput/maxtp.py",
+    "MeanHeftScheduler": "stochastic/mean_heft.py",
+    "MinMinScheduler": "minmin.py",
+    "MsbcScheduler": "msbc.py",
+    "MultiObjScheduler": "throughput/multi_obj.py",
+    "OLBScheduler": "olb.py",
+    "OnlineHEFT": "online/algorithms/online_heft.py",
+    "OnlineParametricScheduler": "parametric/online.py",
+    "PEFTScheduler": "peft.py",
+    "ParametricKDepthScheduler": "parametric/components.py",
+    "ParametricScheduler": "parametric/__init__.py",
+    "ParametricSufferageScheduler": "parametric/components.py",
+    "SMTScheduler": "smt.py",
+    "SheftScheduler": "stochastic/sheft.py",
+    "SufferageScheduler": "sufferage.py",
+    "WBAScheduler": "wba.py"
+  },
+  "revision": "e48e9aef4064147afcd5777f4fd99821eca8a434",
+  "stochastic": {
+    "EstimateStochasticScheduler": {
+      "default": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      },
+      "finite": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      }
+    },
+    "MeanHeftScheduler": {
+      "default": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      },
+      "finite": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      }
+    },
+    "OnlineHEFT": {
+      "default": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      },
+      "finite": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      }
+    },
+    "OnlineParametricScheduler": {
+      "default": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      },
+      "finite": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      }
+    },
+    "SheftScheduler": {
+      "default": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      },
+      "finite": {
+        "valid": 52,
+        "with_runtime_warning": 0
+      }
+    }
+  }
+}
