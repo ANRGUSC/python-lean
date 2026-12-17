@@ -47,13 +47,21 @@ end PyLean.Text.PairLoop.Generated
         f"        Invariant(Implies(i == {i}, sf == {v} and adj == {(-1) ** i}))\n"
         for i, v in enumerate([1] + truth)
     )
-    return (
+    annotated = (
         "from nagini_contracts.contracts import Requires, Ensures, Implies, Result, Invariant\n"
         + typed.replace(
-            "    if n < 0:", "    Requires(0 <= n and n <= 8)\n" + clauses + "    if n < 0:"
+            "    if n < 0:\n        raise ValueError",
+            "    Requires(0 <= n and n <= 8)\n" + clauses + "    assert n >= 0",
         ).replace("        sf = sf * i", hints + "        sf = sf * i")
         + "\n"
     )
+
+    if method == "nagini_while":
+        return annotated.replace(
+            "    for i in range(n + 1):",
+            "    i = 0\n    while i < n + 1:\n        Invariant(0 <= i and i <= n + 1)",
+        ).replace("        adj = -adj", "        adj = -adj\n        i += 1")
+    return annotated
 
 
 def main():
@@ -62,13 +70,14 @@ def main():
     os.environ["LEAN_PATH"] = str(ROOT / ".lake/build/lib/lean")
     rows = []
     for mutant in (False, True):
-        for method in ("lean", "nagini", "esbmc"):
+        for method in ("lean", "nagini", "esbmc", "nagini_while"):
+            verifier = method.split("_")[0]
             work = DEST / (method + str(int(mutant)))
             work.mkdir(parents=True, exist_ok=True)
             file = work / ("Subject.lean" if method == "lean" else "subject.py")
             code = proposal(method, src, oracle, mutant)
             file.write_text(code)
-            exe = shutil.which(method)
+            exe = shutil.which(verifier)
             if not exe:
                 raise ValueError(method)
             args = [exe, str(file)]
@@ -85,7 +94,7 @@ def main():
                 else:
                     status = "tool error"
             else:
-                status = classify(method, rc, out)
+                status = classify(verifier, rc, out)
             row = dict(
                 method=method,
                 mutant=mutant,

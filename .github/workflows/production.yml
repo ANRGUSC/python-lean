@@ -47,8 +47,10 @@ jobs:
           version=$(cut -d: -f2 lean-toolchain)
           curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst" | tar --zstd -x -C "$RUNNER_TEMP"
           export PATH="$RUNNER_TEMP/lean-${version#v}-linux/bin:$PATH"
-          lake build PyLean.EscapeSpec PyLean.DerangementSpec
+          lake build PyLean.EscapeSpec PyLean.DerangementSpec PyLean.PackageContracts
           python -m pythonlean.production
+          python -m pythonlean.frontier
+          cmp artifacts/production/frontier.json results/production/frontier.json
           cmp artifacts/production/checks.json results/production/checks.json
           python -m pythonlean.paired_count
       - uses: actions/upload-artifact@v4

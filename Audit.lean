@@ -189,3 +189,10 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Text.PairLoop.Generated.negative
 #print axioms PyLean.Text.PairLoop.Derangement.exact_count
 #print axioms PyLean.Text.PairLoop.Derangement.positive
+#print axioms PyLean.Frontier.format_text
+#print axioms PyLean.Frontier.flag_independent
+#print axioms PyLean.Frontier.header_empty
+#print axioms PyLean.Frontier.b0x04bf240b9a2f548_preserves
+#print axioms PyLean.Frontier.b1xaf0b7a074754bbe_preserves
+#print axioms PyLean.Frontier.b2x394305dc19398f3_preserves
+#print axioms PyLean.Frontier.b3xea23deb5643803b_preserves

@@ -5,10 +5,11 @@ namespace PyLean.Text.PairLoop.Generated
 set_option maxRecDepth 32768
 set_option maxHeartbeats 12000000
 
-def original : String := "def subfactorial(n):\n    \"\"\"Number of permutations of *n* elements with no fixed points.\n\n    The :func:`subfactorial` function computes the length of\n    :func:`derangements`.  For example, there are 1,854 ways to\n    rearrange the letters in word \"epsilon\" without leaving any\n    letter in its original position:\n\n        >>> from more_itertools import derangements, ilen\n        >>> ilen(derangements('epsilon'))\n        1854\n        >>> subfactorial(len('epsilon'))\n        1854\n\n    Reference:  https://oeis.org/A000166\n\n    \"\"\"\n    if n < 0:\n        raise ValueError\n    sf = adj = 1\n    for i in range(n + 1):\n        sf = sf * i + adj\n        adj = -adj\n    return sf"
+def original : List String := ["def subfactorial(n):", "    \"\"\"Number of permutations of *n* elements with no fixed points.", "", "    The :func:`subfactorial` function computes the length of", "    :func:`derangements`.  For example, there are 1,854 ways to", "    rearrange the letters in word \"epsilon\" without leaving any", "    letter in its original position:", "", "        >>> from more_itertools import derangements, ilen", "        >>> ilen(derangements('epsilon'))", "        1854", "        >>> subfactorial(len('epsilon'))", "        1854", "", "    Reference:  https://oeis.org/A000166", "", "    \"\"\"", "    if n < 0:", "        raise ValueError", "    sf = adj = 1", "    for i in range(n + 1):", "        sf = sf * i + adj", "        adj = -adj", "    return sf"]
+def originalText : String := String.intercalate "\n" original
 def program : Program := ⟨⟨"subfactorial", ["sf", "adj", "i"], (.binary .plus (.binary .times (.name "sf") (.name "i")) (.name "adj"))⟩, ⟨"subfactorial", ["sf", "adj", "i"], (.neg (.name "adj"))⟩⟩
 
-theorem parsed : parsePair original = some program := by rfl
+theorem parsed : parsePair original = some program := by decide +kernel
 
 theorem translation (n : Int) : semantics original n = some (target program n) :=
   accepted parsed n

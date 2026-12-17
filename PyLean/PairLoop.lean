@@ -2,9 +2,12 @@ import PyLean.FoldText
 
 namespace PyLean.Text.PairLoop
 
+deriving instance DecidableEq for Bin, Test, Term, Definition
+
 structure Program where
   left : Definition
   right : Definition
+  deriving DecidableEq
 
 abbrev State := Int × Int
 abbrev Output := Except String State
@@ -16,9 +19,9 @@ def assign (lhs line : String) (args : List String) : Option Term := do
   ret args ("return " ++ String.ofList (text.drop key.length))
 
 /-- Two sequential updates over a closed integer interval. -/
-def parsePair (src : String) : Option Program := do
-  guard (src.toByteArray.data.toList.all fun b => b.toNat < 128)
-  let head :: tail := linesOf (chars src) [] | none
+def parsePair (src : List String) : Option Program := do
+  guard (src.all fun line => line.toByteArray.data.toList.all fun b => b.toNat < 128 && b.toNat != 10)
+  let head :: tail := src | none
   let ["def",f,"(",n,")",":"] ← tokens (← indent 0 head) | none
   let lines ← match tail with
     | l :: ls =>
@@ -82,9 +85,9 @@ theorem next (d : Program) (n : Nat) (s : State) (h : refState d n = .ok s) :
   simp
   rfl
 
-def semantics (src : String) (n : Int) := (parsePair src).map (reference · n)
+def semantics (src : List String) (n : Int) := (parsePair src).map (reference · n)
 
-theorem accepted {src : String} {d : Program} (h : parsePair src = some d) (n : Int) :
+theorem accepted {src : List String} {d : Program} (h : parsePair src = some d) (n : Int) :
     semantics src n = some (target d n) := by simp [semantics,h,preserves]
 
 end PyLean.Text.PairLoop

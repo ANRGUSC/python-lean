@@ -1,0 +1,71 @@
+{
+  "oracle": [
+    1,
+    0,
+    1,
+    2,
+    9,
+    44,
+    265,
+    1854,
+    14833
+  ],
+  "runs": [
+    {
+      "limit": "memory limit",
+      "method": "lean",
+      "mutant": false,
+      "peak_rss_mib": 2048.7,
+      "rc": null,
+      "seconds": 12.304,
+      "sha256": "e04c700039c053ec0863edbfe94d5fa744d6ac612efd212c2ce4f987c589f8f5",
+      "status": "memory limit"
+    },
+    {
+      "method": "nagini",
+      "mutant": false,
+      "peak_rss_mib": 748.3,
+      "rc": 1,
+      "seconds": 16.035,
+      "sha256": "9ed5a67fabae049efc77fca1c919fb8265e934dd415c7daf799a119badb97ad8",
+      "status": "tool error"
+    },
+    {
+      "method": "esbmc",
+      "mutant": false,
+      "peak_rss_mib": 161.6,
+      "rc": 0,
+      "seconds": 1.241,
+      "sha256": "7c94e96647639310c59ed4290236264e2c08bd69518338b8f8a41e31f505b4fd",
+      "status": "bounded success"
+    },
+    {
+      "limit": "memory limit",
+      "method": "lean",
+      "mutant": true,
+      "peak_rss_mib": 2050.6,
+      "rc": null,
+      "seconds": 13.357,
+      "sha256": "e5853d2b21bc55cb37aedf2629f68676751e8394eaef8a9857f685735ad698fa",
+      "status": "memory limit"
+    },
+    {
+      "method": "nagini",
+      "mutant": true,
+      "peak_rss_mib": 772.0,
+      "rc": 1,
+      "seconds": 13.793,
+      "sha256": "59815f852cc3f466a667e300dae2b84da4da00148ce3dd11e1e40aa4085f0cde",
+      "status": "tool error"
+    },
+    {
+      "method": "esbmc",
+      "mutant": true,
+      "peak_rss_mib": 161.4,
+      "rc": 1,
+      "seconds": 1.229,
+      "sha256": "cbea9b2efabcfe15385a651fbbbd0a3efc52d4a87ad0db4c3e83339143329f6a",
+      "status": "bounded failure"
+    }
+  ]
+}

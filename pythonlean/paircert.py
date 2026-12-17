@@ -61,10 +61,11 @@ namespace PyLean.Text.PairLoop.Generated
 set_option maxRecDepth 32768
 set_option maxHeartbeats 12000000
 
-def original : String := {json.dumps(src)}
+def original : List String := {json.dumps(src.split(chr(10)))}
+def originalText : String := String.intercalate "\\n" original
 def program : Program := ⟨{record(left)}, {record(right)}⟩
 
-theorem parsed : parsePair original = some program := by rfl
+theorem parsed : parsePair original = some program := by decide +kernel
 
 theorem translation (n : Int) : semantics original n = some (target program n) :=
   accepted parsed n
