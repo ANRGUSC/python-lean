@@ -3,15 +3,33 @@
 <title>Python–Lean · Verification results</title>
 <meta name="description" content="Explore the evidence for verified Python compilation, conjecture synthesis and HEFT scheduling.">
 <link rel="stylesheet" href="atlas.css"><script defer src="study.js"></script><script defer src="atlas.js"></script>
+<script defer src="repositories.js"></script><script defer src="review.js"></script>
 </head><body>
 <header><div class="wrap">
-<nav><strong><i>λ</i> Python–Lean</strong><a href="#panel">Programs</a><a href="#saga">SAGA</a><a href="#proofs">Proofs</a><a href="https://github.com/ANRGUSC/python-lean">GitHub ↗</a></nav>
+<nav><strong><i>λ</i> Python–Lean</strong><a href="#transfer">Programs</a><a href="#grid">SAGA</a><a href="#proofs">Proofs</a><a href="https://github.com/ANRGUSC/python-lean">GitHub ↗</a></nav>
 <small>ANRG · University of Southern California &nbsp; / &nbsp; 17 December 2026</small>
 <h1>Which Python programs<br>can we verify in Lean?</h1>
-<p>On 200 held-out functions, 25 compiled with a proof about the intermediate program. Only 18 matched every available Python example. The strongest application result is a theorem about an entire HEFT schedule.</p>
+<p>On four new repositories, 57 of 816 declarations earned a proof about the intermediate program. In a separate study of 39 schedulers, Lean found 714 valid schedules with a provably faster alternative.</p>
 <div class="links"><a class="primary" href="https://github.com/ANRGUSC/python-lean/blob/main/paper/Python-Lean-Transfer.pdf">Read the paper ↗</a><a href="classic.html">Earlier 120-routine study →</a></div>
 </div></header>
 <main class="wrap">
+<section id="transfer"><small>Repository transfer &nbsp; / &nbsp; Locked before evaluation</small>
+<h2>What survives a change of repository?</h2>
+<p>Each translator received the same isolated definitions. Select a package to compare how many definitions Lean accepted. The final column adds Python–Lean’s input checks. Neither count establishes Python equivalence.</p>
+<label>Package &nbsp; <select id="package-choice"></select></label>
+<div class="scroll"><table><thead><tr><th>Definitions</th><th>Earlier</th><th>Python–Lean</th><th>PastaLean</th><th>Leanfran</th><th>Gated</th></tr></thead><tbody id="package-body"></tbody></table></div>
+<p id="overlap" aria-live="polite"></p>
+<p>After evaluation, we proved two source-level contracts for string escaping and subfactorial under restricted semantics. They are separate from the locked scores.</p>
+<a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/blind.md">Inspect the protocol and failures ↗</a>
+</section>
+<section id="grid"><small>SAGA &nbsp; / &nbsp; 104 calls per scheduler</small>
+<h2>How often was a faster schedule possible?</h2>
+<p>For each valid return, Lean proves a lower bound for every feasible integer-time schedule on that input or verifies a strictly faster plan. Graphs and realized durations are fixed. The 26 finite-bandwidth controls appear separately.</p>
+<label>Scheduler &nbsp; <select style="max-width:100%" id="scheduler-choice"></select></label>
+<div class="scroll"><table><thead><tr><th>Calls</th><th>Optimal</th><th>Beaten</th><th>Invalid</th><th>Exceptions</th><th>Timeouts</th></tr></thead><tbody id="scheduler-body"></tbody></table></div>
+<p id="quality" aria-live="polite"></p>
+<a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/ledger.md">Review the validity predicate and optimality proofs ↗</a>
+</section>
 <section id="panel"><small>01 &nbsp; / &nbsp; Frozen benchmark</small>
 <h2>From source to observed behavior</h2>
 <p>Compare two compilers on the same inputs. The certificate covers execution of the generated command language. Python elaboration and primitive operations are trusted here.</p>
