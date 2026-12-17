@@ -1,0 +1,2850 @@
+{
+  "arm": "legacy",
+  "bytes_sha256": "e9e5d769e70099502bc10a3fca3e83471034ab07d7739a63dc58bd2503f3e5a5",
+  "edits_during_execution": 0,
+  "metrics": {
+    "all_match": 31,
+    "calls": 1007,
+    "certified": 49,
+    "emitted": 53,
+    "matched": 212,
+    "routines": 164,
+    "run": 297,
+    "tested": 47
+  },
+  "offline_inference_tokens": 0,
+  "rows": [
+    {
+      "id": "h0000",
+      "n": 5,
+      "name": "rolling_max",
+      "project": "humaneval",
+      "reject": "Is"
+    },
+    {
+      "cases": [
+        "h0001.0",
+        "h0001.1",
+        "h0001.2",
+        "h0001.3",
+        "h0001.4",
+        "h0001.5",
+        "h0001.6",
+        "h0001.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "If",
+        "Lt",
+        "Mult",
+        "Return",
+        "While"
+      ],
+      "id": "h0001",
+      "matched": 8,
+      "n": 8,
+      "name": "is_simple_power",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "cases": [
+        "h0002.0",
+        "h0002.1",
+        "h0002.2",
+        "h0002.3",
+        "h0002.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "If",
+        "Lt",
+        "Return",
+        "Sub",
+        "While",
+        "len"
+      ],
+      "id": "h0002",
+      "matched": 5,
+      "n": 5,
+      "name": "can_arrange",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0003",
+      "n": 8,
+      "name": "triangle_area",
+      "project": "humaneval",
+      "reject": "call round"
+    },
+    {
+      "id": "h0004",
+      "n": 6,
+      "name": "largest_prime_factor",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0005",
+      "n": 5,
+      "name": "longest",
+      "project": "humaneval",
+      "reject": "expression GeneratorExp"
+    },
+    {
+      "id": "h0006",
+      "n": 8,
+      "name": "solve",
+      "project": "humaneval",
+      "reject": "call i.isalpha"
+    },
+    {
+      "id": "h0007",
+      "n": 6,
+      "name": "order_by_points",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0008",
+      "n": 8,
+      "name": "reverse_delete",
+      "project": "humaneval",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "h0009",
+      "n": 5,
+      "name": "closest_integer",
+      "project": "humaneval",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "cases": [
+        "h0010.0",
+        "h0010.1",
+        "h0010.2",
+        "h0010.3",
+        "h0010.4",
+        "h0010.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "Return"
+      ],
+      "id": "h0010",
+      "matched": 6,
+      "n": 6,
+      "name": "below_threshold",
+      "project": "humaneval",
+      "run": 6
+    },
+    {
+      "cases": [
+        "h0011.0",
+        "h0011.1",
+        "h0011.2",
+        "h0011.3",
+        "h0011.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "Mod",
+        "Return",
+        "Sub",
+        "len",
+        "sorted"
+      ],
+      "id": "h0011",
+      "matched": 5,
+      "n": 5,
+      "name": "median",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0012",
+      "n": 8,
+      "name": "minSubArraySum",
+      "project": "humaneval",
+      "reject": "expression GeneratorExp"
+    },
+    {
+      "id": "h0013",
+      "n": 8,
+      "name": "prime_fib",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0014",
+      "n": 4,
+      "name": "concatenate",
+      "project": "humaneval",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "h0015",
+      "n": 7,
+      "name": "count_nums",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0016",
+      "n": 5,
+      "name": "solve",
+      "project": "humaneval",
+      "reject": "call bin"
+    },
+    {
+      "id": "h0017",
+      "n": 8,
+      "name": "even_odd_palindrome",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0018",
+      "n": 4,
+      "name": "generate_integers",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0019",
+      "n": 4,
+      "name": "flip_case",
+      "project": "humaneval",
+      "reject": "call string.swapcase"
+    },
+    {
+      "id": "h0020",
+      "n": 6,
+      "name": "largest_divisor",
+      "project": "humaneval",
+      "reject": "call reversed"
+    },
+    {
+      "id": "h0021",
+      "n": 7,
+      "name": "sort_third",
+      "project": "humaneval",
+      "reject": "expression Slice"
+    },
+    {
+      "id": "h0022",
+      "n": 8,
+      "name": "monotonic",
+      "project": "humaneval",
+      "reject": "expression Call"
+    },
+    {
+      "id": "h0023",
+      "n": 8,
+      "name": "maximum",
+      "project": "humaneval",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "h0024",
+      "n": 6,
+      "name": "next_smallest",
+      "project": "humaneval",
+      "reject": "call set"
+    },
+    {
+      "cases": [
+        "h0025.0",
+        "h0025.1",
+        "h0025.2",
+        "h0025.3",
+        "h0025.4",
+        "h0025.5",
+        "h0025.6",
+        "h0025.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Return",
+        "len",
+        "range"
+      ],
+      "id": "h0025",
+      "matched": 8,
+      "n": 8,
+      "name": "triples_sum_to_zero",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0026",
+      "n": 4,
+      "name": "all_prefixes",
+      "project": "humaneval",
+      "reject": "expression Slice"
+    },
+    {
+      "id": "h0027",
+      "n": 8,
+      "name": "iscube",
+      "project": "humaneval",
+      "reject": "call round"
+    },
+    {
+      "id": "h0028",
+      "n": 6,
+      "name": "count_distinct_characters",
+      "project": "humaneval",
+      "reject": "call set"
+    },
+    {
+      "cases": [
+        "h0029.0",
+        "h0029.1",
+        "h0029.2",
+        "h0029.3",
+        "h0029.4",
+        "h0029.5",
+        "h0029.6",
+        "h0029.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "If",
+        "Return"
+      ],
+      "id": "h0029",
+      "matched": 8,
+      "n": 8,
+      "name": "any_int",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0030",
+      "n": 4,
+      "name": "common",
+      "project": "humaneval",
+      "reject": "call set"
+    },
+    {
+      "id": "h0031",
+      "n": 8,
+      "name": "compare_one",
+      "project": "humaneval",
+      "reject": "call temp_a.replace"
+    },
+    {
+      "emitted": true,
+      "id": "h0032",
+      "n": 6,
+      "name": "sum_product",
+      "project": "humaneval",
+      "reject": "container return"
+    },
+    {
+      "id": "h0033",
+      "n": 8,
+      "name": "simplify",
+      "project": "humaneval",
+      "reject": "call x.split"
+    },
+    {
+      "id": "h0034",
+      "n": 4,
+      "name": "filter_by_prefix",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0035",
+      "n": 7,
+      "name": "make_palindrome",
+      "project": "humaneval",
+      "reject": "expression Slice"
+    },
+    {
+      "emitted": true,
+      "id": "h0036",
+      "n": 3,
+      "name": "mean_absolute_deviation",
+      "project": "humaneval",
+      "reject": "input type List[float]"
+    },
+    {
+      "emitted": true,
+      "id": "h0037",
+      "n": 8,
+      "name": "has_close_elements",
+      "project": "humaneval",
+      "reject": "input type List[float]"
+    },
+    {
+      "id": "h0038",
+      "n": 4,
+      "name": "string_xor",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0039",
+      "n": 8,
+      "name": "file_name_check",
+      "project": "humaneval",
+      "reject": "expression Call"
+    },
+    {
+      "cases": [
+        "h0040.0",
+        "h0040.1",
+        "h0040.2",
+        "h0040.3",
+        "h0040.4",
+        "h0040.5",
+        "h0040.6",
+        "h0040.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Return",
+        "len",
+        "range"
+      ],
+      "id": "h0040",
+      "matched": 8,
+      "n": 8,
+      "name": "pairs_sum_to_zero",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0041",
+      "n": 8,
+      "name": "valid_date",
+      "project": "humaneval",
+      "reject": "statement Try"
+    },
+    {
+      "id": "h0042",
+      "n": 4,
+      "name": "string_sequence",
+      "project": "humaneval",
+      "reject": "call ' '.join"
+    },
+    {
+      "cases": [
+        "h0043.0",
+        "h0043.1",
+        "h0043.2",
+        "h0043.3",
+        "h0043.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "Gt",
+        "If",
+        "Lt",
+        "Mult",
+        "Return",
+        "Sub",
+        "While",
+        "len"
+      ],
+      "id": "h0043",
+      "matched": 0,
+      "n": 5,
+      "name": "fix_spaces",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0044",
+      "n": 7,
+      "name": "sort_array",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Mod",
+        "Mult",
+        "NotEq",
+        "Return",
+        "Sub",
+        "len",
+        "min",
+        "range"
+      ],
+      "id": "h0045",
+      "matched": 0,
+      "n": 8,
+      "name": "minPath",
+      "project": "humaneval"
+    },
+    {
+      "cases": [
+        "h0046.0",
+        "h0046.1",
+        "h0046.2",
+        "h0046.3",
+        "h0046.4",
+        "h0046.5",
+        "h0046.6",
+        "h0046.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Mod",
+        "Return",
+        "len",
+        "range"
+      ],
+      "id": "h0046",
+      "matched": 0,
+      "n": 8,
+      "name": "prime_length",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0047",
+      "n": 0,
+      "name": "find_zero",
+      "project": "humaneval",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "h0048",
+      "n": 4,
+      "name": "remove_duplicates",
+      "project": "humaneval",
+      "reject": "statement Import"
+    },
+    {
+      "id": "h0049",
+      "n": 8,
+      "name": "pluck",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "h0050.0",
+        "h0050.1",
+        "h0050.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Return"
+      ],
+      "id": "h0050",
+      "matched": 3,
+      "n": 3,
+      "name": "max_element",
+      "project": "humaneval",
+      "run": 3
+    },
+    {
+      "id": "h0051",
+      "n": 7,
+      "name": "solution",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "cases": [
+        "h0052.0",
+        "h0052.1",
+        "h0052.2",
+        "h0052.3",
+        "h0052.4",
+        "h0052.5",
+        "h0052.6",
+        "h0052.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "Mult",
+        "Return",
+        "len",
+        "max",
+        "range"
+      ],
+      "id": "h0052",
+      "matched": 8,
+      "n": 8,
+      "name": "search",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0053",
+      "n": 5,
+      "name": "by_length",
+      "project": "humaneval",
+      "reject": "nonliteral dictionary"
+    },
+    {
+      "id": "h0054",
+      "n": 7,
+      "name": "histogram",
+      "project": "humaneval",
+      "reject": "call test.split"
+    },
+    {
+      "cases": [
+        "h0055.0",
+        "h0055.1",
+        "h0055.2",
+        "h0055.3",
+        "h0055.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Return"
+      ],
+      "id": "h0055",
+      "matched": 5,
+      "n": 5,
+      "name": "add",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0056",
+      "n": 0,
+      "name": "decode_shift",
+      "project": "humaneval",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "h0057",
+      "n": 8,
+      "name": "fizz_buzz",
+      "project": "humaneval",
+      "reject": "call ''.join"
+    },
+    {
+      "cases": [
+        "h0058.0",
+        "h0058.1",
+        "h0058.2",
+        "h0058.3",
+        "h0058.4",
+        "h0058.5",
+        "h0058.6",
+        "h0058.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Return",
+        "Sub"
+      ],
+      "id": "h0058",
+      "matched": 0,
+      "n": 8,
+      "name": "correct_bracketing",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0059",
+      "n": 7,
+      "name": "sorted_list_sum",
+      "project": "humaneval",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "h0060",
+      "n": 5,
+      "name": "add_elements",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0061",
+      "n": 6,
+      "name": "sort_numbers",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0062",
+      "n": 8,
+      "name": "match_parens",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "h0063.0",
+        "h0063.1",
+        "h0063.2",
+        "h0063.3",
+        "h0063.4",
+        "h0063.5",
+        "h0063.6",
+        "h0063.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Return"
+      ],
+      "id": "h0063",
+      "matched": 8,
+      "n": 8,
+      "name": "below_zero",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "cases": [
+        "h0064.0",
+        "h0064.1",
+        "h0064.2",
+        "h0064.3",
+        "h0064.4",
+        "h0064.5",
+        "h0064.6",
+        "h0064.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Mod",
+        "Return",
+        "Sub",
+        "range"
+      ],
+      "id": "h0064",
+      "matched": 7,
+      "n": 8,
+      "name": "is_prime",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "cases": [
+        "h0065.0",
+        "h0065.1",
+        "h0065.2",
+        "h0065.3",
+        "h0065.4",
+        "h0065.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Return",
+        "range"
+      ],
+      "id": "h0065",
+      "matched": 6,
+      "n": 6,
+      "name": "fib4",
+      "project": "humaneval",
+      "run": 6
+    },
+    {
+      "cases": [
+        "h0066.0",
+        "h0066.1",
+        "h0066.2",
+        "h0066.3",
+        "h0066.4",
+        "h0066.5",
+        "h0066.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "If",
+        "Return",
+        "Sub",
+        "recursion"
+      ],
+      "id": "h0066",
+      "matched": 7,
+      "n": 7,
+      "name": "fibfib",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "id": "h0067",
+      "n": 8,
+      "name": "encrypt",
+      "project": "humaneval",
+      "reject": "call d.index"
+    },
+    {
+      "id": "h0068",
+      "n": 0,
+      "name": "decode_cyclic",
+      "project": "humaneval",
+      "reject": "effectful helper"
+    },
+    {
+      "cases": [
+        "h0069.0",
+        "h0069.1",
+        "h0069.2",
+        "h0069.3",
+        "h0069.4",
+        "h0069.5",
+        "h0069.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Return",
+        "range",
+        "sum"
+      ],
+      "id": "h0069",
+      "matched": 7,
+      "n": 7,
+      "name": "sum_to_n",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "id": "h0070",
+      "n": 4,
+      "name": "get_max_triples",
+      "project": "humaneval",
+      "reject": "in-place container"
+    },
+    {
+      "id": "h0071",
+      "n": 5,
+      "name": "find_closest_elements",
+      "project": "humaneval",
+      "reject": "Is"
+    },
+    {
+      "id": "h0072",
+      "n": 4,
+      "name": "string_to_md5",
+      "project": "humaneval",
+      "reject": "statement Import"
+    },
+    {
+      "id": "h0073",
+      "n": 6,
+      "name": "parse_music",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0074",
+      "n": 8,
+      "name": "prod_signs",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "h0075.0",
+        "h0075.1",
+        "h0075.2",
+        "h0075.3",
+        "h0075.4",
+        "h0075.5",
+        "h0075.6",
+        "h0075.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Return",
+        "Sub",
+        "len",
+        "range"
+      ],
+      "id": "h0075",
+      "matched": 0,
+      "n": 8,
+      "name": "is_happy",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "cases": [
+        "h0076.0",
+        "h0076.1",
+        "h0076.2",
+        "h0076.3",
+        "h0076.4",
+        "h0076.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "Gt",
+        "If",
+        "Lt",
+        "NotEq",
+        "Return",
+        "Sub",
+        "While",
+        "len",
+        "sum"
+      ],
+      "id": "h0076",
+      "matched": 6,
+      "n": 6,
+      "name": "will_it_fly",
+      "project": "humaneval",
+      "run": 6
+    },
+    {
+      "cases": [
+        "h0077.0",
+        "h0077.1",
+        "h0077.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "Mod",
+        "Return"
+      ],
+      "id": "h0077",
+      "matched": 0,
+      "n": 3,
+      "name": "truncate_number",
+      "project": "humaneval",
+      "run": 3
+    },
+    {
+      "id": "h0078",
+      "n": 3,
+      "name": "parse_nested_parens",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0079",
+      "n": 7,
+      "name": "bf",
+      "project": "humaneval",
+      "reject": "call planet_names.index"
+    },
+    {
+      "id": "h0080",
+      "n": 6,
+      "name": "get_row",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "h0081.0",
+        "h0081.1",
+        "h0081.2",
+        "h0081.3",
+        "h0081.4",
+        "h0081.5",
+        "h0081.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Expr",
+        "For",
+        "Mod",
+        "Mult",
+        "Return",
+        "range"
+      ],
+      "id": "h0081",
+      "matched": 6,
+      "n": 7,
+      "name": "modp",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "id": "h0082",
+      "n": 3,
+      "name": "do_algebra",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "cases": [
+        "h0083.0",
+        "h0083.1",
+        "h0083.2",
+        "h0083.3",
+        "h0083.4",
+        "h0083.5",
+        "h0083.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "If",
+        "In",
+        "Return",
+        "len",
+        "range"
+      ],
+      "id": "h0083",
+      "matched": 0,
+      "n": 7,
+      "name": "count_upper",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "id": "h0084",
+      "n": 6,
+      "name": "get_positive",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0085",
+      "n": 6,
+      "name": "check_dict_case",
+      "project": "humaneval",
+      "reject": "call dict.keys"
+    },
+    {
+      "id": "h0086",
+      "n": 6,
+      "name": "change_base",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "id": "h0087",
+      "n": 0,
+      "name": "intersection",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0088",
+      "n": 6,
+      "name": "cycpattern_check",
+      "project": "humaneval",
+      "reject": "expression Slice"
+    },
+    {
+      "id": "h0089",
+      "n": 1,
+      "name": "unique",
+      "project": "humaneval",
+      "reject": "call set"
+    },
+    {
+      "id": "h0090",
+      "n": 5,
+      "name": "max_fill",
+      "project": "humaneval",
+      "reject": "statement Import"
+    },
+    {
+      "cases": [
+        "h0091.0",
+        "h0091.1",
+        "h0091.2",
+        "h0091.3",
+        "h0091.4",
+        "h0091.5",
+        "h0091.6",
+        "h0091.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Mod",
+        "Return",
+        "Sub",
+        "range"
+      ],
+      "id": "h0091",
+      "matched": 0,
+      "n": 8,
+      "name": "tri",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "cases": [
+        "h0092.0",
+        "h0092.1",
+        "h0092.2",
+        "h0092.3",
+        "h0092.4",
+        "h0092.5",
+        "h0092.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "Mod",
+        "Return"
+      ],
+      "id": "h0092",
+      "matched": 7,
+      "n": 7,
+      "name": "exchange",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "id": "h0093",
+      "n": 7,
+      "name": "is_bored",
+      "project": "humaneval",
+      "reject": "statement Import"
+    },
+    {
+      "cases": [
+        "h0094.0",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "If",
+        "LtE",
+        "Return",
+        "len"
+      ],
+      "id": "h0094",
+      "matched": 1,
+      "n": 8,
+      "name": "total_match",
+      "project": "humaneval",
+      "run": 1
+    },
+    {
+      "id": "h0095",
+      "n": 5,
+      "name": "move_one_ball",
+      "project": "humaneval",
+      "reject": "call arr.index"
+    },
+    {
+      "cases": [
+        "h0096.0",
+        "h0096.1",
+        "h0096.2",
+        "h0096.3",
+        "h0096.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Return"
+      ],
+      "id": "h0096",
+      "matched": 5,
+      "n": 5,
+      "name": "incr_list",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0097",
+      "n": 5,
+      "name": "factorize",
+      "project": "humaneval",
+      "reject": "statement Import"
+    },
+    {
+      "cases": [
+        "h0098.0",
+        "h0098.1",
+        "h0098.2",
+        "h0098.3",
+        "h0098.4",
+        "h0098.5",
+        "h0098.6",
+        "h0098.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Mod",
+        "NotEq",
+        "Pow",
+        "Return",
+        "len",
+        "range",
+        "sum"
+      ],
+      "id": "h0098",
+      "matched": 8,
+      "n": 8,
+      "name": "sum_squares",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0099",
+      "n": 5,
+      "name": "filter_integers",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0100",
+      "n": 8,
+      "name": "digitSum",
+      "project": "humaneval",
+      "reject": "call char.isupper"
+    },
+    {
+      "id": "h0101",
+      "n": 4,
+      "name": "sort_even",
+      "project": "humaneval",
+      "reject": "expression Slice"
+    },
+    {
+      "cases": [
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "input: constant list"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Return"
+      ],
+      "id": "h0102",
+      "matched": 0,
+      "n": 6,
+      "name": "numerical_letter_grade",
+      "project": "humaneval"
+    },
+    {
+      "cases": [
+        "h0103.0",
+        "h0103.1",
+        "h0103.2",
+        "h0103.3",
+        "h0103.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "Pow",
+        "Return"
+      ],
+      "id": "h0103",
+      "matched": 5,
+      "n": 5,
+      "name": "car_race_collision",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0104",
+      "n": 4,
+      "name": "compare",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0105",
+      "n": 8,
+      "name": "x_or_y",
+      "project": "humaneval",
+      "reject": "statement For"
+    },
+    {
+      "cases": [
+        "h0106.0",
+        "h0106.1",
+        "h0106.2",
+        "h0106.3",
+        "h0106.4",
+        "h0106.5",
+        "h0106.6",
+        "h0106.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "If",
+        "NotEq",
+        "Return",
+        "Sub",
+        "len",
+        "range"
+      ],
+      "id": "h0106",
+      "matched": 8,
+      "n": 8,
+      "name": "smallest_change",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "cases": [
+        "h0107.0",
+        "h0107.1",
+        "h0107.2",
+        "h0107.3",
+        "h0107.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "If",
+        "Return",
+        "Sub",
+        "recursion"
+      ],
+      "id": "h0107",
+      "matched": 5,
+      "n": 5,
+      "name": "fib",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0108",
+      "n": 4,
+      "name": "add",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "cases": [
+        "h0109.0",
+        "h0109.1",
+        "h0109.2",
+        "h0109.3",
+        "h0109.4",
+        "h0109.5",
+        "h0109.6",
+        "h0109.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "Mod",
+        "Mult",
+        "Return",
+        "abs"
+      ],
+      "id": "h0109",
+      "matched": 8,
+      "n": 8,
+      "name": "multiply",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0110",
+      "n": 5,
+      "name": "derivative",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0111",
+      "n": 4,
+      "name": "f",
+      "project": "humaneval",
+      "reject": "in-place container"
+    },
+    {
+      "id": "h0112",
+      "n": 7,
+      "name": "specialFilter",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "id": "h0113",
+      "n": 4,
+      "name": "separate_paren_groups",
+      "project": "humaneval",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "h0114",
+      "n": 4,
+      "name": "unique_digits",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "cases": [
+        "h0115.0",
+        "h0115.1",
+        "h0115.2",
+        "h0115.3",
+        "h0115.4",
+        "h0115.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Expr",
+        "Mod",
+        "Return",
+        "While"
+      ],
+      "id": "h0115",
+      "matched": 6,
+      "n": 6,
+      "name": "greatest_common_divisor",
+      "project": "humaneval",
+      "run": 6
+    },
+    {
+      "cases": [
+        "h0116.0",
+        "h0116.1",
+        "h0116.2",
+        "h0116.3",
+        "h0116.4",
+        "h0116.5",
+        "h0116.6",
+        "h0116.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "Gt",
+        "If",
+        "Mod",
+        "Return",
+        "Sub"
+      ],
+      "id": "h0116",
+      "matched": 8,
+      "n": 8,
+      "name": "choose_num",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0117",
+      "n": 6,
+      "name": "double_the_difference",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0118",
+      "n": 7,
+      "name": "remove_vowels",
+      "project": "humaneval",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "h0119",
+      "n": 8,
+      "name": "largest_smallest_integers",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0120",
+      "n": 5,
+      "name": "is_multiply_prime",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "h0121.0",
+        "h0121.1",
+        "h0121.2",
+        "h0121.3",
+        "h0121.4",
+        "h0121.5",
+        "h0121.6",
+        "h0121.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "GtE",
+        "Mod",
+        "Return"
+      ],
+      "id": "h0121",
+      "matched": 8,
+      "n": 8,
+      "name": "is_equal_to_sum_even",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "cases": [
+        "h0122.0",
+        "h0122.1",
+        "h0122.2",
+        "h0122.3",
+        "h0122.4",
+        "h0122.5",
+        "h0122.6",
+        "h0122.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Return",
+        "Sub"
+      ],
+      "id": "h0122",
+      "matched": 0,
+      "n": 8,
+      "name": "correct_bracketing",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0123",
+      "n": 5,
+      "name": "intersperse",
+      "project": "humaneval",
+      "reject": "expression Slice"
+    },
+    {
+      "id": "h0124",
+      "n": 7,
+      "name": "select_words",
+      "project": "humaneval",
+      "reject": "call s.split"
+    },
+    {
+      "id": "h0125",
+      "n": 7,
+      "name": "sort_array",
+      "project": "humaneval",
+      "reject": "expression Call"
+    },
+    {
+      "id": "h0126",
+      "n": 8,
+      "name": "find_max",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "h0127",
+      "n": 8,
+      "name": "int_to_mini_roman",
+      "project": "humaneval",
+      "reject": "call res.lower"
+    },
+    {
+      "id": "h0128",
+      "n": 7,
+      "name": "fruit_distribution",
+      "project": "humaneval",
+      "reject": "call s.split"
+    },
+    {
+      "id": "h0129",
+      "n": 8,
+      "name": "is_sorted",
+      "project": "humaneval",
+      "reject": "call dict"
+    },
+    {
+      "id": "h0130",
+      "n": 8,
+      "name": "same_chars",
+      "project": "humaneval",
+      "reject": "call set"
+    },
+    {
+      "id": "h0131",
+      "n": 8,
+      "name": "get_closest_vowel",
+      "project": "humaneval",
+      "reject": "expression Set"
+    },
+    {
+      "id": "h0132",
+      "n": 8,
+      "name": "Strongest_Extension",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "cases": [
+        "h0133.0",
+        "h0133.1",
+        "h0133.2",
+        "h0133.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "Return",
+        "len"
+      ],
+      "id": "h0133",
+      "matched": 0,
+      "n": 4,
+      "name": "strlen",
+      "project": "humaneval",
+      "run": 4
+    },
+    {
+      "id": "h0134",
+      "n": 6,
+      "name": "filter_by_substring",
+      "project": "humaneval",
+      "reject": "filtered generator"
+    },
+    {
+      "id": "h0135",
+      "n": 5,
+      "name": "circular_shift",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "id": "h0136",
+      "n": 7,
+      "name": "digits",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "id": "h0137",
+      "n": 6,
+      "name": "words_string",
+      "project": "humaneval",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "h0138",
+      "n": 8,
+      "name": "sum_squares",
+      "project": "humaneval",
+      "reject": "statement Import"
+    },
+    {
+      "cases": [
+        "h0139.0",
+        "h0139.1",
+        "h0139.2",
+        "h0139.3",
+        "h0139.4",
+        "h0139.5",
+        "h0139.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "If",
+        "In",
+        "Return"
+      ],
+      "id": "h0139",
+      "matched": 0,
+      "n": 7,
+      "name": "vowels_count",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "cases": [
+        "h0140.0",
+        "h0140.1",
+        "h0140.2",
+        "h0140.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "Gt",
+        "If",
+        "Mod",
+        "Mult",
+        "Return",
+        "While",
+        "int",
+        "sorted"
+      ],
+      "id": "h0140",
+      "matched": 1,
+      "n": 4,
+      "name": "get_odd_collatz",
+      "project": "humaneval",
+      "run": 4
+    },
+    {
+      "cases": [
+        "h0141.0",
+        "h0141.1",
+        "h0141.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Div",
+        "Expr",
+        "Mult",
+        "Return"
+      ],
+      "id": "h0141",
+      "matched": 3,
+      "n": 3,
+      "name": "triangle_area",
+      "project": "humaneval",
+      "run": 3
+    },
+    {
+      "cases": [
+        "h0142.0",
+        "h0142.1",
+        "h0142.2",
+        "h0142.3",
+        "h0142.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "If",
+        "Mult",
+        "Pow",
+        "Return",
+        "Sub"
+      ],
+      "id": "h0142",
+      "matched": 5,
+      "n": 5,
+      "name": "starts_one_ends",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0143",
+      "n": 6,
+      "name": "encode",
+      "project": "humaneval",
+      "reject": "call dict"
+    },
+    {
+      "cases": [
+        "h0144.0",
+        "h0144.1",
+        "h0144.2",
+        "h0144.3",
+        "h0144.4",
+        "h0144.5",
+        "h0144.6",
+        "h0144.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "Mult",
+        "Return"
+      ],
+      "id": "h0144",
+      "matched": 8,
+      "n": 8,
+      "name": "right_angle_triangle",
+      "project": "humaneval",
+      "run": 8
+    },
+    {
+      "id": "h0145",
+      "n": 8,
+      "name": "skjkasdkd",
+      "project": "humaneval",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "h0146.0",
+        "h0146.1",
+        "h0146.2",
+        "h0146.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "Mult",
+        "Return",
+        "range"
+      ],
+      "id": "h0146",
+      "matched": 4,
+      "n": 4,
+      "name": "special_factorial",
+      "project": "humaneval",
+      "run": 4
+    },
+    {
+      "id": "h0147",
+      "n": 3,
+      "name": "odd_count",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "id": "h0148",
+      "n": 8,
+      "name": "is_nested",
+      "project": "humaneval",
+      "reject": "statement Expr"
+    },
+    {
+      "emitted": true,
+      "id": "h0149",
+      "n": 5,
+      "name": "rescale_to_unit",
+      "project": "humaneval",
+      "reject": "input type List[float]"
+    },
+    {
+      "id": "h0150",
+      "n": 8,
+      "name": "rounded_avg",
+      "project": "humaneval",
+      "reject": "call bin"
+    },
+    {
+      "id": "h0151",
+      "n": 4,
+      "name": "decimal_to_binary",
+      "project": "humaneval",
+      "reject": "call bin"
+    },
+    {
+      "cases": [
+        "h0152.0",
+        "h0152.1",
+        "h0152.2",
+        "h0152.3",
+        "h0152.4",
+        "h0152.5",
+        "h0152.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "If",
+        "In",
+        "Return",
+        "len",
+        "range"
+      ],
+      "id": "h0152",
+      "matched": 0,
+      "n": 7,
+      "name": "hex_key",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "id": "h0153",
+      "n": 8,
+      "name": "even_odd_count",
+      "project": "humaneval",
+      "reject": "call str"
+    },
+    {
+      "cases": [
+        "h0154.0",
+        "h0154.1",
+        "h0154.2",
+        "h0154.3",
+        "h0154.4",
+        "h0154.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "If",
+        "LtE",
+        "Return",
+        "Sub"
+      ],
+      "id": "h0154",
+      "matched": 6,
+      "n": 6,
+      "name": "eat",
+      "project": "humaneval",
+      "run": 6
+    },
+    {
+      "id": "h0155",
+      "n": 7,
+      "name": "how_many_times",
+      "project": "humaneval",
+      "reject": "expression Slice"
+    },
+    {
+      "id": "h0156",
+      "n": 8,
+      "name": "strange_sort_list",
+      "project": "humaneval",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "h0157",
+      "n": 8,
+      "name": "split_words",
+      "project": "humaneval",
+      "reject": "call txt.split"
+    },
+    {
+      "cases": [
+        "h0158.0",
+        "h0158.1",
+        "h0158.2",
+        "h0158.3",
+        "h0158.4",
+        "h0158.5",
+        "h0158.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "For",
+        "If",
+        "NotEq",
+        "Return",
+        "Sub",
+        "len",
+        "range"
+      ],
+      "id": "h0158",
+      "matched": 0,
+      "n": 7,
+      "name": "is_palindrome",
+      "project": "humaneval",
+      "run": 7
+    },
+    {
+      "id": "h0159",
+      "n": 7,
+      "name": "words_in_sentence",
+      "project": "humaneval",
+      "reject": "call sentence.split"
+    },
+    {
+      "id": "h0160",
+      "n": 7,
+      "name": "anti_shuffle",
+      "project": "humaneval",
+      "reject": "call ' '.join"
+    },
+    {
+      "id": "h0161",
+      "n": 8,
+      "name": "count_up_to",
+      "project": "humaneval",
+      "reject": "statement Break"
+    },
+    {
+      "cases": [
+        "h0162.0",
+        "h0162.1",
+        "h0162.2",
+        "h0162.3",
+        "h0162.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Mult",
+        "Return",
+        "range"
+      ],
+      "id": "h0162",
+      "matched": 5,
+      "n": 5,
+      "name": "make_a_pile",
+      "project": "humaneval",
+      "run": 5
+    },
+    {
+      "id": "h0163",
+      "n": 8,
+      "name": "check_if_last_char_is_a_letter",
+      "project": "humaneval",
+      "reject": "call txt.split"
+    }
+  ],
+  "split": "humaneval",
+  "witnesses": [
+    {
+      "args": [
+        "Example"
+      ],
+      "lean": "error !intrinsic len|s[69, 120, 97, 109, 112, 108, 101]",
+      "probe": "h0043.0",
+      "python": "s[69, 120, 97, 109, 112, 108, 101]|s[69, 120, 97, 109, 112, 108, 101]"
+    },
+    {
+      "args": [
+        "Mudasir Hanif "
+      ],
+      "lean": "error !intrinsic len|s[77, 117, 100, 97, 115, 105, 114, 32, 72, 97, 110, 105, 102, 32]",
+      "probe": "h0043.1",
+      "python": "s[77, 117, 100, 97, 115, 105, 114, 95, 72, 97, 110, 105, 102, 95]|s[77, 117, 100, 97, 115, 105, 114, 32, 72, 97, 110, 105, 102, 32]"
+    },
+    {
+      "args": [
+        "Yellow Yellow  Dirty  Fellow"
+      ],
+      "lean": "error !intrinsic len|s[89, 101, 108, 108, 111, 119, 32, 89, 101, 108, 108, 111, 119, 32, 32, 68, 105, 114, 116, 121, 32, 32, 70, 101, 108, 108, 111, 119]",
+      "probe": "h0043.2",
+      "python": "s[89, 101, 108, 108, 111, 119, 95, 89, 101, 108, 108, 111, 119, 95, 95, 68, 105, 114, 116, 121, 95, 95, 70, 101, 108, 108, 111, 119]|s[89, 101, 108, 108, 111, 119, 32, 89, 101, 108, 108, 111, 119, 32, 32, 68, 105, 114, 116, 121, 32, 32, 70, 101, 108, 108, 111, 119]"
+    },
+    {
+      "args": [
+        "Exa   mple"
+      ],
+      "lean": "error !intrinsic len|s[69, 120, 97, 32, 32, 32, 109, 112, 108, 101]",
+      "probe": "h0043.3",
+      "python": "s[69, 120, 97, 45, 109, 112, 108, 101]|s[69, 120, 97, 32, 32, 32, 109, 112, 108, 101]"
+    },
+    {
+      "args": [
+        "   Exa 1 2 2 mple"
+      ],
+      "lean": "error !intrinsic len|s[32, 32, 32, 69, 120, 97, 32, 49, 32, 50, 32, 50, 32, 109, 112, 108, 101]",
+      "probe": "h0043.4",
+      "python": "s[45, 69, 120, 97, 95, 49, 95, 50, 95, 50, 95, 109, 112, 108, 101]|s[32, 32, 32, 69, 120, 97, 32, 49, 32, 50, 32, 50, 32, 109, 112, 108, 101]"
+    },
+    {
+      "args": [
+        "Hello"
+      ],
+      "lean": "error !intrinsic len|s[72, 101, 108, 108, 111]",
+      "probe": "h0046.0",
+      "python": "true|s[72, 101, 108, 108, 111]"
+    },
+    {
+      "args": [
+        "abcdcba"
+      ],
+      "lean": "error !intrinsic len|s[97, 98, 99, 100, 99, 98, 97]",
+      "probe": "h0046.1",
+      "python": "true|s[97, 98, 99, 100, 99, 98, 97]"
+    },
+    {
+      "args": [
+        "kittens"
+      ],
+      "lean": "error !intrinsic len|s[107, 105, 116, 116, 101, 110, 115]",
+      "probe": "h0046.2",
+      "python": "true|s[107, 105, 116, 116, 101, 110, 115]"
+    },
+    {
+      "args": [
+        "orange"
+      ],
+      "lean": "error !intrinsic len|s[111, 114, 97, 110, 103, 101]",
+      "probe": "h0046.3",
+      "python": "false|s[111, 114, 97, 110, 103, 101]"
+    },
+    {
+      "args": [
+        "wow"
+      ],
+      "lean": "error !intrinsic len|s[119, 111, 119]",
+      "probe": "h0046.4",
+      "python": "true|s[119, 111, 119]"
+    },
+    {
+      "args": [
+        "world"
+      ],
+      "lean": "error !intrinsic len|s[119, 111, 114, 108, 100]",
+      "probe": "h0046.5",
+      "python": "true|s[119, 111, 114, 108, 100]"
+    },
+    {
+      "args": [
+        "MadaM"
+      ],
+      "lean": "error !intrinsic len|s[77, 97, 100, 97, 77]",
+      "probe": "h0046.6",
+      "python": "true|s[77, 97, 100, 97, 77]"
+    },
+    {
+      "args": [
+        "Wow"
+      ],
+      "lean": "error !intrinsic len|s[87, 111, 119]",
+      "probe": "h0046.7",
+      "python": "true|s[87, 111, 119]"
+    },
+    {
+      "args": [
+        "("
+      ],
+      "lean": "error !intrinsic len|s[40]",
+      "probe": "h0058.0",
+      "python": "false|s[40]"
+    },
+    {
+      "args": [
+        "()"
+      ],
+      "lean": "error !intrinsic len|s[40, 41]",
+      "probe": "h0058.1",
+      "python": "true|s[40, 41]"
+    },
+    {
+      "args": [
+        "(()())"
+      ],
+      "lean": "error !intrinsic len|s[40, 40, 41, 40, 41, 41]",
+      "probe": "h0058.2",
+      "python": "true|s[40, 40, 41, 40, 41, 41]"
+    },
+    {
+      "args": [
+        ")(()"
+      ],
+      "lean": "error !intrinsic len|s[41, 40, 40, 41]",
+      "probe": "h0058.3",
+      "python": "false|s[41, 40, 40, 41]"
+    },
+    {
+      "args": [
+        "()()(()())()"
+      ],
+      "lean": "error !intrinsic len|s[40, 41, 40, 41, 40, 40, 41, 40, 41, 41, 40, 41]",
+      "probe": "h0058.4",
+      "python": "true|s[40, 41, 40, 41, 40, 40, 41, 40, 41, 41, 40, 41]"
+    },
+    {
+      "args": [
+        "()()((()()())())(()()(()))"
+      ],
+      "lean": "error !intrinsic len|s[40, 41, 40, 41, 40, 40, 40, 41, 40, 41, 40, 41, 41, 40, 41, 41, 40, 40, 41, 40, 41, 40, 40, 41, 41, 41]",
+      "probe": "h0058.5",
+      "python": "true|s[40, 41, 40, 41, 40, 40, 40, 41, 40, 41, 40, 41, 41, 40, 41, 41, 40, 40, 41, 40, 41, 40, 40, 41, 41, 41]"
+    },
+    {
+      "args": [
+        "((()())))"
+      ],
+      "lean": "error !intrinsic len|s[40, 40, 40, 41, 40, 41, 41, 41, 41]",
+      "probe": "h0058.6",
+      "python": "false|s[40, 40, 40, 41, 40, 41, 41, 41, 41]"
+    },
+    {
+      "args": [
+        "(((("
+      ],
+      "lean": "error !intrinsic len|s[40, 40, 40, 40]",
+      "probe": "h0058.7",
+      "python": "false|s[40, 40, 40, 40]"
+    },
+    {
+      "args": [
+        13441
+      ],
+      "lean": "error !iteration|i13441",
+      "probe": "h0064.3",
+      "python": "true|i13441"
+    },
+    {
+      "args": [
+        "a"
+      ],
+      "lean": "error !intrinsic len|s[97]",
+      "probe": "h0075.0",
+      "python": "false|s[97]"
+    },
+    {
+      "args": [
+        "aa"
+      ],
+      "lean": "error !intrinsic len|s[97, 97]",
+      "probe": "h0075.1",
+      "python": "false|s[97, 97]"
+    },
+    {
+      "args": [
+        "abcd"
+      ],
+      "lean": "error !intrinsic len|s[97, 98, 99, 100]",
+      "probe": "h0075.2",
+      "python": "true|s[97, 98, 99, 100]"
+    },
+    {
+      "args": [
+        "aabb"
+      ],
+      "lean": "error !intrinsic len|s[97, 97, 98, 98]",
+      "probe": "h0075.3",
+      "python": "false|s[97, 97, 98, 98]"
+    },
+    {
+      "args": [
+        "adb"
+      ],
+      "lean": "error !intrinsic len|s[97, 100, 98]",
+      "probe": "h0075.4",
+      "python": "true|s[97, 100, 98]"
+    },
+    {
+      "args": [
+        "xyy"
+      ],
+      "lean": "error !intrinsic len|s[120, 121, 121]",
+      "probe": "h0075.5",
+      "python": "false|s[120, 121, 121]"
+    },
+    {
+      "args": [
+        "iopaxpoi"
+      ],
+      "lean": "error !intrinsic len|s[105, 111, 112, 97, 120, 112, 111, 105]",
+      "probe": "h0075.6",
+      "python": "true|s[105, 111, 112, 97, 120, 112, 111, 105]"
+    },
+    {
+      "args": [
+        "iopaxioi"
+      ],
+      "lean": "error !intrinsic len|s[105, 111, 112, 97, 120, 105, 111, 105]",
+      "probe": "h0075.7",
+      "python": "false|s[105, 111, 112, 97, 120, 105, 111, 105]"
+    },
+    {
+      "args": [
+        3.5
+      ],
+      "lean": "error !float operator|f4615063718147915776",
+      "probe": "h0077.0",
+      "python": "f4602678819172646912|f4615063718147915776"
+    },
+    {
+      "args": [
+        1.33
+      ],
+      "lean": "error !float operator|f4608668606677049672",
+      "probe": "h0077.1",
+      "python": "f4599616371426034976|f4608668606677049672"
+    },
+    {
+      "args": [
+        123.456
+      ],
+      "lean": "error !float operator|f4638387860618067575",
+      "probe": "h0077.2",
+      "python": "f4601886185638229760|f4638387860618067575"
+    },
+    {
+      "args": [
+        1101,
+        101
+      ],
+      "lean": "error !iteration|i1101|i101",
+      "probe": "h0081.1",
+      "python": "i2|i1101|i101"
+    },
+    {
+      "args": [
+        "aBCdEf"
+      ],
+      "lean": "error !intrinsic len|s[97, 66, 67, 100, 69, 102]",
+      "probe": "h0083.0",
+      "python": "i1|s[97, 66, 67, 100, 69, 102]"
+    },
+    {
+      "args": [
+        "abcdefg"
+      ],
+      "lean": "error !intrinsic len|s[97, 98, 99, 100, 101, 102, 103]",
+      "probe": "h0083.1",
+      "python": "i0|s[97, 98, 99, 100, 101, 102, 103]"
+    },
+    {
+      "args": [
+        "dBBE"
+      ],
+      "lean": "error !intrinsic len|s[100, 66, 66, 69]",
+      "probe": "h0083.2",
+      "python": "i0|s[100, 66, 66, 69]"
+    },
+    {
+      "args": [
+        "B"
+      ],
+      "lean": "error !intrinsic len|s[66]",
+      "probe": "h0083.3",
+      "python": "i0|s[66]"
+    },
+    {
+      "args": [
+        "U"
+      ],
+      "lean": "error !intrinsic len|s[85]",
+      "probe": "h0083.4",
+      "python": "i1|s[85]"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "lean": "error !intrinsic len|s[]",
+      "probe": "h0083.5",
+      "python": "i0|s[]"
+    },
+    {
+      "args": [
+        "EEEE"
+      ],
+      "lean": "error !intrinsic len|s[69, 69, 69, 69]",
+      "probe": "h0083.6",
+      "python": "i2|s[69, 69, 69, 69]"
+    },
+    {
+      "args": [
+        3
+      ],
+      "lean": "error TypeError|i3",
+      "probe": "h0091.0",
+      "python": "!unobserved list|i3"
+    },
+    {
+      "args": [
+        4
+      ],
+      "lean": "error TypeError|i4",
+      "probe": "h0091.1",
+      "python": "!unobserved list|i4"
+    },
+    {
+      "args": [
+        5
+      ],
+      "lean": "error TypeError|i5",
+      "probe": "h0091.2",
+      "python": "!unobserved list|i5"
+    },
+    {
+      "args": [
+        6
+      ],
+      "lean": "error TypeError|i6",
+      "probe": "h0091.3",
+      "python": "!unobserved list|i6"
+    },
+    {
+      "args": [
+        7
+      ],
+      "lean": "error TypeError|i7",
+      "probe": "h0091.4",
+      "python": "!unobserved list|i7"
+    },
+    {
+      "args": [
+        8
+      ],
+      "lean": "error TypeError|i8",
+      "probe": "h0091.5",
+      "python": "!unobserved list|i8"
+    },
+    {
+      "args": [
+        9
+      ],
+      "lean": "error TypeError|i9",
+      "probe": "h0091.6",
+      "python": "!unobserved list|i9"
+    },
+    {
+      "args": [
+        20
+      ],
+      "lean": "error TypeError|i20",
+      "probe": "h0091.7",
+      "python": "!unobserved list|i20"
+    },
+    {
+      "args": [
+        "<"
+      ],
+      "lean": "error !intrinsic len|s[60]",
+      "probe": "h0122.0",
+      "python": "false|s[60]"
+    },
+    {
+      "args": [
+        "<>"
+      ],
+      "lean": "error !intrinsic len|s[60, 62]",
+      "probe": "h0122.1",
+      "python": "true|s[60, 62]"
+    },
+    {
+      "args": [
+        "<<><>>"
+      ],
+      "lean": "error !intrinsic len|s[60, 60, 62, 60, 62, 62]",
+      "probe": "h0122.2",
+      "python": "true|s[60, 60, 62, 60, 62, 62]"
+    },
+    {
+      "args": [
+        "><<>"
+      ],
+      "lean": "error !intrinsic len|s[62, 60, 60, 62]",
+      "probe": "h0122.3",
+      "python": "false|s[62, 60, 60, 62]"
+    },
+    {
+      "args": [
+        "<><><<><>><>"
+      ],
+      "lean": "error !intrinsic len|s[60, 62, 60, 62, 60, 60, 62, 60, 62, 62, 60, 62]",
+      "probe": "h0122.4",
+      "python": "true|s[60, 62, 60, 62, 60, 60, 62, 60, 62, 62, 60, 62]"
+    },
+    {
+      "args": [
+        "<><><<<><><>><>><<><><<>>>"
+      ],
+      "lean": "error !intrinsic len|s[60, 62, 60, 62, 60, 60, 60, 62, 60, 62, 60, 62, 62, 60, 62, 62, 60, 60, 62, 60, 62, 60, 60, 62, 62, 62]",
+      "probe": "h0122.5",
+      "python": "true|s[60, 62, 60, 62, 60, 60, 60, 62, 60, 62, 60, 62, 62, 60, 62, 62, 60, 60, 62, 60, 62, 60, 60, 62, 62, 62]"
+    },
+    {
+      "args": [
+        "<<<><>>>>"
+      ],
+      "lean": "error !intrinsic len|s[60, 60, 60, 62, 60, 62, 62, 62, 62]",
+      "probe": "h0122.6",
+      "python": "false|s[60, 60, 60, 62, 60, 62, 62, 62, 62]"
+    },
+    {
+      "args": [
+        "<<<<"
+      ],
+      "lean": "error !intrinsic len|s[60, 60, 60, 60]",
+      "probe": "h0122.7",
+      "python": "false|s[60, 60, 60, 60]"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "lean": "error !intrinsic len|s[]",
+      "probe": "h0133.0",
+      "python": "i0|s[]"
+    },
+    {
+      "args": [
+        "abc"
+      ],
+      "lean": "error !intrinsic len|s[97, 98, 99]",
+      "probe": "h0133.1",
+      "python": "i3|s[97, 98, 99]"
+    },
+    {
+      "args": [
+        "x"
+      ],
+      "lean": "error !intrinsic len|s[120]",
+      "probe": "h0133.2",
+      "python": "i1|s[120]"
+    },
+    {
+      "args": [
+        "asdasnakj"
+      ],
+      "lean": "error !intrinsic len|s[97, 115, 100, 97, 115, 110, 97, 107, 106]",
+      "probe": "h0133.3",
+      "python": "i9|s[97, 115, 100, 97, 115, 110, 97, 107, 106]"
+    },
+    {
+      "args": [
+        "abcde"
+      ],
+      "lean": "error !iterable|s[97, 98, 99, 100, 101]",
+      "probe": "h0139.0",
+      "python": "i2|s[97, 98, 99, 100, 101]"
+    },
+    {
+      "args": [
+        "ACEDY"
+      ],
+      "lean": "error !iterable|s[65, 67, 69, 68, 89]",
+      "probe": "h0139.1",
+      "python": "i3|s[65, 67, 69, 68, 89]"
+    },
+    {
+      "args": [
+        "Alone"
+      ],
+      "lean": "error !iterable|s[65, 108, 111, 110, 101]",
+      "probe": "h0139.2",
+      "python": "i3|s[65, 108, 111, 110, 101]"
+    },
+    {
+      "args": [
+        "key"
+      ],
+      "lean": "error !iterable|s[107, 101, 121]",
+      "probe": "h0139.3",
+      "python": "i2|s[107, 101, 121]"
+    },
+    {
+      "args": [
+        "bye"
+      ],
+      "lean": "error !iterable|s[98, 121, 101]",
+      "probe": "h0139.4",
+      "python": "i1|s[98, 121, 101]"
+    },
+    {
+      "args": [
+        "keY"
+      ],
+      "lean": "error !iterable|s[107, 101, 89]",
+      "probe": "h0139.5",
+      "python": "i2|s[107, 101, 89]"
+    },
+    {
+      "args": [
+        "bYe"
+      ],
+      "lean": "error !iterable|s[98, 89, 101]",
+      "probe": "h0139.6",
+      "python": "i1|s[98, 89, 101]"
+    },
+    {
+      "args": [
+        14
+      ],
+      "lean": "error !float operator|i14",
+      "probe": "h0140.0",
+      "python": "[1,5,7,11,13,17]|i14"
+    },
+    {
+      "args": [
+        5
+      ],
+      "lean": "error !float operator|i5",
+      "probe": "h0140.1",
+      "python": "[1,5]|i5"
+    },
+    {
+      "args": [
+        12
+      ],
+      "lean": "error !float operator|i12",
+      "probe": "h0140.2",
+      "python": "[1,3,5]|i12"
+    },
+    {
+      "args": [
+        "AB"
+      ],
+      "lean": "error TypeError|s[65, 66]",
+      "probe": "h0152.0",
+      "python": "i1|s[65, 66]"
+    },
+    {
+      "args": [
+        "1077E"
+      ],
+      "lean": "error TypeError|s[49, 48, 55, 55, 69]",
+      "probe": "h0152.1",
+      "python": "i2|s[49, 48, 55, 55, 69]"
+    },
+    {
+      "args": [
+        "ABED1A33"
+      ],
+      "lean": "error TypeError|s[65, 66, 69, 68, 49, 65, 51, 51]",
+      "probe": "h0152.2",
+      "python": "i4|s[65, 66, 69, 68, 49, 65, 51, 51]"
+    },
+    {
+      "args": [
+        "2020"
+      ],
+      "lean": "error TypeError|s[50, 48, 50, 48]",
+      "probe": "h0152.3",
+      "python": "i2|s[50, 48, 50, 48]"
+    },
+    {
+      "args": [
+        "123456789ABCDEF0"
+      ],
+      "lean": "error TypeError|s[49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 48]",
+      "probe": "h0152.4",
+      "python": "i6|s[49, 50, 51, 52, 53, 54, 55, 56, 57, 65, 66, 67, 68, 69, 70, 48]"
+    },
+    {
+      "args": [
+        "112233445566778899AABBCCDDEEFF00"
+      ],
+      "lean": "error TypeError|s[49, 49, 50, 50, 51, 51, 52, 52, 53, 53, 54, 54, 55, 55, 56, 56, 57, 57, 65, 65, 66, 66, 67, 67, 68, 68, 69, 69, 70, 70, 48, 48]",
+      "probe": "h0152.5",
+      "python": "i12|s[49, 49, 50, 50, 51, 51, 52, 52, 53, 53, 54, 54, 55, 55, 56, 56, 57, 57, 65, 65, 66, 66, 67, 67, 68, 68, 69, 69, 70, 70, 48, 48]"
+    },
+    {
+      "args": [
+        []
+      ],
+      "lean": "error TypeError|[]",
+      "probe": "h0152.6",
+      "python": "i0|[]"
+    },
+    {
+      "args": [
+        ""
+      ],
+      "lean": "error !intrinsic len|s[]",
+      "probe": "h0158.0",
+      "python": "true|s[]"
+    },
+    {
+      "args": [
+        "aba"
+      ],
+      "lean": "error !intrinsic len|s[97, 98, 97]",
+      "probe": "h0158.1",
+      "python": "true|s[97, 98, 97]"
+    },
+    {
+      "args": [
+        "aaaaa"
+      ],
+      "lean": "error !intrinsic len|s[97, 97, 97, 97, 97]",
+      "probe": "h0158.2",
+      "python": "true|s[97, 97, 97, 97, 97]"
+    },
+    {
+      "args": [
+        "zbcd"
+      ],
+      "lean": "error !intrinsic len|s[122, 98, 99, 100]",
+      "probe": "h0158.3",
+      "python": "false|s[122, 98, 99, 100]"
+    },
+    {
+      "args": [
+        "xywyx"
+      ],
+      "lean": "error !intrinsic len|s[120, 121, 119, 121, 120]",
+      "probe": "h0158.4",
+      "python": "true|s[120, 121, 119, 121, 120]"
+    },
+    {
+      "args": [
+        "xywyz"
+      ],
+      "lean": "error !intrinsic len|s[120, 121, 119, 121, 122]",
+      "probe": "h0158.5",
+      "python": "false|s[120, 121, 119, 121, 122]"
+    },
+    {
+      "args": [
+        "xywzx"
+      ],
+      "lean": "error !intrinsic len|s[120, 121, 119, 122, 120]",
+      "probe": "h0158.6",
+      "python": "false|s[120, 121, 119, 122, 120]"
+    }
+  ]
+}

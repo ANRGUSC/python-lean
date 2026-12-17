@@ -1,0 +1,7786 @@
+{
+  "arm": "extended",
+  "bytes_sha256": "d0e2be273afe7d641a86a3283be555b9d041aea0c9dbe8eab0f8a97ab4ac93ab",
+  "edits_during_execution": 0,
+  "metrics": {
+    "all_match": 68,
+    "calls": 1262,
+    "certified": 100,
+    "emitted": 133,
+    "matched": 330,
+    "routines": 800,
+    "run": 340,
+    "tested": 78
+  },
+  "offline_inference_tokens": 0,
+  "rows": [
+    {
+      "cases": [
+        "d0000.0",
+        "d0000.1",
+        "d0000.2",
+        "d0000.3",
+        "d0000.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Div",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "LtE",
+        "Mult",
+        "Pow",
+        "Raise",
+        "Return",
+        "Sub",
+        "float",
+        "math",
+        "math.pi",
+        "range",
+        "typecase"
+      ],
+      "id": "d0000",
+      "matched": 3,
+      "n": 5,
+      "name": "maclaurin_sin",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0001",
+      "n": 0,
+      "name": "natural_sort",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0002",
+      "n": 5,
+      "name": "binomial_expansion",
+      "project": "algorithms",
+      "reject": "call binomial_coefficient"
+    },
+    {
+      "cases": [
+        "d0003.0",
+        "d0003.1",
+        "d0003.2",
+        "d0003.3",
+        "d0003.4",
+        "d0003.5",
+        "d0003.6",
+        "d0003.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "LtE",
+        "Raise",
+        "Return",
+        "loop",
+        "range",
+        "typecase"
+      ],
+      "id": "d0003",
+      "matched": 8,
+      "n": 8,
+      "name": "padovan_sequence",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "id": "d0004",
+      "n": 2,
+      "name": "pretty_print",
+      "project": "algorithms",
+      "reject": "non-printable string"
+    },
+    {
+      "id": "d0005",
+      "n": 0,
+      "name": "arf_layout",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0006",
+      "n": 5,
+      "name": "present_value",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0007",
+      "n": 0,
+      "name": "make_dataclass_validator",
+      "project": "pydantic",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0008",
+      "n": 0,
+      "name": "floyd_warshall_numpy",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0009",
+      "n": 0,
+      "name": "smith_waterman",
+      "project": "algorithms",
+      "reject": "nonliteral dictionary"
+    },
+    {
+      "id": "d0010",
+      "n": 0,
+      "name": "lanczos_iteration",
+      "project": "algorithms",
+      "reject": "call np.zeros"
+    },
+    {
+      "id": "d0011",
+      "n": 8,
+      "name": "reverse_selection_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0012",
+      "n": 0,
+      "name": "cov",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0013",
+      "n": 0,
+      "name": "validator",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0014",
+      "n": 0,
+      "name": "naive_greedy_modularity_communities",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0015",
+      "n": 0,
+      "name": "graham_scan",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "emitted": true,
+      "id": "d0016",
+      "n": 0,
+      "name": "star_to_delta",
+      "project": "algorithms",
+      "reject": "input type complex"
+    },
+    {
+      "id": "d0017",
+      "n": 0,
+      "name": "triangulate_face",
+      "project": "networkx",
+      "reject": "call embedding.next_face_half_edge"
+    },
+    {
+      "emitted": true,
+      "id": "d0018",
+      "n": 2,
+      "name": "minimum_cost_path",
+      "project": "algorithms",
+      "reject": "input type list[list[int]]"
+    },
+    {
+      "id": "d0019",
+      "n": 0,
+      "name": "hermgrid3d",
+      "project": "numpy",
+      "reject": "call pu._gridnd"
+    },
+    {
+      "id": "d0020",
+      "n": 0,
+      "name": "display_as_type",
+      "project": "pydantic",
+      "reject": "type test"
+    },
+    {
+      "id": "d0021",
+      "n": 0,
+      "name": "unpack_lenient_weakvaluedict",
+      "project": "pydantic",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0022",
+      "n": 0,
+      "name": "are_similar_matrices",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0023",
+      "n": 0,
+      "name": "binary_xor",
+      "project": "algorithms",
+      "reject": "call a.bit_length"
+    },
+    {
+      "id": "d0024",
+      "n": 0,
+      "name": "squareplus",
+      "project": "algorithms",
+      "reject": "call np.sqrt"
+    },
+    {
+      "id": "d0025",
+      "n": 0,
+      "name": "stable_matching",
+      "project": "algorithms",
+      "reject": "call rec_preference.index"
+    },
+    {
+      "id": "d0026",
+      "n": 0,
+      "name": "rich_club_coefficient",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0027",
+      "n": 0,
+      "name": "set_model_fields",
+      "project": "pydantic",
+      "reject": "call get_model_typevars_map"
+    },
+    {
+      "id": "d0028",
+      "n": 5,
+      "name": "throw_dice",
+      "project": "algorithms",
+      "reject": "call Dice"
+    },
+    {
+      "id": "d0029",
+      "n": 0,
+      "name": "job_sequencing_with_deadlines",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0030",
+      "n": 0,
+      "name": "dsplit",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0031",
+      "n": 8,
+      "name": "convert_speed",
+      "project": "algorithms",
+      "reject": "unresolved global speed_chart_inverse"
+    },
+    {
+      "id": "d0032",
+      "n": 0,
+      "name": "weight_matrix",
+      "project": "algorithms",
+      "reject": "call np.eye"
+    },
+    {
+      "emitted": true,
+      "id": "d0033",
+      "n": 0,
+      "name": "create_sparse",
+      "project": "algorithms",
+      "reject": "input type list[list[int]]"
+    },
+    {
+      "id": "d0034",
+      "n": 0,
+      "name": "mean_squared_error",
+      "project": "algorithms",
+      "reject": "call np.mean"
+    },
+    {
+      "id": "d0035",
+      "n": 1,
+      "name": "lagcompanion",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "id": "d0036",
+      "n": 0,
+      "name": "apply_along_axis",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0037",
+      "n": 0,
+      "name": "print_distance",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "AnnAssign",
+        "Assign",
+        "AugAssign",
+        "Div",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Mult",
+        "Pow",
+        "Return",
+        "Sub",
+        "loop",
+        "range",
+        "slice",
+        "string"
+      ],
+      "id": "d0038",
+      "matched": 0,
+      "n": 0,
+      "name": "logarithmic_series",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0039",
+      "n": 0,
+      "name": "logn",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0040",
+      "n": 4,
+      "name": "hamming",
+      "project": "algorithms",
+      "reject": "call ValueError"
+    },
+    {
+      "id": "d0041",
+      "n": 0,
+      "name": "legvander2d",
+      "project": "numpy",
+      "reject": "call pu._vander_nd_flat"
+    },
+    {
+      "cases": [
+        "d0042.0",
+        "d0042.1",
+        "d0042.2",
+        "d0042.3",
+        "d0042.4",
+        "d0042.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Mult",
+        "Return",
+        "Sub",
+        "loop",
+        "range"
+      ],
+      "id": "d0042",
+      "matched": 6,
+      "n": 6,
+      "name": "dp_count",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0043",
+      "n": 0,
+      "name": "n_queens_solution",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0044",
+      "n": 0,
+      "name": "triadic_census",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0045",
+      "n": 0,
+      "name": "parse_distributions_h",
+      "project": "numpy",
+      "reject": "statement With"
+    },
+    {
+      "id": "d0046",
+      "n": 6,
+      "name": "top_k_frequent_words",
+      "project": "algorithms",
+      "reject": "call Heap"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "Gt",
+        "If",
+        "Lt",
+        "Mult",
+        "Pow",
+        "Raise",
+        "Return",
+        "Sub",
+        "slice"
+      ],
+      "id": "d0047",
+      "matched": 0,
+      "n": 0,
+      "name": "hubble_parameter",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0048",
+      "n": 5,
+      "name": "liouville_lambda",
+      "project": "algorithms",
+      "reject": "call prime_factors"
+    },
+    {
+      "id": "d0049",
+      "n": 8,
+      "name": "max_product_subarray",
+      "project": "algorithms",
+      "reject": "statement Assign"
+    },
+    {
+      "id": "d0050",
+      "n": 0,
+      "name": "jarvis_march",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0051",
+      "n": 0,
+      "name": "parse_p2g",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "emitted": true,
+      "id": "d0052",
+      "n": 7,
+      "name": "join",
+      "project": "algorithms",
+      "reject": "input type list[str]"
+    },
+    {
+      "id": "d0053",
+      "n": 0,
+      "name": "draw_kamada_kawai",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0054.0",
+        "d0054.1",
+        "d0054.2",
+        "d0054.3",
+        "d0054.4",
+        "d0054.5",
+        "d0054.6",
+        "d0054.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return",
+        "loop",
+        "slice",
+        "string"
+      ],
+      "id": "d0054",
+      "matched": 8,
+      "n": 8,
+      "name": "oct_to_decimal",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "cases": [
+        "d0055.0",
+        "d0055.1",
+        "d0055.2",
+        "d0055.3",
+        "d0055.4",
+        "d0055.5",
+        "d0055.6",
+        "d0055.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "BitAnd",
+        "BitXor",
+        "Eq",
+        "Expr",
+        "If",
+        "LShift",
+        "Lt",
+        "Raise",
+        "Return",
+        "recursion",
+        "typecase"
+      ],
+      "id": "d0055",
+      "matched": 8,
+      "n": 8,
+      "name": "bitwise_addition_recursive",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "emitted": true,
+      "id": "d0056",
+      "n": 3,
+      "name": "find_triplets_with_0_sum_two_pointers",
+      "project": "algorithms",
+      "reject": "container return"
+    },
+    {
+      "id": "d0057",
+      "n": 0,
+      "name": "create_schema_validator",
+      "project": "pydantic",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "cases": [
+        "d0058.0",
+        "d0058.1",
+        "d0058.2",
+        "d0058.3",
+        "d0058.4",
+        "d0058.5",
+        "d0058.6",
+        "d0058.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Return",
+        "Sub",
+        "loop",
+        "sum"
+      ],
+      "id": "d0058",
+      "matched": 8,
+      "n": 8,
+      "name": "equilibrium_index",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "id": "d0059",
+      "n": 0,
+      "name": "decimal_to_octal",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0060",
+      "n": 0,
+      "name": "get_rotation",
+      "project": "algorithms",
+      "reject": "call cv2.getAffineTransform"
+    },
+    {
+      "id": "d0061",
+      "n": 0,
+      "name": "hstack",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0062",
+      "n": 8,
+      "name": "jaro_winkler",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0063",
+      "n": 0,
+      "name": "minimum_node_cut",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0064",
+      "n": 0,
+      "name": "write_p2g",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0065.0",
+        "d0065.1",
+        "d0065.2",
+        "d0065.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Div",
+        "Expr",
+        "Return",
+        "math.pi"
+      ],
+      "id": "d0065",
+      "matched": 4,
+      "n": 4,
+      "name": "radians",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0066",
+      "n": 0,
+      "name": "apply_known_metadata",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0067",
+      "n": 0,
+      "name": "all_triads",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0068",
+      "n": 5,
+      "name": "proper_fractions",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0069",
+      "n": 4,
+      "name": "cyclic_sort",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0070",
+      "n": 3,
+      "name": "convert_to_2d",
+      "project": "algorithms",
+      "reject": "call locals().values"
+    },
+    {
+      "id": "d0071",
+      "n": 8,
+      "name": "word_break",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0072",
+      "n": 0,
+      "name": "closest_pair_of_points",
+      "project": "algorithms",
+      "reject": "expression Call"
+    },
+    {
+      "id": "d0073",
+      "n": 0,
+      "name": "wrap_default",
+      "project": "pydantic",
+      "reject": "expression Call"
+    },
+    {
+      "id": "d0074",
+      "n": 0,
+      "name": "is_perfect_graph",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0075.0",
+        "d0075.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "Gt",
+        "In",
+        "Lt",
+        "Return",
+        "Sub",
+        "While",
+        "loop",
+        "slice"
+      ],
+      "id": "d0075",
+      "matched": 2,
+      "n": 2,
+      "name": "strip",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "id": "d0076",
+      "n": 0,
+      "name": "change_contrast",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0077",
+      "n": 2,
+      "name": "convert_binary_prefix",
+      "project": "algorithms",
+      "reject": "unresolved global BinaryUnit"
+    },
+    {
+      "id": "d0078",
+      "n": 8,
+      "name": "pig_latin",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0079",
+      "n": 0,
+      "name": "kruskal_mst_edges",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0080",
+      "n": 0,
+      "name": "conlist",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0081",
+      "n": 0,
+      "name": "is_hermitian",
+      "project": "algorithms",
+      "reject": "call np.array_equal"
+    },
+    {
+      "id": "d0082",
+      "n": 3,
+      "name": "kronecker_product",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0083",
+      "n": 0,
+      "name": "print_preorder",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0084",
+      "n": 0,
+      "name": "is_maximal_matching",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0085",
+      "n": 0,
+      "name": "rmsprop",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0086",
+      "n": 5,
+      "name": "coulombs_law",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "id": "d0087",
+      "n": 0,
+      "name": "modularity_spectrum",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0088",
+      "n": 0,
+      "name": "row_stack",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0089",
+      "n": 0,
+      "name": "require",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0090",
+      "n": 0,
+      "name": "line_length",
+      "project": "algorithms",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0091",
+      "n": 0,
+      "name": "erosion",
+      "project": "algorithms",
+      "reject": "call np.zeros_like"
+    },
+    {
+      "id": "d0092",
+      "n": 6,
+      "name": "indian_phone_validator",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0093",
+      "n": 1,
+      "name": "compute_bridges",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0094",
+      "n": 0,
+      "name": "validate_email",
+      "project": "pydantic",
+      "reject": "unresolved global email_validator"
+    },
+    {
+      "id": "d0095",
+      "n": 3,
+      "name": "find_smallest_and_largest_words",
+      "project": "algorithms",
+      "reject": "call input_string.split"
+    },
+    {
+      "id": "d0096",
+      "n": 1,
+      "name": "random_graph",
+      "project": "algorithms",
+      "reject": "expression DictComp"
+    },
+    {
+      "id": "d0097",
+      "n": 0,
+      "name": "dbscan",
+      "project": "algorithms",
+      "reject": "call seeds.pop"
+    },
+    {
+      "id": "d0098",
+      "n": 0,
+      "name": "parse_mypy_version",
+      "project": "pydantic",
+      "reject": "call tuple"
+    },
+    {
+      "id": "d0099",
+      "n": 0,
+      "name": "fibonacci",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0100",
+      "n": 0,
+      "name": "isoformat",
+      "project": "pydantic",
+      "reject": "call o.isoformat"
+    },
+    {
+      "id": "d0101",
+      "n": 0,
+      "name": "decimal_encoder",
+      "project": "pydantic",
+      "reject": "call dec_value.as_tuple"
+    },
+    {
+      "id": "d0102",
+      "n": 0,
+      "name": "johnson",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0103",
+      "n": 1,
+      "name": "matrix_multiply_recursive",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0104",
+      "n": 0,
+      "name": "electric_power",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0105",
+      "n": 0,
+      "name": "insert_next",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0106.0",
+        "d0106.1",
+        "d0106.2",
+        "d0106.3",
+        "d0106.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "If",
+        "Mod",
+        "NotIn",
+        "Raise",
+        "Return",
+        "loop",
+        "range",
+        "string"
+      ],
+      "id": "d0106",
+      "matched": 5,
+      "n": 5,
+      "name": "octal_to_binary",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0107",
+      "n": 0,
+      "name": "update_field_from_config",
+      "project": "pydantic",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0108",
+      "n": 1,
+      "name": "center_of_mass",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "id": "d0109",
+      "n": 1,
+      "name": "hermemul",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "id": "d0110",
+      "n": 0,
+      "name": "new_type_supertype",
+      "project": "pydantic",
+      "reject": "special attribute"
+    },
+    {
+      "id": "d0111",
+      "n": 0,
+      "name": "find_optimal_binary_search_tree",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0112",
+      "n": 6,
+      "name": "cycle_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0113",
+      "n": 0,
+      "name": "bfs_shortest_path",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0114",
+      "n": 3,
+      "name": "topological_sort",
+      "project": "algorithms",
+      "reject": "unresolved global edges"
+    },
+    {
+      "id": "d0115",
+      "n": 0,
+      "name": "is_builtin_dataclass",
+      "project": "pydantic",
+      "reject": "call set(_cls.__dataclass_fields__).issuperset"
+    },
+    {
+      "cases": [
+        "d0116.0",
+        "d0116.1",
+        "d0116.2",
+        "d0116.3",
+        "d0116.4",
+        "d0116.5",
+        "d0116.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Expr",
+        "If",
+        "In",
+        "Raise",
+        "Return",
+        "filtered",
+        "typecase"
+      ],
+      "id": "d0116",
+      "matched": 7,
+      "n": 7,
+      "name": "count_vowels",
+      "project": "algorithms",
+      "run": 7
+    },
+    {
+      "id": "d0117",
+      "n": 0,
+      "name": "trapezoidal_area",
+      "project": "algorithms",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0118",
+      "n": 0,
+      "name": "build_residual_network",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0119",
+      "n": 0,
+      "name": "in_reverse",
+      "project": "algorithms",
+      "reject": "call ' <- '.join"
+    },
+    {
+      "id": "d0120",
+      "n": 0,
+      "name": "confrozenset",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0121",
+      "n": 0,
+      "name": "lagroots",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "emitted": true,
+      "id": "d0122",
+      "n": 1,
+      "name": "word_break",
+      "project": "algorithms",
+      "reject": "input type set[str]"
+    },
+    {
+      "id": "d0123",
+      "n": 0,
+      "name": "autocomplete_using_trie",
+      "project": "algorithms",
+      "reject": "call trie.find_word"
+    },
+    {
+      "id": "d0124",
+      "n": 5,
+      "name": "decimal_to_binary_recursive",
+      "project": "algorithms",
+      "reject": "call number.lstrip"
+    },
+    {
+      "id": "d0125",
+      "n": 0,
+      "name": "layer_norm",
+      "project": "algorithms",
+      "reject": "expression Call"
+    },
+    {
+      "emitted": true,
+      "id": "d0126",
+      "n": 2,
+      "name": "simple_moving_average",
+      "project": "algorithms",
+      "reject": "input type Sequence[float]"
+    },
+    {
+      "id": "d0127",
+      "n": 0,
+      "name": "info",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0128",
+      "n": 4,
+      "name": "odd_even_transposition",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0129",
+      "n": 5,
+      "name": "minimum_waiting_time",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0130",
+      "n": 0,
+      "name": "schema_json_of",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0131",
+      "n": 0,
+      "name": "legmul",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "id": "d0132",
+      "n": 0,
+      "name": "apply_k_medoids",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0133",
+      "n": 3,
+      "name": "is_isogram",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0134",
+      "n": 2,
+      "name": "is_bipartite_bfs",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0135",
+      "n": 0,
+      "name": "randomized_partitioning",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0136",
+      "n": 0,
+      "name": "biconnected_component_edges",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0137",
+      "n": 0,
+      "name": "knapsack",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0138",
+      "n": 0,
+      "name": "periphery",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0139",
+      "n": 0,
+      "name": "compose_all",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0140",
+      "n": 3,
+      "name": "pairs_with_sum",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0141",
+      "n": 0,
+      "name": "builtin_voltage",
+      "project": "algorithms",
+      "reject": "unresolved global Boltzmann"
+    },
+    {
+      "id": "d0142",
+      "n": 3,
+      "name": "hermdiv",
+      "project": "numpy",
+      "reject": "call pu._div"
+    },
+    {
+      "cases": [
+        "d0143.0",
+        "d0143.1",
+        "d0143.2",
+        "d0143.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "AnnAssign",
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "If",
+        "Lt",
+        "Mod",
+        "NotEq",
+        "Return",
+        "loop",
+        "math.sqrt",
+        "mutable",
+        "range"
+      ],
+      "id": "d0143",
+      "matched": 4,
+      "n": 4,
+      "name": "factors_of_a_number",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0144",
+      "n": 0,
+      "name": "digital_differential_analyzer_line",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0145",
+      "n": 8,
+      "name": "binary_and",
+      "project": "algorithms",
+      "reject": "call format"
+    },
+    {
+      "id": "d0146",
+      "n": 0,
+      "name": "configuration_model",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0147",
+      "n": 1,
+      "name": "lagmulx",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "id": "d0148",
+      "n": 0,
+      "name": "intersection_all",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0149",
+      "n": 0,
+      "name": "is_isomorphic",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "emitted": true,
+      "id": "d0150",
+      "n": 0,
+      "name": "postorder",
+      "project": "algorithms",
+      "reject": "input type Node|None"
+    },
+    {
+      "id": "d0151",
+      "n": 0,
+      "name": "create_all_state",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0152",
+      "n": 0,
+      "name": "generate_image",
+      "project": "algorithms",
+      "reject": "call Image.new"
+    },
+    {
+      "id": "d0153",
+      "n": 0,
+      "name": "is_valid_degree_sequence_havel_hakimi",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0154.0",
+        "d0154.1",
+        "d0154.2",
+        "d0154.3",
+        "d0154.4",
+        "d0154.5",
+        "d0154.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "BitAnd",
+        "Expr",
+        "Gt",
+        "If",
+        "RShift",
+        "Return",
+        "While",
+        "loop"
+      ],
+      "id": "d0154",
+      "matched": 7,
+      "n": 7,
+      "name": "binary_multiply",
+      "project": "algorithms",
+      "run": 7
+    },
+    {
+      "id": "d0155",
+      "n": 0,
+      "name": "conset",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0156",
+      "n": 0,
+      "name": "slogdet",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0157",
+      "n": 0,
+      "name": "set_dataclass_mocks",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "d0158.0",
+        "d0158.1",
+        "d0158.2",
+        "d0158.3",
+        "d0158.4",
+        "d0158.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "AugAssign",
+        "Div",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub",
+        "loop",
+        "math",
+        "range",
+        "typecase"
+      ],
+      "id": "d0158",
+      "matched": 6,
+      "n": 6,
+      "name": "combinations",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0159",
+      "n": 0,
+      "name": "flip",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0160.0",
+        "d0160.1",
+        "d0160.2",
+        "d0160.3",
+        "d0160.4",
+        "d0160.5",
+        "d0160.6",
+        "d0160.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "GtE",
+        "If",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub",
+        "While",
+        "loop",
+        "pow",
+        "string"
+      ],
+      "id": "d0160",
+      "matched": 8,
+      "n": 8,
+      "name": "excel_title_to_column",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "id": "d0161",
+      "n": 0,
+      "name": "check_euler",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0162",
+      "n": 0,
+      "name": "safe_eval",
+      "project": "numpy",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0163",
+      "n": 0,
+      "name": "make_notch",
+      "project": "algorithms",
+      "reject": "unresolved global tau"
+    },
+    {
+      "id": "d0164",
+      "n": 0,
+      "name": "angle",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0165.0",
+        "d0165.1",
+        "d0165.2",
+        "d0165.3",
+        "d0165.4",
+        "d0165.5",
+        "d0165.6"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "AnnAssign",
+        "Assign",
+        "AugAssign",
+        "BitAnd",
+        "BitOr",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "LShift",
+        "Mult",
+        "Return",
+        "Sub",
+        "loop",
+        "string"
+      ],
+      "id": "d0165",
+      "matched": 7,
+      "n": 7,
+      "name": "bitap_string_match",
+      "project": "algorithms",
+      "run": 7
+    },
+    {
+      "id": "d0166",
+      "n": 0,
+      "name": "min_maximal_matching",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0167.0",
+        "d0167.1",
+        "d0167.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "AnnAssign",
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "Mod",
+        "RShift",
+        "Return",
+        "Sub",
+        "sorted"
+      ],
+      "id": "d0167",
+      "matched": 3,
+      "n": 3,
+      "name": "median",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0168",
+      "n": 0,
+      "name": "cuthill_mckee_ordering",
+      "project": "networkx",
+      "reject": "statement Expr"
+    },
+    {
+      "cases": [
+        "d0169.0",
+        "d0169.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "Gt",
+        "GtE",
+        "If",
+        "Lt",
+        "Mult",
+        "NotEq",
+        "Return",
+        "Sub",
+        "While",
+        "loop",
+        "min",
+        "range",
+        "slice"
+      ],
+      "id": "d0169",
+      "matched": 2,
+      "n": 2,
+      "name": "palindromic_string",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "id": "d0170",
+      "n": 2,
+      "name": "gaussian_elimination",
+      "project": "algorithms",
+      "reject": "call np.shape"
+    },
+    {
+      "id": "d0171",
+      "n": 8,
+      "name": "is_balanced",
+      "project": "algorithms",
+      "reject": "nonliteral dictionary"
+    },
+    {
+      "id": "d0172",
+      "n": 6,
+      "name": "sieve_of_atkin",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0173",
+      "n": 4,
+      "name": "quick_select",
+      "project": "algorithms",
+      "reject": "call random.randint"
+    },
+    {
+      "id": "d0174",
+      "n": 0,
+      "name": "cov",
+      "project": "numpy",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0175",
+      "n": 0,
+      "name": "error_untyped_fields",
+      "project": "pydantic",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0176",
+      "n": 5,
+      "name": "is_harshad_number_in_base",
+      "project": "algorithms",
+      "reject": "library arity int"
+    },
+    {
+      "id": "d0177",
+      "n": 0,
+      "name": "standardization",
+      "project": "algorithms",
+      "reject": "call mean"
+    },
+    {
+      "id": "d0178",
+      "n": 0,
+      "name": "search",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0179",
+      "n": 0,
+      "name": "hermeweight",
+      "project": "numpy",
+      "reject": "call np.exp"
+    },
+    {
+      "id": "d0180",
+      "n": 0,
+      "name": "subset_combinations",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0181",
+      "n": 5,
+      "name": "damerau_levenshtein_distance",
+      "project": "algorithms",
+      "reject": "loop binding"
+    },
+    {
+      "emitted": true,
+      "id": "d0182",
+      "n": 6,
+      "name": "check_polygon",
+      "project": "algorithms",
+      "reject": "input type list[float]"
+    },
+    {
+      "emitted": true,
+      "id": "d0183",
+      "n": 0,
+      "name": "interpolation_search_by_recursion",
+      "project": "algorithms",
+      "reject": "input type int|None"
+    },
+    {
+      "id": "d0184",
+      "n": 0,
+      "name": "read_pajek",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0185",
+      "n": 0,
+      "name": "parse_edgelist",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0186.0",
+        "d0186.1",
+        "d0186.2",
+        "d0186.3",
+        "d0186.4"
+      ],
+      "emitted": true,
+      "features": [
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "Gt",
+        "If",
+        "Lt",
+        "Mod",
+        "Raise",
+        "Return",
+        "While",
+        "diagnostic",
+        "loop"
+      ],
+      "id": "d0186",
+      "matched": 5,
+      "n": 5,
+      "name": "is_filled",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "cases": [
+        "d0187.0",
+        "d0187.1",
+        "input: constant list",
+        "input: constant list"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "Return",
+        "Sub",
+        "loop",
+        "mutable",
+        "range"
+      ],
+      "id": "d0187",
+      "matched": 2,
+      "n": 4,
+      "name": "partition",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "id": "d0188",
+      "n": 0,
+      "name": "copy",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0189",
+      "n": 0,
+      "name": "next_prime",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0190",
+      "n": 0,
+      "name": "is_biconnected",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0191",
+      "n": 6,
+      "name": "longest_subsequence",
+      "project": "algorithms",
+      "reject": "call copy.copy"
+    },
+    {
+      "id": "d0192",
+      "n": 0,
+      "name": "vf2pp_isomorphism",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0193",
+      "n": 0,
+      "name": "minimum_st_node_cut",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0194",
+      "n": 0,
+      "name": "cholesky_decomposition",
+      "project": "algorithms",
+      "reject": "assertion message"
+    },
+    {
+      "id": "d0195",
+      "n": 0,
+      "name": "fromarrays",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0196",
+      "n": 0,
+      "name": "create_pydantic_model_from_dataclass",
+      "project": "pydantic",
+      "reject": "unresolved global Undefined"
+    },
+    {
+      "id": "d0197",
+      "n": 0,
+      "name": "projected_graph",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0198.0",
+        "d0198.1",
+        "d0198.2",
+        "d0198.3",
+        "d0198.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "If",
+        "Lt",
+        "LtE",
+        "Mult",
+        "Pow",
+        "Raise",
+        "Return",
+        "Sub",
+        "typecase"
+      ],
+      "id": "d0198",
+      "matched": 5,
+      "n": 5,
+      "name": "equated_monthly_installments",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0199",
+      "n": 0,
+      "name": "gaussian_error_linear_unit",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0200",
+      "n": 0,
+      "name": "greedy_min_vertex_cover",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0201",
+      "n": 8,
+      "name": "is_disarium_number",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0202",
+      "n": 5,
+      "name": "smallest_range",
+      "project": "algorithms",
+      "reject": "unresolved global maxsize"
+    },
+    {
+      "id": "d0203",
+      "n": 0,
+      "name": "efficiency",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0204",
+      "n": 0,
+      "name": "sigmoid",
+      "project": "algorithms",
+      "reject": "call np.exp"
+    },
+    {
+      "id": "d0205",
+      "n": 7,
+      "name": "hex_to_bin",
+      "project": "algorithms",
+      "reject": "library arity int"
+    },
+    {
+      "emitted": true,
+      "id": "d0206",
+      "n": 4,
+      "name": "straight_line_depreciation",
+      "project": "algorithms",
+      "reject": "container return"
+    },
+    {
+      "id": "d0207",
+      "n": 0,
+      "name": "as_factors",
+      "project": "numpy",
+      "reject": "type test"
+    },
+    {
+      "id": "d0208",
+      "n": 0,
+      "name": "find_peripheral_node",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0209",
+      "n": 0,
+      "name": "couloumbs_law",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0210",
+      "n": 0,
+      "name": "run_length_decode",
+      "project": "algorithms",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "d0211",
+      "n": 0,
+      "name": "lower_upper_decomposition",
+      "project": "algorithms",
+      "reject": "call np.shape"
+    },
+    {
+      "id": "d0212",
+      "n": 0,
+      "name": "softplus",
+      "project": "algorithms",
+      "reject": "call np.log"
+    },
+    {
+      "emitted": true,
+      "id": "d0213",
+      "n": 6,
+      "name": "reverse_array",
+      "project": "algorithms",
+      "reject": "input type list[Any]"
+    },
+    {
+      "id": "d0214",
+      "n": 8,
+      "name": "power_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0215",
+      "n": 0,
+      "name": "build_auxiliary_node_connectivity",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0216",
+      "n": 0,
+      "name": "exponential_linear_unit",
+      "project": "algorithms",
+      "reject": "call np.where"
+    },
+    {
+      "id": "d0217",
+      "n": 0,
+      "name": "pairwise_iteration_comprehension",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "cases": [
+        "d0218.0",
+        "d0218.1",
+        "d0218.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "FloorDiv",
+        "Mod",
+        "Mult",
+        "NotEq",
+        "Return",
+        "Sub",
+        "While",
+        "loop"
+      ],
+      "id": "d0218",
+      "matched": 3,
+      "n": 3,
+      "name": "get_check_digit",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0219",
+      "n": 0,
+      "name": "disjoint_union_all",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0220",
+      "n": 0,
+      "name": "choose_action",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0221",
+      "n": 0,
+      "name": "get_remaining_size",
+      "project": "numpy",
+      "reject": "call fd.tell"
+    },
+    {
+      "id": "d0222",
+      "n": 0,
+      "name": "rotate_180",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0223",
+      "n": 0,
+      "name": "transform",
+      "project": "algorithms",
+      "reject": "unresolved global TRANSFORMATIONS"
+    },
+    {
+      "id": "d0224",
+      "n": 1,
+      "name": "permute_recursive",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0225",
+      "n": 0,
+      "name": "Field",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0226",
+      "n": 5,
+      "name": "stooge_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0227",
+      "n": 0,
+      "name": "asmatrix",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0228",
+      "n": 0,
+      "name": "build_lenient_weakvaluedict",
+      "project": "pydantic",
+      "reject": "call _PydanticWeakRef"
+    },
+    {
+      "id": "d0229",
+      "n": 0,
+      "name": "hermval2d",
+      "project": "numpy",
+      "reject": "call pu._valnd"
+    },
+    {
+      "cases": [
+        "d0230.0",
+        "d0230.1",
+        "d0230.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Lt",
+        "LtE",
+        "Return",
+        "Sub",
+        "While",
+        "link",
+        "linked",
+        "loop",
+        "min",
+        "range"
+      ],
+      "id": "d0230",
+      "matched": 3,
+      "n": 3,
+      "name": "z_function",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0231",
+      "n": 5,
+      "name": "find_minimum_change",
+      "project": "algorithms",
+      "reject": "reversed iteration with possible mutation"
+    },
+    {
+      "id": "d0232",
+      "n": 0,
+      "name": "triangle",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Continue",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Mod",
+        "Mult",
+        "Return",
+        "Sub",
+        "control",
+        "loop",
+        "range",
+        "slice",
+        "string"
+      ],
+      "id": "d0233",
+      "matched": 0,
+      "n": 0,
+      "name": "rabin_karp",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0234",
+      "n": 0,
+      "name": "f2py_build_generator",
+      "project": "numpy",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "id": "d0235",
+      "n": 0,
+      "name": "setxor1d",
+      "project": "numpy",
+      "reject": "effectful helper"
+    },
+    {
+      "emitted": true,
+      "id": "d0236",
+      "n": 0,
+      "name": "cross_product_direction",
+      "project": "algorithms",
+      "reject": "input type Point"
+    },
+    {
+      "id": "d0237",
+      "n": 2,
+      "name": "is_valid_sudoku_board",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "cases": [
+        "d0238.0",
+        "d0238.1",
+        "d0238.2",
+        "d0238.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Div",
+        "Expr",
+        "GtE",
+        "If",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub"
+      ],
+      "id": "d0238",
+      "matched": 4,
+      "n": 4,
+      "name": "kelly_criterion_extended",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0239",
+      "n": 0,
+      "name": "spectral_graph_forge",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0240",
+      "n": 1,
+      "name": "fractional_knapsack",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0241",
+      "n": 0,
+      "name": "edge_betweenness_centrality",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0242",
+      "n": 0,
+      "name": "collaboration_weighted_projected_graph",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0243",
+      "n": 0,
+      "name": "add_np",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0244",
+      "n": 0,
+      "name": "reconstruct_path",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0245",
+      "n": 0,
+      "name": "bidirectional_dij",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0246",
+      "n": 0,
+      "name": "astar",
+      "project": "algorithms",
+      "reject": "call np.argmin"
+    },
+    {
+      "id": "d0247",
+      "n": 0,
+      "name": "multiplication_table",
+      "project": "algorithms",
+      "reject": "call '\\n'.join"
+    },
+    {
+      "emitted": true,
+      "id": "d0248",
+      "n": 2,
+      "name": "capacitor_parallel",
+      "project": "algorithms",
+      "reject": "input type list[float]"
+    },
+    {
+      "id": "d0249",
+      "n": 0,
+      "name": "compress_cols",
+      "project": "numpy",
+      "reject": "call asarray"
+    },
+    {
+      "id": "d0250",
+      "n": 0,
+      "name": "check_cycle",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0251",
+      "n": 0,
+      "name": "build_flow_dict",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0252",
+      "n": 0,
+      "name": "similarity_search",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "cases": [
+        "d0253.0",
+        "d0253.1",
+        "d0253.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "In",
+        "Mult",
+        "Return",
+        "Sub",
+        "recursion"
+      ],
+      "id": "d0253",
+      "matched": 3,
+      "n": 3,
+      "name": "factorial",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "cases": [
+        "d0254.0",
+        "d0254.1",
+        "d0254.2",
+        "d0254.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "Mult",
+        "NotEq",
+        "Raise",
+        "Return",
+        "Sub",
+        "abs",
+        "loop",
+        "range",
+        "typecase"
+      ],
+      "id": "d0254",
+      "matched": 3,
+      "n": 4,
+      "name": "is_alternate_harmonic_series",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0255",
+      "n": 0,
+      "name": "initial_bearing",
+      "project": "algorithms",
+      "reject": "handler binding"
+    },
+    {
+      "cases": [
+        "d0256.0",
+        "d0256.1",
+        "d0256.2",
+        "d0256.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "If",
+        "Lt",
+        "LtE",
+        "Raise",
+        "Return",
+        "Sub",
+        "recursion"
+      ],
+      "id": "d0256",
+      "matched": 4,
+      "n": 4,
+      "name": "rec_linear_search",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0257",
+      "n": 8,
+      "name": "is_happy_number",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0258",
+      "n": 0,
+      "name": "get_name",
+      "project": "pydantic",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0259",
+      "n": 8,
+      "name": "length_conversion",
+      "project": "algorithms",
+      "reject": "call from_type.lower().rstrip"
+    },
+    {
+      "id": "d0260",
+      "n": 0,
+      "name": "escape_velocity",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "id": "d0261",
+      "n": 0,
+      "name": "custom_pydantic_encoder",
+      "project": "pydantic",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0262",
+      "n": 0,
+      "name": "simulated_annealing",
+      "project": "algorithms",
+      "reject": "call current_state.score"
+    },
+    {
+      "id": "d0263",
+      "n": 0,
+      "name": "greedy_modularity_communities",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0264",
+      "n": 0,
+      "name": "set_deprecated_descriptors",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0265",
+      "n": 0,
+      "name": "modularity",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "emitted": true,
+      "id": "d0266",
+      "n": 1,
+      "name": "find_max_recursive",
+      "project": "algorithms",
+      "reject": "input type list[int|float]"
+    },
+    {
+      "id": "d0267",
+      "n": 8,
+      "name": "sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0268",
+      "n": 0,
+      "name": "construct_highway",
+      "project": "algorithms",
+      "reject": "call randint"
+    },
+    {
+      "id": "d0269",
+      "n": 0,
+      "name": "as_real",
+      "project": "numpy",
+      "reject": "call Expr"
+    },
+    {
+      "id": "d0270",
+      "n": 0,
+      "name": "build_auxiliary_edge_connectivity",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0271",
+      "n": 4,
+      "name": "is_isomorphic",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Div",
+        "Expr",
+        "Mult",
+        "Return"
+      ],
+      "id": "d0272",
+      "matched": 0,
+      "n": 0,
+      "name": "get_support",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0273",
+      "n": 0,
+      "name": "gauss_jordan",
+      "project": "algorithms",
+      "reject": "call coefficients.astype(float).copy"
+    },
+    {
+      "id": "d0274",
+      "n": 0,
+      "name": "gradient_descent",
+      "project": "algorithms",
+      "reject": "call np.zeros"
+    },
+    {
+      "id": "d0275",
+      "n": 0,
+      "name": "gaussian_filter",
+      "project": "algorithms",
+      "reject": "call zeros"
+    },
+    {
+      "id": "d0276",
+      "n": 0,
+      "name": "add_method",
+      "project": "pydantic",
+      "reject": "type test"
+    },
+    {
+      "id": "d0277",
+      "n": 0,
+      "name": "inspect_namespace",
+      "project": "pydantic",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "id": "d0278",
+      "n": 1,
+      "name": "differentiate",
+      "project": "algorithms",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0279",
+      "n": 0,
+      "name": "depth_first_search",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0280",
+      "n": 2,
+      "name": "maxpooling",
+      "project": "algorithms",
+      "reject": "call np.array"
+    },
+    {
+      "id": "d0281",
+      "n": 0,
+      "name": "pytest_itemcollected",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0282",
+      "n": 0,
+      "name": "norm",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0283",
+      "n": 0,
+      "name": "softmax",
+      "project": "algorithms",
+      "reject": "handler binding"
+    },
+    {
+      "id": "d0284",
+      "n": 0,
+      "name": "takes_validated_data_argument",
+      "project": "pydantic",
+      "reject": "call _typing_extra.signature_no_eval"
+    },
+    {
+      "id": "d0285",
+      "n": 0,
+      "name": "visualise",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0286",
+      "n": 0,
+      "name": "merge",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0287",
+      "n": 0,
+      "name": "resistance_distance",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0288",
+      "n": 0,
+      "name": "leiden_partitions",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0289",
+      "n": 0,
+      "name": "havel_hakimi_graph",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0290",
+      "n": 8,
+      "name": "hex_to_decimal",
+      "project": "algorithms",
+      "reject": "unresolved global hex_table"
+    },
+    {
+      "id": "d0291",
+      "n": 8,
+      "name": "geometric_series",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0292",
+      "n": 3,
+      "name": "chebyshev_distance",
+      "project": "algorithms",
+      "reject": "expression GeneratorExp"
+    },
+    {
+      "id": "d0293",
+      "n": 0,
+      "name": "dataclass",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0294",
+      "n": 0,
+      "name": "expand_grouped_metadata",
+      "project": "pydantic",
+      "reject": "statement Import"
+    },
+    {
+      "id": "d0295",
+      "n": 0,
+      "name": "function",
+      "project": "algorithms",
+      "reject": "unresolved global p4_table"
+    },
+    {
+      "id": "d0296",
+      "n": 0,
+      "name": "vf2pp_is_isomorphic",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0297",
+      "n": 0,
+      "name": "get_right_most",
+      "project": "algorithms",
+      "reject": "call root.get_right"
+    },
+    {
+      "cases": [
+        "d0298.0",
+        "d0298.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Expr",
+        "For",
+        "Mult",
+        "Return",
+        "Sub",
+        "loop",
+        "range"
+      ],
+      "id": "d0298",
+      "matched": 2,
+      "n": 2,
+      "name": "tribonacci",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "cases": [
+        "d0299.0",
+        "d0299.1",
+        "d0299.2",
+        "d0299.3",
+        "d0299.4",
+        "input: constant list"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "FloorDiv",
+        "Gt",
+        "If",
+        "LtE",
+        "Mod",
+        "Mult",
+        "Return",
+        "While",
+        "loop"
+      ],
+      "id": "d0299",
+      "matched": 5,
+      "n": 6,
+      "name": "unique_prime_factors",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0300",
+      "n": 3,
+      "name": "get_frequency_order",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0301",
+      "n": 0,
+      "name": "polyder",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "If",
+        "Lt",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return"
+      ],
+      "id": "d0302",
+      "matched": 0,
+      "n": 0,
+      "name": "archimedes_principle",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0303",
+      "n": 0,
+      "name": "display_as_type",
+      "project": "pydantic",
+      "reject": "type test"
+    },
+    {
+      "id": "d0304",
+      "n": 5,
+      "name": "fast_inverse_sqrt",
+      "project": "algorithms",
+      "reject": "call struct.unpack"
+    },
+    {
+      "id": "d0305",
+      "n": 0,
+      "name": "check_decorator_fields_exist",
+      "project": "pydantic",
+      "reject": "call set"
+    },
+    {
+      "id": "d0306",
+      "n": 8,
+      "name": "is_valid_number",
+      "project": "algorithms",
+      "reject": "expression Set"
+    },
+    {
+      "id": "d0307",
+      "n": 4,
+      "name": "check_anagrams",
+      "project": "algorithms",
+      "reject": "call first_str.replace"
+    },
+    {
+      "id": "d0308",
+      "n": 4,
+      "name": "dna",
+      "project": "algorithms",
+      "reject": "call re.findall"
+    },
+    {
+      "id": "d0309",
+      "n": 5,
+      "name": "least_common_multiple_fast",
+      "project": "algorithms",
+      "reject": "expression Set"
+    },
+    {
+      "id": "d0310",
+      "n": 0,
+      "name": "is_tree",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0311.0",
+        "d0311.1",
+        "d0311.2",
+        "d0311.3",
+        "d0311.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "Mult",
+        "Return",
+        "math.sqrt"
+      ],
+      "id": "d0311",
+      "matched": 5,
+      "n": 5,
+      "name": "perfect_square",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0312",
+      "n": 2,
+      "name": "reverse_words",
+      "project": "algorithms",
+      "reject": "call ' '.join"
+    },
+    {
+      "id": "d0313",
+      "n": 0,
+      "name": "create_tree",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0314",
+      "n": 0,
+      "name": "pad",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0315",
+      "n": 0,
+      "name": "plot_partition_boundary",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0316",
+      "n": 8,
+      "name": "gamma_recursive",
+      "project": "algorithms",
+      "reject": "raise expression"
+    },
+    {
+      "id": "d0317",
+      "n": 0,
+      "name": "compress_rows",
+      "project": "numpy",
+      "reject": "call asarray"
+    },
+    {
+      "cases": [
+        "d0318.0",
+        "d0318.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Break",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "Lt",
+        "Mult",
+        "NotEq",
+        "Return",
+        "Sub",
+        "While",
+        "control",
+        "loop",
+        "string"
+      ],
+      "id": "d0318",
+      "matched": 2,
+      "n": 2,
+      "name": "calculate_pi",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "cases": [
+        "d0319.0",
+        "d0319.1",
+        "d0319.2",
+        "d0319.3",
+        "d0319.4",
+        "d0319.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "AnnAssign",
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "In",
+        "Raise",
+        "Return",
+        "Sub",
+        "loop",
+        "max",
+        "typecase"
+      ],
+      "id": "d0319",
+      "matched": 6,
+      "n": 6,
+      "name": "sliding_window",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0320",
+      "n": 0,
+      "name": "is_partition",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0321",
+      "n": 8,
+      "name": "points_to_polynomial",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0322",
+      "n": 0,
+      "name": "snake_to_camel_case",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0323",
+      "n": 0,
+      "name": "real",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0324",
+      "n": 0,
+      "name": "overlap_weighted_projected_graph",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0325",
+      "n": 2,
+      "name": "kth_permutation",
+      "project": "algorithms",
+      "reject": "call factorials.pop"
+    },
+    {
+      "id": "d0326",
+      "n": 1,
+      "name": "hermcompanion",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "id": "d0327",
+      "n": 7,
+      "name": "binary_coded_decimal",
+      "project": "algorithms",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "d0328",
+      "n": 0,
+      "name": "parse",
+      "project": "numpy",
+      "reject": "exception type"
+    },
+    {
+      "id": "d0329",
+      "n": 0,
+      "name": "trapped_rainwater",
+      "project": "algorithms",
+      "reject": "loop binding"
+    },
+    {
+      "id": "d0330",
+      "n": 0,
+      "name": "arctanh",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0331",
+      "n": 0,
+      "name": "transitive_closure",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0332",
+      "n": 3,
+      "name": "estimate_pi",
+      "project": "algorithms",
+      "reject": "call random.Random"
+    },
+    {
+      "id": "d0333",
+      "n": 0,
+      "name": "read_weighted_edgelist",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0334",
+      "n": 0,
+      "name": "write_file_binary",
+      "project": "algorithms",
+      "reject": "exception type"
+    },
+    {
+      "id": "d0335",
+      "n": 0,
+      "name": "draw_networkx_labels",
+      "project": "networkx",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0336",
+      "n": 1,
+      "name": "invert_matrix",
+      "project": "algorithms",
+      "reject": "call np.array"
+    },
+    {
+      "emitted": true,
+      "id": "d0337",
+      "n": 0,
+      "name": "merge",
+      "project": "algorithms",
+      "reject": "input type Node|None"
+    },
+    {
+      "emitted": true,
+      "id": "d0338",
+      "n": 0,
+      "name": "anystr_upper",
+      "project": "pydantic",
+      "reject": "input type StrBytes"
+    },
+    {
+      "id": "d0339",
+      "n": 0,
+      "name": "relu",
+      "project": "algorithms",
+      "reject": "call np.maximum"
+    },
+    {
+      "id": "d0340",
+      "n": 0,
+      "name": "convex_hull",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "cases": [
+        "d0341.0",
+        "d0341.1",
+        "d0341.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assert",
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Mod",
+        "NotEq",
+        "Return",
+        "filtered",
+        "list",
+        "loop",
+        "range",
+        "typecase"
+      ],
+      "id": "d0341",
+      "matched": 3,
+      "n": 3,
+      "name": "sieve_er",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "emitted": true,
+      "id": "d0342",
+      "n": 0,
+      "name": "set_matrix_zeroes",
+      "project": "algorithms",
+      "reject": "input type list[list[int]]"
+    },
+    {
+      "id": "d0343",
+      "n": 0,
+      "name": "leiden_communities",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0344",
+      "n": 4,
+      "name": "res",
+      "project": "algorithms",
+      "reject": "call math.log10"
+    },
+    {
+      "emitted": true,
+      "id": "d0345",
+      "n": 4,
+      "name": "expected_shortfall",
+      "project": "algorithms",
+      "reject": "input type Sequence[float]"
+    },
+    {
+      "id": "d0346",
+      "n": 0,
+      "name": "search",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0347",
+      "n": 1,
+      "name": "spiral_print_clockwise",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0348",
+      "n": 0,
+      "name": "log_likelihood",
+      "project": "algorithms",
+      "reject": "call np.dot"
+    },
+    {
+      "id": "d0349",
+      "n": 6,
+      "name": "boyer_moore_horspool_search",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0350",
+      "n": 2,
+      "name": "quadratic_roots",
+      "project": "algorithms",
+      "reject": "call sqrt"
+    },
+    {
+      "id": "d0351",
+      "n": 0,
+      "name": "pytest_configure",
+      "project": "numpy",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0352",
+      "n": 2,
+      "name": "generate_all_permutations",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0353",
+      "n": 4,
+      "name": "shunt_capacitor_power_factor_correction",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0354",
+      "n": 0,
+      "name": "yulewalk",
+      "project": "algorithms",
+      "reject": "call np.asarray(frequencies, dtype=float).ravel"
+    },
+    {
+      "emitted": true,
+      "id": "d0355",
+      "n": 0,
+      "name": "next_greatest_element_slow",
+      "project": "algorithms",
+      "reject": "input type list[float]"
+    },
+    {
+      "id": "d0356",
+      "n": 0,
+      "name": "voronoi_cells",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0357",
+      "n": 0,
+      "name": "create_model",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0358",
+      "n": 5,
+      "name": "sliding_window_maximum",
+      "project": "algorithms",
+      "reject": "call deque"
+    },
+    {
+      "id": "d0359",
+      "n": 8,
+      "name": "bubble_sort_recursive",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0360",
+      "n": 8,
+      "name": "is_polish_national_id",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0361",
+      "n": 0,
+      "name": "get_sub_types",
+      "project": "pydantic",
+      "reject": "call get_origin"
+    },
+    {
+      "cases": [
+        "d0362.0",
+        "d0362.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Mult",
+        "Return"
+      ],
+      "id": "d0362",
+      "matched": 2,
+      "n": 2,
+      "name": "price_plus_tax",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "id": "d0363",
+      "n": 2,
+      "name": "determinant",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0364",
+      "n": 0,
+      "name": "set_model_mocks",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0365",
+      "n": 0,
+      "name": "charging_inductor",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "cases": [
+        "d0366.0",
+        "d0366.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "Return"
+      ],
+      "id": "d0366",
+      "matched": 2,
+      "n": 2,
+      "name": "not_gate",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "id": "d0367",
+      "n": 0,
+      "name": "maximal_matching",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0368",
+      "n": 0,
+      "name": "greedy",
+      "project": "algorithms",
+      "reject": "expression Call"
+    },
+    {
+      "id": "d0369",
+      "n": 6,
+      "name": "double_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0370",
+      "n": 0,
+      "name": "query",
+      "project": "algorithms",
+      "reject": "call log2"
+    },
+    {
+      "id": "d0371",
+      "n": 0,
+      "name": "parse_pajek",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0372",
+      "n": 0,
+      "name": "maximal_independent_set",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0373",
+      "n": 8,
+      "name": "selection_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0374",
+      "n": 0,
+      "name": "do_something",
+      "project": "algorithms",
+      "reject": "call np.char.chararray"
+    },
+    {
+      "cases": [
+        "d0375.0"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assert",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Mult",
+        "Return",
+        "Sub",
+        "While",
+        "loop",
+        "max",
+        "min",
+        "range",
+        "typecase"
+      ],
+      "id": "d0375",
+      "matched": 1,
+      "n": 1,
+      "name": "pigeonhole_sort",
+      "project": "algorithms",
+      "run": 1
+    },
+    {
+      "id": "d0376",
+      "n": 0,
+      "name": "scaled_exponential_linear_unit",
+      "project": "algorithms",
+      "reject": "call np.where"
+    },
+    {
+      "id": "d0377",
+      "n": 0,
+      "name": "hashable_validator",
+      "project": "pydantic",
+      "reject": "type test"
+    },
+    {
+      "id": "d0378",
+      "n": 0,
+      "name": "magnetic_spectrum",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0379",
+      "n": 0,
+      "name": "is_root_model",
+      "project": "pydantic",
+      "reject": "call info.has_base"
+    },
+    {
+      "id": "d0380",
+      "n": 0,
+      "name": "schema_of",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0381",
+      "n": 0,
+      "name": "butterfly_pattern",
+      "project": "algorithms",
+      "reject": "call '\\n'.join"
+    },
+    {
+      "id": "d0382",
+      "n": 0,
+      "name": "read_p2g",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0383",
+      "n": 0,
+      "name": "rms_current",
+      "project": "algorithms",
+      "reject": "call Result"
+    },
+    {
+      "id": "d0384",
+      "n": 0,
+      "name": "matching_dict_to_set",
+      "project": "networkx",
+      "reject": "call set"
+    },
+    {
+      "id": "d0385",
+      "n": 1,
+      "name": "laggauss",
+      "project": "numpy",
+      "reject": "call pu._as_int"
+    },
+    {
+      "id": "d0386",
+      "n": 8,
+      "name": "exchange_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0387.0"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Mult",
+        "Pow",
+        "Return",
+        "Sub",
+        "abs",
+        "loop"
+      ],
+      "id": "d0387",
+      "matched": 1,
+      "n": 1,
+      "name": "is_alternate_harmonic_series",
+      "project": "algorithms",
+      "run": 1
+    },
+    {
+      "id": "d0388",
+      "n": 0,
+      "name": "set_validation",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0389",
+      "n": 0,
+      "name": "get_valid_pos",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0390",
+      "n": 0,
+      "name": "is_classvar",
+      "project": "pydantic",
+      "reject": "call get_origin"
+    },
+    {
+      "id": "d0391",
+      "n": 4,
+      "name": "gauss_easter",
+      "project": "algorithms",
+      "reject": "match pattern"
+    },
+    {
+      "id": "d0392",
+      "n": 8,
+      "name": "flash_sort",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0393",
+      "n": 0,
+      "name": "qr",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0394",
+      "n": 5,
+      "name": "xor_swap",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0395",
+      "n": 0,
+      "name": "set_discriminator_in_metadata",
+      "project": "pydantic",
+      "reject": "call cast"
+    },
+    {
+      "cases": [
+        "d0396.0",
+        "d0396.1",
+        "d0396.2",
+        "d0396.3",
+        "d0396.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "If",
+        "Return",
+        "recursion",
+        "slice"
+      ],
+      "id": "d0396",
+      "matched": 5,
+      "n": 5,
+      "name": "recursive_match",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0397",
+      "n": 4,
+      "name": "quick_select",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "cases": [
+        "d0398.0",
+        "d0398.1",
+        "d0398.2",
+        "d0398.3",
+        "d0398.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "BitAnd",
+        "BitOr",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "LShift",
+        "NotIn",
+        "RShift",
+        "Raise",
+        "Return",
+        "While",
+        "loop",
+        "slice",
+        "string",
+        "typecase"
+      ],
+      "id": "d0398",
+      "matched": 5,
+      "n": 5,
+      "name": "octal_to_hex",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0399",
+      "n": 0,
+      "name": "confrozenset",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0400",
+      "n": 0,
+      "name": "polyfit",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0401",
+      "n": 0,
+      "name": "mask_cols",
+      "project": "numpy",
+      "reject": "identity"
+    },
+    {
+      "id": "d0402",
+      "n": 8,
+      "name": "tree_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0403",
+      "n": 0,
+      "name": "is_valid_email_address",
+      "project": "algorithms",
+      "reject": "call email.split"
+    },
+    {
+      "id": "d0404",
+      "n": 0,
+      "name": "error_unexpected_behavior",
+      "project": "pydantic",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0405",
+      "n": 0,
+      "name": "generate_hash_function",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "d0406.0",
+        "d0406.1",
+        "d0406.2",
+        "d0406.3",
+        "d0406.4",
+        "d0406.5",
+        "input: constant list"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "Mod",
+        "Raise",
+        "Return",
+        "Sub",
+        "float",
+        "sorted"
+      ],
+      "id": "d0406",
+      "matched": 6,
+      "n": 7,
+      "name": "find_median_sorted_arrays",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0407",
+      "n": 0,
+      "name": "draw_shell",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0408",
+      "n": 0,
+      "name": "is_digraphical",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0409",
+      "n": 0,
+      "name": "resolve_original_schema",
+      "project": "pydantic",
+      "reject": "call definitions.get_schema_from_ref"
+    },
+    {
+      "id": "d0410",
+      "n": 0,
+      "name": "create_model",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0411",
+      "n": 0,
+      "name": "otsu_threshold",
+      "project": "algorithms",
+      "reject": "call np.array"
+    },
+    {
+      "id": "d0412",
+      "n": 0,
+      "name": "create_state_space_tree",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0413",
+      "n": 0,
+      "name": "pytest_terminal_summary",
+      "project": "numpy",
+      "reject": "call sys._is_gil_enabled"
+    },
+    {
+      "id": "d0414",
+      "n": 0,
+      "name": "get_edges",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0415",
+      "n": 8,
+      "name": "decimal_isolate",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "id": "d0416",
+      "n": 3,
+      "name": "make_linked_list",
+      "project": "algorithms",
+      "reject": "call Node"
+    },
+    {
+      "id": "d0417",
+      "n": 0,
+      "name": "polydiv",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0418",
+      "n": 4,
+      "name": "lamberts_ellipsoidal_distance",
+      "project": "algorithms",
+      "reject": "call atan"
+    },
+    {
+      "id": "d0419",
+      "n": 0,
+      "name": "generalized_bresenham_line",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0420",
+      "n": 0,
+      "name": "max_sum_bst",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0421",
+      "n": 8,
+      "name": "cramers_rule_2x2",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0422",
+      "n": 0,
+      "name": "sqrt",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0423",
+      "n": 0,
+      "name": "pollard_rho",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "d0424.0",
+        "d0424.1",
+        "d0424.2",
+        "d0424.3",
+        "d0424.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Break",
+        "Expr",
+        "For",
+        "If",
+        "NotEq",
+        "Return",
+        "Sub",
+        "control",
+        "loop",
+        "range"
+      ],
+      "id": "d0424",
+      "matched": 5,
+      "n": 5,
+      "name": "naive_pattern_search",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0425",
+      "n": 0,
+      "name": "global_reaching_centrality",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0426.0",
+        "d0426.1",
+        "d0426.2",
+        "d0426.3",
+        "d0426.4",
+        "d0426.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "If",
+        "Raise",
+        "Return",
+        "abs",
+        "string",
+        "typecase"
+      ],
+      "id": "d0426",
+      "matched": 6,
+      "n": 6,
+      "name": "num_digits_faster",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0427",
+      "n": 0,
+      "name": "merge",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0428",
+      "n": 0,
+      "name": "charging_capacitor",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "id": "d0429",
+      "n": 0,
+      "name": "write_gml",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0430",
+      "n": 0,
+      "name": "parse_file_as",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0431",
+      "n": 0,
+      "name": "partition_spanning_tree",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0432",
+      "n": 5,
+      "name": "remove_non_letters",
+      "project": "algorithms",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "d0433",
+      "n": 0,
+      "name": "leggrid2d",
+      "project": "numpy",
+      "reject": "call pu._gridnd"
+    },
+    {
+      "id": "d0434",
+      "n": 0,
+      "name": "pseudo_peripheral_node",
+      "project": "networkx",
+      "reject": "call arbitrary_element"
+    },
+    {
+      "id": "d0435",
+      "n": 0,
+      "name": "merge",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0436",
+      "n": 0,
+      "name": "power",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0437",
+      "n": 0,
+      "name": "boruvka_mst_edges",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0438",
+      "n": 0,
+      "name": "hermeval2d",
+      "project": "numpy",
+      "reject": "call pu._valnd"
+    },
+    {
+      "id": "d0439",
+      "n": 0,
+      "name": "parse_gml_lines",
+      "project": "networkx",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0440",
+      "n": 2,
+      "name": "abbr",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0441",
+      "n": 0,
+      "name": "apply_pca",
+      "project": "algorithms",
+      "reject": "call StandardScaler"
+    },
+    {
+      "id": "d0442",
+      "n": 0,
+      "name": "printboard",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0443",
+      "n": 0,
+      "name": "PrivateAttr",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0444",
+      "n": 0,
+      "name": "prim_heap",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0445",
+      "n": 0,
+      "name": "sinc",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0446",
+      "n": 1,
+      "name": "add_binary_prefix",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "Gt",
+        "If",
+        "Lt",
+        "Mult",
+        "Pow",
+        "Raise",
+        "Return",
+        "math.cos",
+        "math.radians"
+      ],
+      "id": "d0447",
+      "matched": 0,
+      "n": 0,
+      "name": "malus_law",
+      "project": "algorithms"
+    },
+    {
+      "cases": [
+        "d0448.0",
+        "d0448.1",
+        "d0448.2",
+        "d0448.3",
+        "d0448.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "Gt",
+        "If",
+        "Lt",
+        "Return",
+        "Sub",
+        "recursion",
+        "slice"
+      ],
+      "id": "d0448",
+      "matched": 1,
+      "n": 5,
+      "name": "peak",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0449",
+      "n": 0,
+      "name": "insert_quotes",
+      "project": "numpy",
+      "reject": "call k.find"
+    },
+    {
+      "id": "d0450",
+      "n": 0,
+      "name": "cls_kwargs",
+      "project": "pydantic",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0451",
+      "n": 0,
+      "name": "is_arborescence",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0452.0"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "BitAnd",
+        "BitOr",
+        "Expr",
+        "For",
+        "Gt",
+        "LShift",
+        "Lt",
+        "RShift",
+        "Return",
+        "Sub",
+        "loop",
+        "range"
+      ],
+      "id": "d0452",
+      "matched": 1,
+      "n": 1,
+      "name": "rule_30_step",
+      "project": "algorithms",
+      "run": 1
+    },
+    {
+      "id": "d0453",
+      "n": 6,
+      "name": "shell_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0454",
+      "n": 0,
+      "name": "check_metadata",
+      "project": "pydantic",
+      "reject": "call metadata.keys"
+    },
+    {
+      "cases": [
+        "input: constant list",
+        "input: constant list",
+        "input: constant list",
+        "d0455.3"
+      ],
+      "emitted": true,
+      "features": [
+        "AnnAssign",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Lt",
+        "Return",
+        "loop",
+        "range"
+      ],
+      "id": "d0455",
+      "matched": 1,
+      "n": 4,
+      "name": "alternative_list_arrange",
+      "project": "algorithms",
+      "run": 1
+    },
+    {
+      "id": "d0456",
+      "n": 4,
+      "name": "odd_sieve",
+      "project": "algorithms",
+      "reject": "call bytearray"
+    },
+    {
+      "id": "d0457",
+      "n": 0,
+      "name": "power_iteration",
+      "project": "algorithms",
+      "reject": "call np.shape"
+    },
+    {
+      "id": "d0458",
+      "n": 0,
+      "name": "euler_modified",
+      "project": "algorithms",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0459",
+      "n": 0,
+      "name": "laplace_transform",
+      "project": "algorithms",
+      "reject": "call np.linspace"
+    },
+    {
+      "id": "d0460",
+      "n": 0,
+      "name": "legint",
+      "project": "numpy",
+      "reject": "expression Call"
+    },
+    {
+      "cases": [
+        "d0461.0"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Mult",
+        "Return"
+      ],
+      "id": "d0461",
+      "matched": 1,
+      "n": 1,
+      "name": "get_point_key",
+      "project": "algorithms",
+      "run": 1
+    },
+    {
+      "id": "d0462",
+      "n": 6,
+      "name": "jump_search",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0463",
+      "n": 0,
+      "name": "stack",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0464",
+      "n": 8,
+      "name": "merge",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0465.0",
+        "d0465.1",
+        "d0465.2",
+        "d0465.3",
+        "d0465.4",
+        "d0465.5",
+        "d0465.6",
+        "d0465.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "Lt",
+        "Mod",
+        "Raise",
+        "Return",
+        "loop",
+        "math.sqrt",
+        "range",
+        "typecase"
+      ],
+      "id": "d0465",
+      "matched": 8,
+      "n": 8,
+      "name": "is_prime",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "Lt",
+        "Mod",
+        "NotEq",
+        "Raise",
+        "Return",
+        "Sub",
+        "recursion",
+        "typecase"
+      ],
+      "id": "d0466",
+      "matched": 0,
+      "n": 0,
+      "name": "reverse_factorial_recursive",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0467",
+      "n": 7,
+      "name": "is_sri_lankan_phone_number",
+      "project": "algorithms",
+      "reject": "call re.compile"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "For",
+        "Return",
+        "Sub",
+        "loop",
+        "range"
+      ],
+      "id": "d0468",
+      "matched": 0,
+      "n": 0,
+      "name": "convert_to_negative",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0469",
+      "n": 1,
+      "name": "max_tasks",
+      "project": "algorithms",
+      "reject": "expression Call"
+    },
+    {
+      "id": "d0470",
+      "n": 0,
+      "name": "ramer_douglas_peucker",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0471",
+      "n": 5,
+      "name": "camel_to_snake_case",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "cases": [
+        "d0472.0",
+        "d0472.1",
+        "d0472.2",
+        "d0472.3",
+        "d0472.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "AugAssign",
+        "BitAnd",
+        "BitXor",
+        "Expr",
+        "LShift",
+        "NotEq",
+        "Return",
+        "While",
+        "loop"
+      ],
+      "id": "d0472",
+      "matched": 5,
+      "n": 5,
+      "name": "add",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0473",
+      "n": 0,
+      "name": "forceatlas2_layout",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0474",
+      "n": 0,
+      "name": "typename",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0475",
+      "n": 0,
+      "name": "get_dataset",
+      "project": "algorithms",
+      "reject": "call label_file.split(os.sep)[-1].rsplit"
+    },
+    {
+      "id": "d0476",
+      "n": 0,
+      "name": "is_ipv6_address_valid",
+      "project": "algorithms",
+      "reject": "call address.split"
+    },
+    {
+      "id": "d0477",
+      "n": 0,
+      "name": "sobel_filter",
+      "project": "algorithms",
+      "reject": "call np.array"
+    },
+    {
+      "id": "d0478",
+      "n": 3,
+      "name": "orbital_transfer_work",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0479",
+      "n": 0,
+      "name": "lagpow",
+      "project": "numpy",
+      "reject": "call pu._pow"
+    },
+    {
+      "id": "d0480",
+      "n": 0,
+      "name": "make_bi_connected",
+      "project": "networkx",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0481",
+      "n": 4,
+      "name": "upper",
+      "project": "algorithms",
+      "reject": "call ''.join"
+    },
+    {
+      "cases": [
+        "d0482.0",
+        "d0482.1",
+        "d0482.2",
+        "d0482.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "LtE",
+        "Mod",
+        "Raise",
+        "Return",
+        "Sub",
+        "math"
+      ],
+      "id": "d0482",
+      "matched": 4,
+      "n": 4,
+      "name": "legendre_symbol",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0483",
+      "n": 4,
+      "name": "minkowski_distance",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "GtE",
+        "If",
+        "Lt",
+        "Return",
+        "Sub",
+        "recursion"
+      ],
+      "id": "d0484",
+      "matched": 0,
+      "n": 0,
+      "name": "binary_search",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0485",
+      "n": 0,
+      "name": "update_field_forward_refs",
+      "project": "pydantic",
+      "reject": "special attribute"
+    },
+    {
+      "id": "d0486",
+      "n": 0,
+      "name": "normalize_name",
+      "project": "pydantic",
+      "reject": "call re.sub"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "Gt",
+        "If",
+        "Lt",
+        "Mod",
+        "Pow",
+        "Return",
+        "While",
+        "loop",
+        "string",
+        "typecase"
+      ],
+      "id": "d0487",
+      "matched": 0,
+      "n": 0,
+      "name": "armstrong_number",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0488",
+      "n": 2,
+      "name": "get_cost_derivative",
+      "project": "algorithms",
+      "reject": "unresolved global m"
+    },
+    {
+      "emitted": true,
+      "id": "d0489",
+      "n": 2,
+      "name": "three_sum",
+      "project": "algorithms",
+      "reject": "container return"
+    },
+    {
+      "id": "d0490",
+      "n": 1,
+      "name": "to_camel_case",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0491",
+      "n": 0,
+      "name": "calc_derivative",
+      "project": "algorithms",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0492",
+      "n": 0,
+      "name": "sigmoid_linear_unit",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0493",
+      "n": 0,
+      "name": "random_layout",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0494",
+      "n": 0,
+      "name": "hypercube_points",
+      "project": "algorithms",
+      "reject": "call np.random.default_rng"
+    },
+    {
+      "id": "d0495",
+      "n": 0,
+      "name": "floor_ceiling",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0496",
+      "n": 5,
+      "name": "merge_intervals",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "If",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return"
+      ],
+      "id": "d0497",
+      "matched": 0,
+      "n": 0,
+      "name": "hookes_law",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0498",
+      "n": 0,
+      "name": "conlist",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0499",
+      "n": 1,
+      "name": "sigmoid_function",
+      "project": "algorithms",
+      "reject": "call math.exp"
+    },
+    {
+      "id": "d0500",
+      "n": 0,
+      "name": "show_results",
+      "project": "algorithms",
+      "reject": "call abs(z_final).transpose"
+    },
+    {
+      "id": "d0501",
+      "n": 0,
+      "name": "validate_email",
+      "project": "pydantic",
+      "reject": "unresolved global email_validator"
+    },
+    {
+      "cases": [
+        "d0502.0",
+        "d0502.1",
+        "d0502.2",
+        "d0502.3",
+        "d0502.4",
+        "d0502.5",
+        "d0502.6",
+        "d0502.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "If",
+        "LtE",
+        "Mult",
+        "Pow",
+        "Raise",
+        "Return"
+      ],
+      "id": "d0502",
+      "matched": 8,
+      "n": 8,
+      "name": "rainfall_intensity",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "emitted": true,
+      "id": "d0503",
+      "n": 0,
+      "name": "rotate_to_the_right",
+      "project": "algorithms",
+      "reject": "input type Node"
+    },
+    {
+      "id": "d0504",
+      "n": 0,
+      "name": "generate_pajek",
+      "project": "networkx",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0505",
+      "n": 8,
+      "name": "dutch_national_flag_sort",
+      "project": "algorithms",
+      "reject": "unresolved global colors"
+    },
+    {
+      "id": "d0506",
+      "n": 4,
+      "name": "heaps",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0507",
+      "n": 4,
+      "name": "search_in_a_sorted_matrix",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0508",
+      "n": 1,
+      "name": "deserialize",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0509",
+      "n": 8,
+      "name": "longest_common_subsequence",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0510",
+      "n": 1,
+      "name": "euclidean_distance_no_np",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0511",
+      "n": 8,
+      "name": "decimal_to_any",
+      "project": "algorithms",
+      "reject": "unresolved global ALPHABET_VALUES"
+    },
+    {
+      "id": "d0512",
+      "n": 8,
+      "name": "boyles_law",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0513",
+      "n": 7,
+      "name": "find_narcissistic_numbers",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0514",
+      "n": 1,
+      "name": "distribute_coins",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0515",
+      "n": 0,
+      "name": "dtype_from_ctypes_type",
+      "project": "numpy",
+      "reject": "statement Import"
+    },
+    {
+      "cases": [
+        "d0516.0",
+        "d0516.1",
+        "d0516.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "Mod",
+        "Mult",
+        "Return",
+        "Sub",
+        "recursion"
+      ],
+      "id": "d0516",
+      "matched": 3,
+      "n": 3,
+      "name": "binary_exponentiation",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0517",
+      "n": 0,
+      "name": "find_duplicate",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0518",
+      "n": 0,
+      "name": "simplify_kmap",
+      "project": "algorithms",
+      "reject": "call ' + '.join"
+    },
+    {
+      "cases": [
+        "d0519.0",
+        "d0519.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Break",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "GtE",
+        "If",
+        "In",
+        "Lt",
+        "NotIn",
+        "Return",
+        "Sub",
+        "While",
+        "control",
+        "loop",
+        "slice"
+      ],
+      "id": "d0519",
+      "matched": 2,
+      "n": 2,
+      "name": "min_window",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "id": "d0520",
+      "n": 7,
+      "name": "weighted_average",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0521",
+      "n": 0,
+      "name": "continued_fraction",
+      "project": "algorithms",
+      "reject": "call num.as_integer_ratio"
+    },
+    {
+      "cases": [
+        "d0522.0",
+        "d0522.1",
+        "d0522.2",
+        "d0522.3",
+        "d0522.4",
+        "d0522.5",
+        "d0522.6",
+        "d0522.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "Gt",
+        "If",
+        "Lt",
+        "Mod",
+        "Pow",
+        "Raise",
+        "Return",
+        "diagnostic",
+        "loop",
+        "range",
+        "string",
+        "typecase"
+      ],
+      "id": "d0522",
+      "matched": 8,
+      "n": 8,
+      "name": "is_kaprekar",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "id": "d0523",
+      "n": 0,
+      "name": "leg2poly",
+      "project": "numpy",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "id": "d0524",
+      "n": 5,
+      "name": "patience_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0525",
+      "n": 0,
+      "name": "jaccard_similarity",
+      "project": "algorithms",
+      "reject": "match pattern"
+    },
+    {
+      "emitted": true,
+      "id": "d0526",
+      "n": 0,
+      "name": "prefix_sum",
+      "project": "algorithms",
+      "reject": "input type list[tuple[int,int]]"
+    },
+    {
+      "cases": [
+        "d0527.0",
+        "d0527.1",
+        "d0527.2",
+        "d0527.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "Return"
+      ],
+      "id": "d0527",
+      "matched": 4,
+      "n": 4,
+      "name": "xnor_gate",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0528",
+      "n": 2,
+      "name": "remove_duplicates",
+      "project": "algorithms",
+      "reject": "call ' '.join"
+    },
+    {
+      "id": "d0529",
+      "n": 0,
+      "name": "floyd_warshall",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0530",
+      "n": 8,
+      "name": "is_match",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0531",
+      "n": 0,
+      "name": "validate_model",
+      "project": "pydantic",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0532",
+      "n": 2,
+      "name": "binary_to_gray",
+      "project": "algorithms",
+      "reject": "library arity int"
+    },
+    {
+      "id": "d0533",
+      "n": 0,
+      "name": "reverse_cuthill_mckee_ordering",
+      "project": "networkx",
+      "reject": "call reversed"
+    },
+    {
+      "id": "d0534",
+      "n": 0,
+      "name": "pydantic_encoder",
+      "project": "pydantic",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0535",
+      "n": 0,
+      "name": "harmonic_centrality",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "Mult",
+        "Pow",
+        "Return",
+        "Sub"
+      ],
+      "id": "d0536",
+      "matched": 0,
+      "n": 0,
+      "name": "annuity_due_future_value",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0537",
+      "n": 0,
+      "name": "dfs",
+      "project": "algorithms",
+      "reject": "unresolved global visited"
+    },
+    {
+      "id": "d0538",
+      "n": 0,
+      "name": "depth_first_search",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0539",
+      "n": 6,
+      "name": "bead_sort",
+      "project": "algorithms",
+      "reject": "loop binding"
+    },
+    {
+      "cases": [
+        "d0540.0",
+        "d0540.1",
+        "d0540.2",
+        "d0540.3",
+        "d0540.4",
+        "d0540.5",
+        "d0540.6",
+        "d0540.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "Gt",
+        "If",
+        "Lt",
+        "Mod",
+        "NotEq",
+        "Pow",
+        "Raise",
+        "Return",
+        "diagnostic",
+        "loop",
+        "range",
+        "typecase"
+      ],
+      "id": "d0540",
+      "matched": 8,
+      "n": 8,
+      "name": "is_abundant_number",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "id": "d0541",
+      "n": 0,
+      "name": "local_efficiency",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0542",
+      "n": 1,
+      "name": "insertion_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0543",
+      "n": 0,
+      "name": "create_graph",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0544",
+      "n": 0,
+      "name": "block",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0545",
+      "n": 0,
+      "name": "poly2herme",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "emitted": true,
+      "id": "d0546",
+      "n": 0,
+      "name": "check_validator_fields_against_field_name",
+      "project": "pydantic",
+      "reject": "input type FieldDecoratorInfo"
+    },
+    {
+      "cases": [
+        "d0547.0",
+        "d0547.1",
+        "d0547.2",
+        "d0547.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Div",
+        "Expr",
+        "If",
+        "Raise",
+        "Return",
+        "sum"
+      ],
+      "id": "d0547",
+      "matched": 4,
+      "n": 4,
+      "name": "mean",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0548",
+      "n": 8,
+      "name": "get_word_pattern",
+      "project": "algorithms",
+      "reject": "call '.'.join"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "Mult",
+        "Pow",
+        "Return",
+        "Sub"
+      ],
+      "id": "d0549",
+      "matched": 0,
+      "n": 0,
+      "name": "ordinary_annuity_future_value",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0550",
+      "n": 0,
+      "name": "gauss_seidel",
+      "project": "algorithms",
+      "reject": "call x.copy"
+    },
+    {
+      "id": "d0551",
+      "n": 0,
+      "name": "complete_bipartite_graph",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "emitted": true,
+      "id": "d0552",
+      "n": 3,
+      "name": "max_subsequence_sum",
+      "project": "algorithms",
+      "reject": "input type Sequence[int]|None"
+    },
+    {
+      "id": "d0553",
+      "n": 8,
+      "name": "fibonacci_search",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0554.0",
+        "d0554.1",
+        "d0554.2",
+        "input: constant list"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Lt",
+        "Mod",
+        "Return",
+        "Sub",
+        "loop",
+        "mutable",
+        "range"
+      ],
+      "id": "d0554",
+      "matched": 3,
+      "n": 4,
+      "name": "wiggle_sort",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0555",
+      "n": 0,
+      "name": "isreal",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0556",
+      "n": 8,
+      "name": "is_spain_national_id",
+      "project": "algorithms",
+      "reject": "call spanish_id.replace"
+    },
+    {
+      "cases": [
+        "d0557.0",
+        "d0557.1",
+        "d0557.2",
+        "d0557.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Expr",
+        "For",
+        "If",
+        "Return",
+        "loop",
+        "max",
+        "slice"
+      ],
+      "id": "d0557",
+      "matched": 4,
+      "n": 4,
+      "name": "maximum_non_adjacent_sum",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0558",
+      "n": 0,
+      "name": "find_max_area",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0559",
+      "n": 5,
+      "name": "move_to_front_decode",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0560",
+      "n": 0,
+      "name": "change_brightness",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0561",
+      "n": 0,
+      "name": "non_randomness",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0562",
+      "n": 0,
+      "name": "as_number",
+      "project": "numpy",
+      "reject": "call Expr"
+    },
+    {
+      "id": "d0563",
+      "n": 0,
+      "name": "fromstring",
+      "project": "numpy",
+      "reject": "call _FromStringWorker(language=language).parse"
+    },
+    {
+      "id": "d0564",
+      "n": 3,
+      "name": "optimal_merge_pattern",
+      "project": "algorithms",
+      "reject": "call files.index"
+    },
+    {
+      "id": "d0565",
+      "n": 0,
+      "name": "legder",
+      "project": "numpy",
+      "reject": "expression Call"
+    },
+    {
+      "id": "d0566",
+      "n": 0,
+      "name": "tile",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0567",
+      "n": 7,
+      "name": "heap_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0568",
+      "n": 0,
+      "name": "fromrecords",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0569",
+      "n": 0,
+      "name": "get_points_within_bandwidth",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0570",
+      "n": 0,
+      "name": "int_validator",
+      "project": "pydantic",
+      "reject": "identity"
+    },
+    {
+      "id": "d0571",
+      "n": 8,
+      "name": "pressure_conversion",
+      "project": "algorithms",
+      "reject": "unresolved global PRESSURE_CONVERSION"
+    },
+    {
+      "id": "d0572",
+      "n": 7,
+      "name": "array_equalization",
+      "project": "algorithms",
+      "reject": "call set"
+    },
+    {
+      "id": "d0573",
+      "n": 7,
+      "name": "is_safe_prime",
+      "project": "algorithms",
+      "reject": "call is_prime"
+    },
+    {
+      "id": "d0574",
+      "n": 0,
+      "name": "binary_tree_mirror_dict",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0575",
+      "n": 0,
+      "name": "is_bipartite",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "emitted": true,
+      "id": "d0576",
+      "n": 0,
+      "name": "can_complete_circuit",
+      "project": "algorithms",
+      "reject": "input type list[GasStation]"
+    },
+    {
+      "id": "d0577",
+      "n": 3,
+      "name": "generate_parenthesis",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0578",
+      "n": 0,
+      "name": "is_cover",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0579",
+      "n": 0,
+      "name": "minimum_cut_value",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0580",
+      "n": 0,
+      "name": "hsplit",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0581",
+      "n": 0,
+      "name": "log",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0582",
+      "n": 0,
+      "name": "laplacian_spectrum",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "emitted": true,
+      "id": "d0583",
+      "n": 0,
+      "name": "gray_to_binary",
+      "project": "algorithms",
+      "reject": "input type np.ndarray"
+    },
+    {
+      "id": "d0584",
+      "n": 0,
+      "name": "collect_known_metadata",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0585",
+      "n": 0,
+      "name": "enu_to_ecef",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0586",
+      "n": 0,
+      "name": "manual_accuracy",
+      "project": "algorithms",
+      "reject": "call np.mean"
+    },
+    {
+      "id": "d0587",
+      "n": 0,
+      "name": "asarray_chkfinite",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0588",
+      "n": 0,
+      "name": "nan_to_num",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0589",
+      "n": 0,
+      "name": "area_under_line_estimator_check",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "If",
+        "Lt",
+        "Return",
+        "While",
+        "loop",
+        "slice"
+      ],
+      "id": "d0590",
+      "matched": 0,
+      "n": 0,
+      "name": "split",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0591",
+      "n": 0,
+      "name": "viterbi",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0592",
+      "n": 0,
+      "name": "minimum_edge_cut",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0593.0",
+        "d0593.1",
+        "d0593.2",
+        "d0593.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Break",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "Gt",
+        "If",
+        "Lt",
+        "Mod",
+        "Return",
+        "While",
+        "control",
+        "loop"
+      ],
+      "id": "d0593",
+      "matched": 4,
+      "n": 4,
+      "name": "trailing_zeroes",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0594",
+      "n": 0,
+      "name": "arcsin",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0595",
+      "n": 1,
+      "name": "binary_tree_left_side_view",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0596",
+      "n": 0,
+      "name": "betweenness_centrality",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0597",
+      "n": 0,
+      "name": "method_2",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0598",
+      "n": 0,
+      "name": "find_pure_symbols",
+      "project": "algorithms",
+      "reject": "call clause.evaluate"
+    },
+    {
+      "id": "d0599",
+      "n": 0,
+      "name": "iscomplexobj",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0600",
+      "n": 0,
+      "name": "biconnected_components",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0601",
+      "n": 0,
+      "name": "fromfile",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0602",
+      "n": 0,
+      "name": "kemeny_constant",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0603",
+      "n": 0,
+      "name": "error_required_dynamic_aliases",
+      "project": "pydantic",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0604",
+      "n": 0,
+      "name": "mycielski_graph",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0605",
+      "n": 3,
+      "name": "get_color_coded_rgb",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0606",
+      "n": 0,
+      "name": "peak_signal_to_noise_ratio",
+      "project": "algorithms",
+      "reject": "call np.mean"
+    },
+    {
+      "id": "d0607",
+      "n": 8,
+      "name": "length_conversion",
+      "project": "algorithms",
+      "reject": "method arity strip"
+    },
+    {
+      "id": "d0608",
+      "n": 3,
+      "name": "tim_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0609",
+      "n": 3,
+      "name": "calculate_waiting_times",
+      "project": "algorithms",
+      "reject": "identity"
+    },
+    {
+      "id": "d0610",
+      "n": 0,
+      "name": "from_attributes_callback",
+      "project": "pydantic",
+      "reject": "type test"
+    },
+    {
+      "cases": [
+        "d0611.0"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Mult",
+        "Return"
+      ],
+      "id": "d0611",
+      "matched": 1,
+      "n": 1,
+      "name": "get_child_left_position",
+      "project": "algorithms",
+      "run": 1
+    },
+    {
+      "id": "d0612",
+      "n": 4,
+      "name": "rotate_array",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0613",
+      "n": 0,
+      "name": "polyint",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0614",
+      "n": 0,
+      "name": "attr_sparse_matrix",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0615",
+      "n": 0,
+      "name": "fromstring",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0616",
+      "n": 0,
+      "name": "mask_rowcols",
+      "project": "numpy",
+      "reject": "expression Call"
+    },
+    {
+      "id": "d0617",
+      "n": 2,
+      "name": "is_for_table",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assert",
+        "Assign",
+        "Div",
+        "Expr",
+        "Mult",
+        "Return",
+        "Sub",
+        "max",
+        "typecase"
+      ],
+      "id": "d0618",
+      "matched": 0,
+      "n": 0,
+      "name": "pay",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0619",
+      "n": 0,
+      "name": "merge_lists",
+      "project": "algorithms",
+      "reject": "call SortedLinkedList"
+    },
+    {
+      "id": "d0620",
+      "n": 4,
+      "name": "base64_to_bin",
+      "project": "algorithms",
+      "reject": "unresolved global B64_TO_BITS"
+    },
+    {
+      "id": "d0621",
+      "n": 0,
+      "name": "vf2pp_subgraph_is_isomorphic",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0622",
+      "n": 0,
+      "name": "hermline",
+      "project": "numpy",
+      "reject": "call np.array"
+    },
+    {
+      "id": "d0623",
+      "n": 6,
+      "name": "bogo_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0624",
+      "n": 5,
+      "name": "infix_2_postfix",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Return",
+        "string"
+      ],
+      "id": "d0625",
+      "matched": 0,
+      "n": 0,
+      "name": "is_valid_field_name",
+      "project": "pydantic"
+    },
+    {
+      "id": "d0626",
+      "n": 8,
+      "name": "is_ip_v4_address_valid",
+      "project": "algorithms",
+      "reject": "call ip.split"
+    },
+    {
+      "id": "d0627",
+      "n": 0,
+      "name": "find_central_node",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0628",
+      "n": 0,
+      "name": "lstsq",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0629",
+      "n": 0,
+      "name": "sudoku",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "emitted": true,
+      "id": "d0630",
+      "n": 1,
+      "name": "height",
+      "project": "algorithms",
+      "reject": "input type Node|None"
+    },
+    {
+      "id": "d0631",
+      "n": 0,
+      "name": "compress_data",
+      "project": "algorithms",
+      "reject": "nonliteral dictionary"
+    },
+    {
+      "id": "d0632",
+      "n": 7,
+      "name": "cocktail_shaker_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0633",
+      "n": 0,
+      "name": "get_flat_models_from_models",
+      "project": "pydantic",
+      "reject": "call set"
+    },
+    {
+      "id": "d0634",
+      "n": 6,
+      "name": "circle_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0635.0",
+        "d0635.1",
+        "d0635.2",
+        "d0635.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "AnnAssign",
+        "AugAssign",
+        "Div",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "Lt",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return",
+        "loop",
+        "pow",
+        "range"
+      ],
+      "id": "d0635",
+      "matched": 4,
+      "n": 4,
+      "name": "macaulay_duration",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0636",
+      "n": 0,
+      "name": "build_wrapper",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0637",
+      "n": 0,
+      "name": "conset",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0638",
+      "n": 0,
+      "name": "odd_even_transposition",
+      "project": "algorithms",
+      "reject": "call mp.get_context"
+    },
+    {
+      "id": "d0639",
+      "n": 0,
+      "name": "get_filter_points",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0640",
+      "n": 0,
+      "name": "as_expr",
+      "project": "numpy",
+      "reject": "type test"
+    },
+    {
+      "id": "d0641",
+      "n": 0,
+      "name": "centroid",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0642",
+      "n": 0,
+      "name": "intersection",
+      "project": "algorithms",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0643",
+      "n": 0,
+      "name": "casimir_force",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0644",
+      "n": 4,
+      "name": "allocation_num",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0645",
+      "n": 0,
+      "name": "from_orm_callback",
+      "project": "pydantic",
+      "reject": "type test"
+    },
+    {
+      "id": "d0646",
+      "n": 0,
+      "name": "gravitational_law",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Div",
+        "Expr",
+        "For",
+        "Mult",
+        "Return",
+        "Sub",
+        "loop",
+        "range"
+      ],
+      "id": "d0647",
+      "matched": 0,
+      "n": 0,
+      "name": "neville_interpolate",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0648",
+      "n": 0,
+      "name": "fast_could_be_isomorphic",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0649",
+      "n": 2,
+      "name": "factorial",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0650.0",
+        "d0650.1",
+        "d0650.2",
+        "d0650.3",
+        "d0650.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "Mult",
+        "Return",
+        "Sub"
+      ],
+      "id": "d0650",
+      "matched": 5,
+      "n": 5,
+      "name": "equation",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0651",
+      "n": 0,
+      "name": "activity_selection",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0652",
+      "n": 0,
+      "name": "write_weighted_edgelist",
+      "project": "networkx",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0653",
+      "n": 1,
+      "name": "weighted_interval_scheduling",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "cases": [
+        "d0654.0",
+        "d0654.1",
+        "d0654.2",
+        "d0654.3",
+        "d0654.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Return",
+        "slice",
+        "string"
+      ],
+      "id": "d0654",
+      "matched": 5,
+      "n": 5,
+      "name": "capitalize",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Return",
+        "string"
+      ],
+      "id": "d0655",
+      "matched": 0,
+      "n": 0,
+      "name": "is_valid_privateattr_name",
+      "project": "pydantic"
+    },
+    {
+      "id": "d0656",
+      "n": 0,
+      "name": "validate_custom_root_type",
+      "project": "pydantic",
+      "reject": "raise expression"
+    },
+    {
+      "id": "d0657",
+      "n": 1,
+      "name": "support_vector_regressor",
+      "project": "algorithms",
+      "reject": "expression Call"
+    },
+    {
+      "cases": [
+        "d0658.0",
+        "d0658.1",
+        "d0658.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "Return",
+        "filtered",
+        "range",
+        "slice",
+        "string"
+      ],
+      "id": "d0658",
+      "matched": 0,
+      "n": 3,
+      "name": "wave",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0659",
+      "n": 0,
+      "name": "apply_model_validators",
+      "project": "pydantic",
+      "reject": "call schema.pop"
+    },
+    {
+      "id": "d0660",
+      "n": 3,
+      "name": "find_minimum_partitions",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0661",
+      "n": 1,
+      "name": "matrix_chain_order",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "id": "d0662",
+      "n": 0,
+      "name": "hermvander",
+      "project": "numpy",
+      "reject": "call pu._as_int"
+    },
+    {
+      "id": "d0663",
+      "n": 0,
+      "name": "as_jsonable_value",
+      "project": "pydantic",
+      "reject": "call type"
+    },
+    {
+      "id": "d0664",
+      "n": 0,
+      "name": "is_branching",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0665",
+      "n": 0,
+      "name": "deprecate_with_doc",
+      "project": "numpy",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0666",
+      "n": 4,
+      "name": "bell_numbers",
+      "project": "algorithms",
+      "reject": "expression Set"
+    },
+    {
+      "id": "d0667",
+      "n": 0,
+      "name": "list_validator",
+      "project": "pydantic",
+      "reject": "call sequence_like"
+    },
+    {
+      "id": "d0668",
+      "n": 0,
+      "name": "float_validator",
+      "project": "pydantic",
+      "reject": "raise expression"
+    },
+    {
+      "id": "d0669",
+      "n": 8,
+      "name": "reverse_bwt",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0670",
+      "n": 1,
+      "name": "haversine_distance",
+      "project": "algorithms",
+      "reject": "call asin"
+    },
+    {
+      "id": "d0671",
+      "n": 0,
+      "name": "img_convolve",
+      "project": "algorithms",
+      "reject": "expression Call"
+    },
+    {
+      "id": "d0672",
+      "n": 5,
+      "name": "lower",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0673",
+      "n": 4,
+      "name": "calculate_refraction_angle",
+      "project": "algorithms",
+      "reject": "call math.isclose"
+    },
+    {
+      "id": "d0674",
+      "n": 0,
+      "name": "ohms_law",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0675",
+      "n": 8,
+      "name": "longest_word",
+      "project": "algorithms",
+      "reject": "call sentence.split"
+    },
+    {
+      "id": "d0676",
+      "n": 0,
+      "name": "my_laplacian",
+      "project": "algorithms",
+      "reject": "nonliteral dictionary"
+    },
+    {
+      "id": "d0677",
+      "n": 0,
+      "name": "qr_householder",
+      "project": "algorithms",
+      "reject": "call np.eye"
+    },
+    {
+      "id": "d0678",
+      "n": 0,
+      "name": "sigmoid",
+      "project": "algorithms",
+      "reject": "call np.exp"
+    },
+    {
+      "id": "d0679",
+      "n": 0,
+      "name": "parse_obj_as",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0680",
+      "n": 0,
+      "name": "color",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0681",
+      "n": 0,
+      "name": "print_array",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0682",
+      "n": 0,
+      "name": "read_gml",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0683",
+      "n": 2,
+      "name": "calculate_weights",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "cases": [
+        "d0684.0"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "Return",
+        "Sub",
+        "range"
+      ],
+      "id": "d0684",
+      "matched": 1,
+      "n": 1,
+      "name": "is_palindrome_traversal",
+      "project": "algorithms",
+      "run": 1
+    },
+    {
+      "id": "d0685",
+      "n": 0,
+      "name": "set_type_adapter_mocks",
+      "project": "pydantic",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0686",
+      "n": 5,
+      "name": "quick_sort",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0687",
+      "n": 0,
+      "name": "apply_discriminator",
+      "project": "pydantic",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "id": "d0688",
+      "n": 0,
+      "name": "create_state_space_tree",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0689",
+      "n": 1,
+      "name": "rotation",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "id": "d0690",
+      "n": 0,
+      "name": "is_graphical",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0691",
+      "n": 8,
+      "name": "calculate_resistance",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Return",
+        "Sub",
+        "math"
+      ],
+      "id": "d0692",
+      "matched": 0,
+      "n": 0,
+      "name": "fx",
+      "project": "algorithms"
+    },
+    {
+      "cases": [
+        "d0693.0",
+        "d0693.1",
+        "d0693.2",
+        "d0693.3",
+        "d0693.4",
+        "d0693.5",
+        "d0693.6",
+        "d0693.7"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "If",
+        "Lt",
+        "Mod",
+        "Mult",
+        "NotEq",
+        "Raise",
+        "Return",
+        "While",
+        "diagnostic",
+        "loop",
+        "math",
+        "math.sqrt",
+        "typecase"
+      ],
+      "id": "d0693",
+      "matched": 8,
+      "n": 8,
+      "name": "juggler_sequence",
+      "project": "algorithms",
+      "run": 8
+    },
+    {
+      "id": "d0694",
+      "n": 0,
+      "name": "triads_by_type",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0695.0",
+        "d0695.1",
+        "d0695.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Div",
+        "Expr",
+        "Return",
+        "sum"
+      ],
+      "id": "d0695",
+      "matched": 3,
+      "n": 3,
+      "name": "calculate_average_waiting_time",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0696",
+      "n": 0,
+      "name": "parse_obj_as",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0697",
+      "n": 0,
+      "name": "attr_matrix",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0698",
+      "n": 0,
+      "name": "max_sum_in_array",
+      "project": "algorithms",
+      "reject": "statement Assign"
+    },
+    {
+      "id": "d0699",
+      "n": 0,
+      "name": "matrix_power",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "BitAnd",
+        "BitOr",
+        "Expr",
+        "LShift",
+        "RShift",
+        "Return"
+      ],
+      "id": "d0700",
+      "matched": 0,
+      "n": 0,
+      "name": "swap_odd_even_bits",
+      "project": "algorithms"
+    },
+    {
+      "cases": [
+        "d0701.0",
+        "d0701.1",
+        "d0701.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Expr",
+        "For",
+        "If",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return",
+        "diagnostic",
+        "loop",
+        "min",
+        "range"
+      ],
+      "id": "d0701",
+      "matched": 3,
+      "n": 3,
+      "name": "min_steps_to_one",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0702",
+      "n": 0,
+      "name": "parse_memory",
+      "project": "algorithms",
+      "reject": "statement Match"
+    },
+    {
+      "id": "d0703",
+      "n": 0,
+      "name": "hits",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0704",
+      "n": 0,
+      "name": "set_default_printstyle",
+      "project": "numpy",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "id": "d0705",
+      "n": 0,
+      "name": "valid_input",
+      "project": "algorithms",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0706",
+      "n": 0,
+      "name": "set_color",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0707",
+      "n": 0,
+      "name": "federated_average",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0708",
+      "n": 1,
+      "name": "hermesub",
+      "project": "numpy",
+      "reject": "call pu._sub"
+    },
+    {
+      "id": "d0709",
+      "n": 0,
+      "name": "one_exchange",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0710.0",
+        "d0710.1",
+        "d0710.2",
+        "d0710.3",
+        "d0710.4",
+        "d0710.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Expr",
+        "If",
+        "Lt",
+        "LtE",
+        "Mult",
+        "Pow",
+        "Raise",
+        "Return",
+        "Sub"
+      ],
+      "id": "d0710",
+      "matched": 6,
+      "n": 6,
+      "name": "compound_interest",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0711",
+      "n": 3,
+      "name": "bailey_borwein_plouffe",
+      "project": "algorithms",
+      "reject": "call hex"
+    },
+    {
+      "id": "d0712",
+      "n": 0,
+      "name": "post_order",
+      "project": "algorithms",
+      "reject": "type test"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Eq",
+        "Expr",
+        "For",
+        "If",
+        "LShift",
+        "Lt",
+        "Mod",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub",
+        "loop",
+        "range"
+      ],
+      "id": "d0713",
+      "matched": 0,
+      "n": 0,
+      "name": "lucas_lehmer_test",
+      "project": "algorithms"
+    },
+    {
+      "cases": [
+        "d0714.0",
+        "d0714.1",
+        "d0714.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Expr",
+        "GtE",
+        "Mult",
+        "Return",
+        "While",
+        "loop",
+        "string"
+      ],
+      "id": "d0714",
+      "matched": 3,
+      "n": 3,
+      "name": "super_digit",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0715",
+      "n": 0,
+      "name": "display_linked_list",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0716",
+      "n": 0,
+      "name": "fresnel_diffract",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "id": "d0717",
+      "n": 7,
+      "name": "bin_to_base64",
+      "project": "algorithms",
+      "reject": "first-class divmod result"
+    },
+    {
+      "id": "d0718",
+      "n": 0,
+      "name": "assemble_transformation",
+      "project": "algorithms",
+      "reject": "expression Set"
+    },
+    {
+      "id": "d0719",
+      "n": 8,
+      "name": "decimal_to_hexadecimal",
+      "project": "algorithms",
+      "reject": "unresolved global values"
+    },
+    {
+      "id": "d0720",
+      "n": 0,
+      "name": "show_frequency_response",
+      "project": "algorithms",
+      "reject": "call filter_type.process"
+    },
+    {
+      "id": "d0721",
+      "n": 3,
+      "name": "signature",
+      "project": "algorithms",
+      "reject": "call collections.Counter"
+    },
+    {
+      "cases": [
+        "d0722.0",
+        "d0722.1",
+        "d0722.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Expr",
+        "For",
+        "Mult",
+        "Return",
+        "loop",
+        "range"
+      ],
+      "id": "d0722",
+      "matched": 3,
+      "n": 3,
+      "name": "calculate_turnaroundtime",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0723",
+      "n": 0,
+      "name": "real_if_close",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "emitted": true,
+      "id": "d0724",
+      "n": 0,
+      "name": "area_of_polygon",
+      "project": "algorithms",
+      "reject": "input type list[float]"
+    },
+    {
+      "emitted": true,
+      "id": "d0725",
+      "n": 0,
+      "name": "distance",
+      "project": "algorithms",
+      "reject": "input type Point"
+    },
+    {
+      "id": "d0726",
+      "n": 0,
+      "name": "dijkstra",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "emitted": true,
+      "id": "d0727",
+      "n": 0,
+      "name": "sharpe_ratio",
+      "project": "algorithms",
+      "reject": "input type list[float]"
+    },
+    {
+      "id": "d0728",
+      "n": 0,
+      "name": "open",
+      "project": "numpy",
+      "reject": "call DataSource"
+    },
+    {
+      "id": "d0729",
+      "n": 8,
+      "name": "match_pattern",
+      "project": "algorithms",
+      "reject": "nested container"
+    },
+    {
+      "cases": [
+        "d0730.0",
+        "d0730.1",
+        "d0730.2",
+        "d0730.3",
+        "d0730.4",
+        "d0730.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Expr",
+        "If",
+        "Lt",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub",
+        "diagnostic",
+        "typecase"
+      ],
+      "id": "d0730",
+      "matched": 6,
+      "n": 6,
+      "name": "hexagonal",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0731",
+      "n": 0,
+      "name": "local_reaching_centrality",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0732",
+      "n": 0,
+      "name": "set_module",
+      "project": "numpy",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0733",
+      "n": 4,
+      "name": "alternative_string_arrange",
+      "project": "algorithms",
+      "reject": "call ''.join"
+    },
+    {
+      "id": "d0734",
+      "n": 0,
+      "name": "fisher_yates_shuffle",
+      "project": "algorithms",
+      "reject": "call random.randint"
+    },
+    {
+      "id": "d0735",
+      "n": 0,
+      "name": "findf90modules",
+      "project": "numpy",
+      "reject": "call ismodule"
+    },
+    {
+      "id": "d0736",
+      "n": 0,
+      "name": "rebuild_model_fields",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0737",
+      "n": 1,
+      "name": "binary_to_excess3",
+      "project": "algorithms",
+      "reject": "library arity int"
+    },
+    {
+      "id": "d0738",
+      "n": 0,
+      "name": "pytest_addoption",
+      "project": "numpy",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0739",
+      "n": 0,
+      "name": "poly",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0740",
+      "n": 0,
+      "name": "check_fpu_mode",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0741",
+      "n": 0,
+      "name": "schur_complement",
+      "project": "algorithms",
+      "reject": "call np.shape"
+    },
+    {
+      "id": "d0742",
+      "n": 0,
+      "name": "mycielskian",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0743",
+      "n": 0,
+      "name": "minimum_cut",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0744",
+      "n": 0,
+      "name": "create_vector",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "cases": [
+        "d0745.0",
+        "d0745.1"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "If",
+        "Lt",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub",
+        "link",
+        "linked",
+        "loop",
+        "min",
+        "range"
+      ],
+      "id": "d0745",
+      "matched": 2,
+      "n": 2,
+      "name": "binary_tree_count",
+      "project": "algorithms",
+      "run": 2
+    },
+    {
+      "id": "d0746",
+      "n": 5,
+      "name": "bin_to_hexadecimal",
+      "project": "algorithms",
+      "reject": "first-class divmod result"
+    },
+    {
+      "id": "d0747",
+      "n": 5,
+      "name": "period_of_pendulum",
+      "project": "algorithms",
+      "reject": "unresolved global g"
+    },
+    {
+      "cases": [
+        "d0748.0",
+        "d0748.1",
+        "d0748.2",
+        "d0748.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Expr",
+        "FloorDiv",
+        "For",
+        "If",
+        "Lt",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub",
+        "diagnostic",
+        "loop",
+        "range",
+        "typecase"
+      ],
+      "id": "d0748",
+      "matched": 4,
+      "n": 4,
+      "name": "catalan",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0749",
+      "n": 2,
+      "name": "calc_profit",
+      "project": "algorithms",
+      "reject": "generator binding"
+    },
+    {
+      "id": "d0750",
+      "n": 0,
+      "name": "field_singleton_schema",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0751",
+      "n": 0,
+      "name": "vstack",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0752",
+      "n": 3,
+      "name": "knapsack_with_example_solution",
+      "project": "algorithms",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0753",
+      "n": 0,
+      "name": "get_flat_models_from_field",
+      "project": "pydantic",
+      "reject": "statement ImportFrom"
+    },
+    {
+      "id": "d0754",
+      "n": 3,
+      "name": "validate_matrix_content",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0755",
+      "n": 0,
+      "name": "filter_handlers",
+      "project": "pydantic",
+      "reject": "call getattr"
+    },
+    {
+      "id": "d0756",
+      "n": 0,
+      "name": "center",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0757",
+      "n": 0,
+      "name": "precedence",
+      "project": "algorithms",
+      "reject": "unresolved global PRECEDENCES"
+    },
+    {
+      "id": "d0758",
+      "n": 0,
+      "name": "sets",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0759",
+      "n": 0,
+      "name": "bmat",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0760",
+      "n": 0,
+      "name": "shoelace_area",
+      "project": "algorithms",
+      "reject": "handler binding"
+    },
+    {
+      "id": "d0761",
+      "n": 0,
+      "name": "faster_could_be_isomorphic",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0762",
+      "n": 0,
+      "name": "floyd_warshall",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0763.0",
+        "d0763.1",
+        "d0763.2"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "For",
+        "Gt",
+        "If",
+        "Mod",
+        "Mult",
+        "Return",
+        "Sub",
+        "loop",
+        "range",
+        "slice",
+        "string"
+      ],
+      "id": "d0763",
+      "matched": 3,
+      "n": 3,
+      "name": "luhn_validation",
+      "project": "algorithms",
+      "run": 3
+    },
+    {
+      "id": "d0764",
+      "n": 7,
+      "name": "rectangular_to_polar",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "emitted": true,
+      "id": "d0765",
+      "n": 1,
+      "name": "autocorrelation",
+      "project": "algorithms",
+      "reject": "input type list[float]"
+    },
+    {
+      "id": "d0766",
+      "n": 8,
+      "name": "weight_conversion",
+      "project": "algorithms",
+      "reject": "unresolved global WEIGHT_TYPE_CHART"
+    },
+    {
+      "id": "d0767",
+      "n": 0,
+      "name": "topological_sort",
+      "project": "algorithms",
+      "reject": "call dict.fromkeys"
+    },
+    {
+      "id": "d0768",
+      "n": 0,
+      "name": "polyval",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0769",
+      "n": 0,
+      "name": "get_field_info_schema",
+      "project": "pydantic",
+      "reject": "call lenient_issubclass"
+    },
+    {
+      "id": "d0770",
+      "n": 0,
+      "name": "detect_unboundedness",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0771",
+      "n": 0,
+      "name": "lukes_partitioning",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0772",
+      "n": 0,
+      "name": "timedelta_isoformat",
+      "project": "pydantic",
+      "reject": "expression JoinedStr"
+    },
+    {
+      "id": "d0773",
+      "n": 0,
+      "name": "basic",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0774",
+      "n": 0,
+      "name": "buildhooks",
+      "project": "numpy",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0775",
+      "n": 0,
+      "name": "error_default_and_default_factory_specified",
+      "project": "pydantic",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0776",
+      "n": 0,
+      "name": "sin",
+      "project": "algorithms",
+      "reject": "library arity round"
+    },
+    {
+      "cases": [
+        "d0777.0",
+        "d0777.1",
+        "d0777.2",
+        "d0777.3",
+        "d0777.4",
+        "d0777.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "AugAssign",
+        "Eq",
+        "Expr",
+        "GtE",
+        "If",
+        "LtE",
+        "Mod",
+        "NotIn",
+        "Raise",
+        "Return",
+        "While",
+        "loop",
+        "string",
+        "typecase"
+      ],
+      "id": "d0777",
+      "matched": 6,
+      "n": 6,
+      "name": "fizz_buzz",
+      "project": "algorithms",
+      "run": 6
+    },
+    {
+      "id": "d0778",
+      "n": 0,
+      "name": "set_position",
+      "project": "networkx",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0779",
+      "n": 0,
+      "name": "expand_dims",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "cases": [
+        "d0780.0",
+        "d0780.1",
+        "d0780.2",
+        "d0780.3",
+        "input: constant list",
+        "d0780.5"
+      ],
+      "emitted": true,
+      "features": [
+        "Assign",
+        "Expr",
+        "For",
+        "GtE",
+        "If",
+        "LtE",
+        "Raise",
+        "Return",
+        "Sub",
+        "loop",
+        "mutable",
+        "range",
+        "typecase"
+      ],
+      "id": "d0780",
+      "matched": 5,
+      "n": 6,
+      "name": "h_index",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0781",
+      "n": 1,
+      "name": "lagmul",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    },
+    {
+      "id": "d0782",
+      "n": 0,
+      "name": "selection_sort",
+      "project": "algorithms",
+      "reject": "effectful helper"
+    },
+    {
+      "emitted": true,
+      "id": "d0783",
+      "n": 0,
+      "name": "get_middle",
+      "project": "algorithms",
+      "reject": "input type Node|None"
+    },
+    {
+      "cases": [],
+      "emitted": true,
+      "features": [
+        "Div",
+        "Expr",
+        "If",
+        "LtE",
+        "Pow",
+        "Raise",
+        "Return"
+      ],
+      "id": "d0784",
+      "matched": 0,
+      "n": 0,
+      "name": "speed_of_sound_in_a_fluid",
+      "project": "algorithms"
+    },
+    {
+      "id": "d0785",
+      "n": 0,
+      "name": "kruskal",
+      "project": "algorithms",
+      "reject": "nested scope or assignment expression"
+    },
+    {
+      "id": "d0786",
+      "n": 0,
+      "name": "resonant_frequency",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0787",
+      "n": 0,
+      "name": "error_from_attributes",
+      "project": "pydantic",
+      "reject": "statement Expr"
+    },
+    {
+      "id": "d0788",
+      "n": 0,
+      "name": "matrix_dimensions",
+      "project": "algorithms",
+      "reject": "first-class tuple"
+    },
+    {
+      "id": "d0789",
+      "n": 0,
+      "name": "svd",
+      "project": "numpy",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0790",
+      "n": 0,
+      "name": "parse_raw_as",
+      "project": "pydantic",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0791",
+      "n": 5,
+      "name": "generate_pascal_triangle_optimized",
+      "project": "algorithms",
+      "reject": "non-integer vector"
+    },
+    {
+      "cases": [
+        "d0792.0",
+        "d0792.1",
+        "d0792.2",
+        "d0792.3",
+        "d0792.4"
+      ],
+      "emitted": true,
+      "features": [
+        "Add",
+        "Assign",
+        "Eq",
+        "Expr",
+        "FloorDiv",
+        "If",
+        "Lt",
+        "LtE",
+        "Mult",
+        "Raise",
+        "Return",
+        "Sub",
+        "While",
+        "loop",
+        "typecase"
+      ],
+      "id": "d0792",
+      "matched": 5,
+      "n": 5,
+      "name": "integer_square_root",
+      "project": "algorithms",
+      "run": 5
+    },
+    {
+      "id": "d0793",
+      "n": 0,
+      "name": "runge_kutta_gills",
+      "project": "algorithms",
+      "reject": "dynamic callable"
+    },
+    {
+      "id": "d0794",
+      "n": 0,
+      "name": "covariance_between_classes",
+      "project": "algorithms",
+      "reject": "call features.mean"
+    },
+    {
+      "id": "d0795",
+      "n": 0,
+      "name": "global_efficiency",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0796",
+      "n": 0,
+      "name": "maximum_flow",
+      "project": "networkx",
+      "reject": "signature or decorator"
+    },
+    {
+      "id": "d0797",
+      "n": 0,
+      "name": "update_step",
+      "project": "algorithms",
+      "reject": "statement Expr"
+    },
+    {
+      "cases": [
+        "d0798.0",
+        "d0798.1",
+        "d0798.2",
+        "d0798.3"
+      ],
+      "emitted": true,
+      "features": [
+        "Eq",
+        "Expr",
+        "Return"
+      ],
+      "id": "d0798",
+      "matched": 4,
+      "n": 4,
+      "name": "imply_gate",
+      "project": "algorithms",
+      "run": 4
+    },
+    {
+      "id": "d0799",
+      "n": 0,
+      "name": "hermecompanion",
+      "project": "numpy",
+      "reject": "call pu.as_series"
+    }
+  ],
+  "split": "dev",
+  "witnesses": [
+    {
+      "args": [
+        10,
+        15
+      ],
+      "lean": "error !float operator|i10|i15",
+      "probe": "d0000.0",
+      "python": "f13826447362944618315|i10|i15"
+    },
+    {
+      "args": [
+        -10,
+        15
+      ],
+      "lean": "error !float operator|i-10|i15",
+      "probe": "d0000.1",
+      "python": "f4603075326089842520|i-10|i15"
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          0,
+          6
+        ]
+      ],
+      "lean": "error !element type|[1,2,0,6]",
+      "probe": "d0254.3",
+      "python": "error ValueError|[1,2,0,6]"
+    },
+    {
+      "args": [
+        [
+          1,
+          10,
+          9,
+          8,
+          7,
+          6,
+          5,
+          4
+        ]
+      ],
+      "lean": "error !mutable call|[1,10,9,8,7,6,5,4]",
+      "probe": "d0448.1",
+      "python": "i10|[1,10,9,8,7,6,5,4]"
+    },
+    {
+      "args": [
+        [
+          1,
+          9,
+          8,
+          7
+        ]
+      ],
+      "lean": "error !mutable call|[1,9,8,7]",
+      "probe": "d0448.2",
+      "python": "i9|[1,9,8,7]"
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          0
+        ]
+      ],
+      "lean": "error !mutable call|[1,2,3,4,5,6,7,0]",
+      "probe": "d0448.3",
+      "python": "i7|[1,2,3,4,5,6,7,0]"
+    },
+    {
+      "args": [
+        [
+          1,
+          2,
+          3,
+          4,
+          3,
+          2,
+          1,
+          0,
+          -1,
+          -2
+        ]
+      ],
+      "lean": "error !mutable call|[1,2,3,4,3,2,1,0,-1,-2]",
+      "probe": "d0448.4",
+      "python": "i4|[1,2,3,4,3,2,1,0,-1,-2]"
+    },
+    {
+      "args": [
+        "cat"
+      ],
+      "lean": "error !list element|s[99, 97, 116]",
+      "probe": "d0658.0",
+      "python": "!unobserved list|s[99, 97, 116]"
+    },
+    {
+      "args": [
+        "one"
+      ],
+      "lean": "error !list element|s[111, 110, 101]",
+      "probe": "d0658.1",
+      "python": "!unobserved list|s[111, 110, 101]"
+    },
+    {
+      "args": [
+        "book"
+      ],
+      "lean": "error !list element|s[98, 111, 111, 107]",
+      "probe": "d0658.2",
+      "python": "!unobserved list|s[98, 111, 111, 107]"
+    }
+  ]
+}
