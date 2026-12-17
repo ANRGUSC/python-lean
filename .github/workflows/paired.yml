@@ -1,0 +1,57 @@
+name: Matched integer contracts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/paired.yml
+      - pythonlean/laws.py
+      - pythonlean/paired_laws.py
+      - PyLean/Text.lean
+      - PyLean/TextParse.lean
+permissions:
+  contents: read
+jobs:
+  contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 17
+    env:
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Build the common parser and load pinned sources
+        run: |
+          version=$(cut -d: -f2 lean-toolchain)
+          curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst" \
+            | tar --zstd -x -C "$RUNNER_TEMP"
+          export PATH="$RUNNER_TEMP/lean-${version#v}-linux/bin:$PATH"
+          echo "$RUNNER_TEMP/lean-${version#v}-linux/bin" >> "$GITHUB_PATH"
+          python -m pip install -r requirements.txt
+          python -m pythonlean.compet_setup
+          lake build PyLean.TextParse
+      - name: Run the same four contracts and four mutants in both systems
+        run: |
+          python -m pythonlean.paired_laws
+          python - <<'PY'
+          import json
+          rows = json.load(open("results/paired-laws/matched.json"))["runs"]
+          assert len(rows) == 16
+          for r in rows:
+              if r["method"] == "lean":
+                  assert r["status"] == ("unproved" if r["mutant"] else "verified"), r
+              assert not (r["mutant"] and r["status"] == "verified"), r
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: matched-laws
+          path: results/paired-laws
+          if-no-files-found: warn
