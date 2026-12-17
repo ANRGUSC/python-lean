@@ -9,6 +9,7 @@
     "saga/__init__.py": "0ec1bf09405d2e23e92a9a4fec8d89208b54d40dbdae711b3b5b50861308c82e"
   },
   "ANRGUSC/property-scout": "ab75148e733707f9dd5325bf62017e5e6bd5c243",
+  "openai/human-eval": "b9453e8f1865df0a0057a1383767caa400acfbcf",
   "TheAlgorithms/Python": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
   "pr75": {
     "revision": "e48e9aef4064147afcd5777f4fd99821eca8a434",
