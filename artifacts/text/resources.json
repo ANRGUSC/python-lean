@@ -1,0 +1,14 @@
+{
+  "authoring_cost": null,
+  "authoring_tokens": null,
+  "command": [
+    "python",
+    "-m",
+    "pythonlean.textchecks"
+  ],
+  "offline_human_edits": 0,
+  "offline_inference_tokens": 0,
+  "peak_rss_mib": 693.2,
+  "seconds": 12.396,
+  "stage": "bounded replay only, compiled imports available"
+}

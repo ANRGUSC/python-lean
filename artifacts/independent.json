@@ -1,0 +1,418 @@
+{
+  "method": "independent hand translation by a separate LLM agent",
+  "revision": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
+  "source_sha256": {
+    "p002": "1389a34f9e80cd4013a3d47f40bacb9fd8234555638a6246289f25286b61de49",
+    "p036": "75c1c7ea0fe284661c3928dceb3cdc38e0e5cc8e12790f5e4c1250613c210646",
+    "p052": "1eae91e43f84ae11d17ff39e3a8863900cd419d388544bc3967acbf08ed533c2",
+    "p053": "509f99198cf29e9588aac3ed264f3afd4b56e7ff39176fa0106432cdb6a9780a",
+    "p056": "26f4699783f61ba190a40244a931e39d65861f15ef872e0f7473c996b47c4684"
+  },
+  "lean_source_sha256": "f92e6338680f31f8ed99d5405df49f53383a5af40f2ef904a3bec0fb0831ba64",
+  "lean_version": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "python_version": "3.13.18",
+  "stack_bound": 1000,
+  "theorems_checked": [
+    "triangular_negative",
+    "triangular_succ",
+    "power_eq",
+    "stackPower_negative",
+    "stackPower_agrees",
+    "signum_range",
+    "even_periodic",
+    "gcd_eq"
+  ],
+  "lean_messages": [
+    "'Independent.triangular_negative' depends on axioms: [propext]",
+    "'Independent.triangular_succ' depends on axioms: [propext, Quot.sound]",
+    "'Independent.power_eq' depends on axioms: [propext]",
+    "'Independent.stackPower_negative' depends on axioms: [propext, Quot.sound]",
+    "'Independent.stackPower_agrees' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Independent.signum_range' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Independent.even_periodic' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Independent.gcd_eq' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "integer_matches": 22,
+  "integer_calls": 22,
+  "extra_boolean_matches": 1,
+  "cases": [
+    {
+      "id": "p002",
+      "args": [
+        7,
+        5
+      ],
+      "integer": true,
+      "python": {
+        "ok": 1
+      },
+      "lean": {
+        "ok": 1
+      },
+      "match": true
+    },
+    {
+      "id": "p002",
+      "args": [
+        121,
+        11
+      ],
+      "integer": true,
+      "python": {
+        "ok": 11
+      },
+      "lean": {
+        "ok": 11
+      },
+      "match": true
+    },
+    {
+      "id": "p036",
+      "args": [
+        1
+      ],
+      "integer": true,
+      "python": {
+        "ok": 1
+      },
+      "lean": {
+        "ok": 1
+      },
+      "match": true
+    },
+    {
+      "id": "p036",
+      "args": [
+        3
+      ],
+      "integer": true,
+      "python": {
+        "ok": 6
+      },
+      "lean": {
+        "ok": 6
+      },
+      "match": true
+    },
+    {
+      "id": "p036",
+      "args": [
+        -1
+      ],
+      "integer": true,
+      "python": {
+        "error": "ValueError"
+      },
+      "lean": {
+        "error": "ValueError"
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        1
+      ],
+      "integer": true,
+      "python": {
+        "ok": false
+      },
+      "lean": {
+        "ok": false
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        4
+      ],
+      "integer": true,
+      "python": {
+        "ok": true
+      },
+      "lean": {
+        "ok": true
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        9
+      ],
+      "integer": true,
+      "python": {
+        "ok": false
+      },
+      "lean": {
+        "ok": false
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        15
+      ],
+      "integer": true,
+      "python": {
+        "ok": false
+      },
+      "lean": {
+        "ok": false
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        40
+      ],
+      "integer": true,
+      "python": {
+        "ok": true
+      },
+      "lean": {
+        "ok": true
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        100
+      ],
+      "integer": true,
+      "python": {
+        "ok": true
+      },
+      "lean": {
+        "ok": true
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        101
+      ],
+      "integer": true,
+      "python": {
+        "ok": false
+      },
+      "lean": {
+        "ok": false
+      },
+      "match": true
+    },
+    {
+      "id": "p052",
+      "args": [
+        true
+      ],
+      "integer": false,
+      "python": {
+        "error": "TypeError"
+      },
+      "lean": {
+        "error": "TypeError"
+      },
+      "match": true
+    },
+    {
+      "id": "p053",
+      "args": [
+        3,
+        4
+      ],
+      "integer": true,
+      "python": {
+        "ok": 81
+      },
+      "lean": {
+        "ok": 81
+      },
+      "match": true
+    },
+    {
+      "id": "p053",
+      "args": [
+        2,
+        0
+      ],
+      "integer": true,
+      "python": {
+        "ok": 1
+      },
+      "lean": {
+        "ok": 1
+      },
+      "match": true
+    },
+    {
+      "id": "p053",
+      "args": [
+        2,
+        -1
+      ],
+      "integer": true,
+      "python": {
+        "error": "RecursionError"
+      },
+      "lean": {
+        "error": "RecursionError"
+      },
+      "match": true
+    },
+    {
+      "id": "p053",
+      "args": [
+        0,
+        0
+      ],
+      "integer": true,
+      "python": {
+        "ok": 1
+      },
+      "lean": {
+        "ok": 1
+      },
+      "match": true
+    },
+    {
+      "id": "p053",
+      "args": [
+        0,
+        1
+      ],
+      "integer": true,
+      "python": {
+        "ok": 0
+      },
+      "lean": {
+        "ok": 0
+      },
+      "match": true
+    },
+    {
+      "id": "p053",
+      "args": [
+        5,
+        6
+      ],
+      "integer": true,
+      "python": {
+        "ok": 15625
+      },
+      "lean": {
+        "ok": 15625
+      },
+      "match": true
+    },
+    {
+      "id": "p053",
+      "args": [
+        23,
+        12
+      ],
+      "integer": true,
+      "python": {
+        "ok": 21914624432020321
+      },
+      "lean": {
+        "ok": 21914624432020321
+      },
+      "match": true
+    },
+    {
+      "id": "p056",
+      "args": [
+        -10
+      ],
+      "integer": true,
+      "python": {
+        "ok": -1
+      },
+      "lean": {
+        "ok": -1
+      },
+      "match": true
+    },
+    {
+      "id": "p056",
+      "args": [
+        10
+      ],
+      "integer": true,
+      "python": {
+        "ok": 1
+      },
+      "lean": {
+        "ok": 1
+      },
+      "match": true
+    },
+    {
+      "id": "p056",
+      "args": [
+        0
+      ],
+      "integer": true,
+      "python": {
+        "ok": 0
+      },
+      "lean": {
+        "ok": 0
+      },
+      "match": true
+    }
+  ],
+  "unsupported": [
+    {
+      "id": "p056",
+      "args": [
+        -20.5
+      ],
+      "reason": "outside full-arity integer domain"
+    },
+    {
+      "id": "p056",
+      "args": [
+        20.5
+      ],
+      "reason": "outside full-arity integer domain"
+    },
+    {
+      "id": "p056",
+      "args": [
+        -1e-06
+      ],
+      "reason": "outside full-arity integer domain"
+    },
+    {
+      "id": "p056",
+      "args": [
+        1e-06
+      ],
+      "reason": "outside full-arity integer domain"
+    },
+    {
+      "id": "p056",
+      "args": [
+        []
+      ],
+      "reason": "outside full-arity integer domain"
+    }
+  ],
+  "measurement": {
+    "scope": "one replay of proofs, axiom reports and all output comparisons",
+    "lean_seconds": 1.6404,
+    "serialization_wait_seconds": 105.9873,
+    "replay_seconds_excluding_lock_wait": 1.7507,
+    "max_child_rss_kib": 495248,
+    "python_peak_rss_kib": 14492,
+    "cost": null,
+    "tokens": null
+  }
+}

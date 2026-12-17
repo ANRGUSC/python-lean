@@ -1,0 +1,29 @@
+{
+  "authoring_cost_usd": null,
+  "authoring_tokens": null,
+  "inference_cost_usd": 0,
+  "inference_tokens": 0,
+  "lean": "Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)",
+  "manual_edits_during_execution": 0,
+  "platform": [
+    "Linux",
+    "x86_64"
+  ],
+  "python": "3.13.18",
+  "stages": {
+    "Synth": {
+      "peak_rss_mib": 689.8,
+      "seconds": 19.297
+    },
+    "SynthPower": {
+      "peak_rss_mib": 699.5,
+      "seconds": 8.36
+    },
+    "synthesis_and_replay": {
+      "peak_rss_mib": 67.3,
+      "seconds": 5.554
+    }
+  },
+  "wrong_xor_coefficient_rejected": true,
+  "z3": "Z3 version 4.8.7 - 64 bit"
+}

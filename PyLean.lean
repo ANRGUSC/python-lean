@@ -7,3 +7,7 @@ import PyLean.Extended
 import PyLean.Whole
 import PyLean.DagPolicy
 import PyLean.DagWitness
+import PyLean.NameContracts
+import PyLean.TextTests
+import PyLean.TextApplications
+import PyLean.SynthPower

@@ -71,6 +71,8 @@ corpus: development heldout controls
 
 full:
 	$(MAKE) bench
+	$(MAKE) evidence
+	$(MAKE) transfer
 	$(MAKE) graphs
 	$(MAKE) schedules
 	$(MAKE) corpus
@@ -86,3 +88,20 @@ graphs:
 	git -C .deps/dag-saga checkout -q --detach FETCH_HEAD
 	.deps/dag-env/bin/python -m pythonlean.dags_suite --saga .deps/dag-saga --check
 	.deps/dag-env/bin/python -m pythonlean.dags_nested --saga .deps/dag-saga --check
+
+.PHONY: evidence transfer
+evidence:
+	python -m pythonlean.ablate --check
+	python -m pythonlean.textcert --check
+	python -m pythonlean.textchecks
+	python -m pythonlean.synthbench
+	python -m pythonlean.names --check
+	python -m pythonlean.effect_checks
+	python -B comparison/independent.py
+	python -m pythonlean.compet_audit
+
+transfer:
+	python -m pythonlean.panel
+	python -m pythonlean.transfer dev --check
+	python -m pythonlean.transfer eval --check
+	python -m pythonlean.transfer humaneval --check

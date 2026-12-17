@@ -1,0 +1,465 @@
+{
+  "search": {
+    "affine_only": 1,
+    "counterexamples": 24,
+    "subjects": 8,
+    "with_interactions": 8,
+    "without_counterexample_feedback": 0
+  },
+  "subjects": {
+    "p032": {
+      "fits": {
+        "polynomial": {
+          "degree": 2,
+          "expression": "(bit x) + (-1) * (bit x) * (bit y)",
+          "history": [
+            {
+              "actual": 1,
+              "degree": 0,
+              "expression": "0",
+              "inputs": [
+                1,
+                0
+              ],
+              "predicted": 0,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            },
+            {
+              "actual": 0,
+              "degree": 1,
+              "expression": "(bit x)",
+              "inputs": [
+                1,
+                1
+              ],
+              "predicted": 1,
+              "status": "counterexample"
+            },
+            {
+              "actual": 0,
+              "degree": 1,
+              "expression": "(bit x) + (-1) * (bit y)",
+              "inputs": [
+                0,
+                1
+              ],
+              "predicted": -1,
+              "status": "counterexample"
+            },
+            {
+              "degree": 1,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 4
+        }
+      },
+      "name": "nimply_gate",
+      "source": "boolean_algebra/nimply_gate.py"
+    },
+    "p036": {
+      "fits": {
+        "base": {
+          "degree": 0,
+          "expression": "0",
+          "history": [],
+          "probes": 1
+        },
+        "increment": {
+          "degree": 1,
+          "expression": "(1) + k",
+          "history": [
+            {
+              "actual": 2,
+              "degree": 0,
+              "expression": "(1)",
+              "inputs": [
+                1
+              ],
+              "predicted": 1,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 7
+        }
+      },
+      "name": "triangular_number",
+      "source": "maths/special_numbers/triangular_numbers.py"
+    },
+    "p046": {
+      "fits": {
+        "polynomial": {
+          "degree": 2,
+          "expression": "(bit x) + (bit y) + (-2) * (bit x) * (bit y)",
+          "history": [
+            {
+              "actual": 1,
+              "degree": 0,
+              "expression": "0",
+              "inputs": [
+                0,
+                1
+              ],
+              "predicted": 0,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            },
+            {
+              "actual": 1,
+              "degree": 1,
+              "expression": "(bit y)",
+              "inputs": [
+                1,
+                0
+              ],
+              "predicted": 0,
+              "status": "counterexample"
+            },
+            {
+              "actual": 0,
+              "degree": 1,
+              "expression": "(bit x) + (bit y)",
+              "inputs": [
+                1,
+                1
+              ],
+              "predicted": 2,
+              "status": "counterexample"
+            },
+            {
+              "degree": 1,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 4
+        }
+      },
+      "name": "xor_gate",
+      "source": "boolean_algebra/xor_gate.py"
+    },
+    "p049": {
+      "fits": {
+        "polynomial": {
+          "degree": 2,
+          "expression": "(1) + (-1) * (bit x) + (-1) * (bit y) + (bit x) * (bit y)",
+          "history": [
+            {
+              "actual": 0,
+              "degree": 0,
+              "expression": "(1)",
+              "inputs": [
+                0,
+                1
+              ],
+              "predicted": 1,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            },
+            {
+              "actual": 0,
+              "degree": 1,
+              "expression": "(1) + (-1) * (bit y)",
+              "inputs": [
+                1,
+                0
+              ],
+              "predicted": 1,
+              "status": "counterexample"
+            },
+            {
+              "actual": 0,
+              "degree": 1,
+              "expression": "(1) + (-1) * (bit x) + (-1) * (bit y)",
+              "inputs": [
+                1,
+                1
+              ],
+              "predicted": -1,
+              "status": "counterexample"
+            },
+            {
+              "degree": 1,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 4
+        }
+      },
+      "name": "nor_gate",
+      "source": "boolean_algebra/nor_gate.py"
+    },
+    "p058": {
+      "fits": {
+        "polynomial": {
+          "degree": 2,
+          "expression": "(bit x) + (bit y) + (-1) * (bit x) * (bit y)",
+          "history": [
+            {
+              "actual": 1,
+              "degree": 0,
+              "expression": "0",
+              "inputs": [
+                0,
+                1
+              ],
+              "predicted": 0,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            },
+            {
+              "actual": 1,
+              "degree": 1,
+              "expression": "(bit y)",
+              "inputs": [
+                1,
+                0
+              ],
+              "predicted": 0,
+              "status": "counterexample"
+            },
+            {
+              "actual": 1,
+              "degree": 1,
+              "expression": "(bit x) + (bit y)",
+              "inputs": [
+                1,
+                1
+              ],
+              "predicted": 2,
+              "status": "counterexample"
+            },
+            {
+              "degree": 1,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 4
+        }
+      },
+      "name": "or_gate",
+      "source": "boolean_algebra/or_gate.py"
+    },
+    "p068": {
+      "fits": {
+        "polynomial": {
+          "degree": 2,
+          "expression": "(1) + (-1) * (bit x) * (bit y)",
+          "history": [
+            {
+              "actual": 0,
+              "degree": 0,
+              "expression": "(1)",
+              "inputs": [
+                1,
+                1
+              ],
+              "predicted": 1,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            },
+            {
+              "actual": 1,
+              "degree": 1,
+              "expression": "(1) + (-1) * (bit x)",
+              "inputs": [
+                1,
+                0
+              ],
+              "predicted": 0,
+              "status": "counterexample"
+            },
+            {
+              "actual": 1,
+              "degree": 1,
+              "expression": "(1) + (-1) * (bit y)",
+              "inputs": [
+                0,
+                1
+              ],
+              "predicted": 0,
+              "status": "counterexample"
+            },
+            {
+              "degree": 1,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 4
+        }
+      },
+      "name": "nand_gate",
+      "source": "boolean_algebra/nand_gate.py"
+    },
+    "p082": {
+      "fits": {
+        "base": {
+          "degree": 0,
+          "expression": "0",
+          "history": [],
+          "probes": 5
+        },
+        "increment": {
+          "degree": 2,
+          "expression": "(1) + (-2) * k + k * sides",
+          "history": [
+            {
+              "actual": 2,
+              "degree": 0,
+              "expression": "(1)",
+              "inputs": [
+                1,
+                3
+              ],
+              "predicted": 1,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            },
+            {
+              "actual": 3,
+              "degree": 1,
+              "expression": "(1) + k",
+              "inputs": [
+                1,
+                4
+              ],
+              "predicted": 2,
+              "status": "counterexample"
+            },
+            {
+              "actual": 1,
+              "degree": 1,
+              "expression": "(-2) + k + sides",
+              "inputs": [
+                0,
+                4
+              ],
+              "predicted": 2,
+              "status": "counterexample"
+            },
+            {
+              "degree": 1,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 35
+        }
+      },
+      "name": "polygonal_num",
+      "source": "maths/special_numbers/polygonal_numbers.py"
+    },
+    "p090": {
+      "fits": {
+        "base": {
+          "degree": 1,
+          "expression": "a",
+          "history": [
+            {
+              "actual": -1,
+              "degree": 0,
+              "expression": "(-2)",
+              "inputs": [
+                -1,
+                -2
+              ],
+              "predicted": -2,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            }
+          ],
+          "probes": 25
+        },
+        "increment": {
+          "degree": 2,
+          "expression": "a + d + k * d",
+          "history": [
+            {
+              "actual": -6,
+              "degree": 0,
+              "expression": "(-4)",
+              "inputs": [
+                1,
+                -2,
+                -2
+              ],
+              "predicted": -4,
+              "status": "counterexample"
+            },
+            {
+              "degree": 0,
+              "status": "inconsistent"
+            },
+            {
+              "actual": -3,
+              "degree": 1,
+              "expression": "(-4) + (-2) * k",
+              "inputs": [
+                0,
+                -2,
+                -1
+              ],
+              "predicted": -4,
+              "status": "counterexample"
+            },
+            {
+              "actual": -4,
+              "degree": 1,
+              "expression": "(-2) + (-2) * k + d",
+              "inputs": [
+                1,
+                -2,
+                -1
+              ],
+              "predicted": -5,
+              "status": "counterexample"
+            },
+            {
+              "degree": 1,
+              "status": "inconsistent"
+            },
+            {
+              "actual": -3,
+              "degree": 2,
+              "expression": "(-2) + d + k * d",
+              "inputs": [
+                0,
+                -1,
+                -2
+              ],
+              "predicted": -4,
+              "status": "counterexample"
+            }
+          ],
+          "probes": 175
+        }
+      },
+      "name": "sum_of_ap_series",
+      "source": "maths/sum_of_arithmetic_series.py"
+    }
+  }
+}

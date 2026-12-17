@@ -38,8 +38,8 @@ jobs:
         run: make schedules
       - name: Check both whole graphs and the scheduler inventory
         run: make graphs
-      - name: Compare directed observations including negative zero and aliases
-        run: python -m pythonlean.effect_checks
+      - name: Check source semantics, synthesis, independent proofs and directed effects
+        run: make evidence
       - name: Regenerate all 120 outcomes and verify controls
         run: make corpus
       - name: Validate dashboard data and JavaScript
