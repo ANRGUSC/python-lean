@@ -8,6 +8,9 @@ on:
       - "pythonlean/transfer.py"
       - "pythonlean/extended.py"
       - "PyLean/Extended.lean"
+      - "PyLean/Values.lean"
+      - "PyLean/Runtime.lean"
+      - "PyLean/Compiler.lean"
       - "artifacts/transfer/**"
 permissions:
   contents: read

@@ -25,6 +25,8 @@ We froze 1,000 public functions from four projects before optimization. The wide
 * [Pydantic](PyLean/NameContracts.lean) supplies two real name predicates. The Lean model proves disjointness on arbitrary strings. A separate replay covers 682 calls. [Rounding](PyLean/Rounding.lean) proves a half-unit error bound and even ties against a decoded binary rational.
 * [Baselines](docs/competitors.md) include Leanfran, PastaLean, Nagini, ESBMC and a [separate agent](docs/independent.md). Unmatched endpoints and scopes are labeled. [Raw evidence](artifacts/transfer/) includes every rejection and disagreement.
 
+**After evaluation** we used the 36 recorded differences to improve float operations, recursion, aliasing, mixed lists, matrix writes and streaming reduction. [All 860 formerly executed calls now match](docs/refinement.md), including prior failures. The other 1,725 available calls were outside this replay. This is regression evidence on known inputs. The frozen coverage and fidelity estimates above remain unchanged.
+
 ## HEFT on whole graphs
 
 For a well-formed finite graph, positive durations and rank weights, exact time and a safe initial ledger, Lean proves the [original scheduler model](docs/whole.md) succeeds exactly when **every unplaced task may use every processor**. The [PR #75](https://github.com/ANRGUSC/saga/pull/75) model requires at least one eligible processor per task. It preserves earlier assignments, respects transfer delays and nonoverlap, and chooses a minimum feasible finish time at each new placement. The graph adapter and normalization to integer costs remain trusted.

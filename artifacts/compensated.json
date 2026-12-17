@@ -1,0 +1,135 @@
+{
+  "directed": 176,
+  "directed_errors": [],
+  "functions": [
+    "d0000",
+    "d0254",
+    "d0448",
+    "d0658",
+    "e0035",
+    "e0096",
+    "e0131",
+    "e0158",
+    "h0064",
+    "h0077",
+    "h0081",
+    "h0091",
+    "h0140"
+  ],
+  "regressed": [],
+  "remaining": [
+    [
+      "d0254.3",
+      "error ValueError|[1,2,0,6]",
+      "error !element type|[1,2,0,6]"
+    ],
+    [
+      "d0658.0",
+      "!unobserved list|s[99, 97, 116]",
+      "error !list element|s[99, 97, 116]"
+    ],
+    [
+      "d0658.1",
+      "!unobserved list|s[111, 110, 101]",
+      "error !list element|s[111, 110, 101]"
+    ],
+    [
+      "d0658.2",
+      "!unobserved list|s[98, 111, 111, 107]",
+      "error !list element|s[98, 111, 111, 107]"
+    ],
+    [
+      "e0131.4",
+      "true|i33550336",
+      "error !size|i33550336"
+    ],
+    [
+      "e0158.3",
+      "s[97]|s[97]|s[97]",
+      "error !list element|s[97]|s[97]"
+    ],
+    [
+      "e0158.4",
+      "s[98, 99, 100]|s[97, 98, 99, 100, 101, 102]|s[98, 99, 100]",
+      "error !list element|s[97, 98, 99, 100, 101, 102]|s[98, 99, 100]"
+    ],
+    [
+      "e0158.5",
+      "s[97, 98]|s[97, 98, 99, 100, 101, 102]|s[120, 97, 98, 100, 101, 100]",
+      "error !list element|s[97, 98, 99, 100, 101, 102]|s[120, 97, 98, 100, 101, 100]"
+    ],
+    [
+      "e0158.6",
+      "s[71, 101, 101, 107, 115]|s[71, 101, 101, 107, 115, 102, 111, 114, 71, 101, 101, 107, 115]|s[71, 101, 101, 107, 115, 81, 117, 105, 122]",
+      "error !list element|s[71, 101, 101, 107, 115, 102, 111, 114, 71, 101, 101, 107, 115]|s[71, 101, 101, 107, 115, 81, 117, 105, 122]"
+    ],
+    [
+      "e0158.7",
+      "s[97, 98, 99, 100]|s[97, 98, 99, 100, 120, 121, 122]|s[120, 121, 122, 97, 98, 99, 100]",
+      "error !list element|s[97, 98, 99, 100, 120, 121, 122]|s[120, 121, 122, 97, 98, 99, 100]"
+    ],
+    [
+      "h0091.0",
+      "!unobserved list|i3",
+      "error !element type|i3"
+    ],
+    [
+      "h0091.1",
+      "!unobserved list|i4",
+      "error !element type|i4"
+    ],
+    [
+      "h0091.2",
+      "!unobserved list|i5",
+      "error !element type|i5"
+    ],
+    [
+      "h0091.3",
+      "!unobserved list|i6",
+      "error !element type|i6"
+    ],
+    [
+      "h0091.4",
+      "!unobserved list|i7",
+      "error !element type|i7"
+    ],
+    [
+      "h0091.5",
+      "!unobserved list|i8",
+      "error !element type|i8"
+    ],
+    [
+      "h0091.6",
+      "!unobserved list|i9",
+      "error !element type|i9"
+    ],
+    [
+      "h0091.7",
+      "!unobserved list|i20",
+      "error !element type|i20"
+    ]
+  ],
+  "repaired": [
+    "d0000.0",
+    "d0000.1",
+    "d0448.1",
+    "d0448.2",
+    "d0448.3",
+    "d0448.4",
+    "e0035.2",
+    "e0096.0",
+    "e0096.1",
+    "e0096.2",
+    "h0064.3",
+    "h0077.0",
+    "h0077.1",
+    "h0077.2",
+    "h0081.1",
+    "h0140.0",
+    "h0140.1",
+    "h0140.2"
+  ],
+  "rerun": 71,
+  "scope": "post-evaluation failures only, no new held-out score",
+  "source_sha256": "e18169a00da9aae5e14abdaf3bb2a68d46f6ae2402f6d543deb554838bcc6747"
+}

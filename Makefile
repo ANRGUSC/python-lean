@@ -91,6 +91,8 @@ graphs:
 
 .PHONY: evidence transfer
 evidence:
+	python -m pythonlean.refine --check
+	python -m pythonlean.refine --sweep --check
 	python -m pythonlean.ablate --check
 	python -m pythonlean.textcert --check
 	python -m pythonlean.textchecks

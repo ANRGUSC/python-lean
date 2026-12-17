@@ -12,3 +12,4 @@ import PyLean.NameContracts
 import PyLean.TextTests
 import PyLean.TextApplications
 import PyLean.SynthPower
+import PyLean.Streaming

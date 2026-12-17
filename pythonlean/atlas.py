@@ -11,6 +11,10 @@ def load(name):
 
 def build():
     data = {}
+    sweep = load("sweep")
+    data["repaired"] = sweep["repaired"]
+    data["replayed"] = sweep["rerun"]
+    data["controls"] = sweep["directed"]
     for split in ("dev", "eval", "humaneval"):
         name = "transfer/extended-" + split
         ext = load(name)
@@ -20,7 +24,7 @@ def build():
         rows = []
         for x in ext["rows"]:
             k = x["id"]
-            y, l, p = [m[k] for m in lookups]
+            y, leanfran, p = [m[k] for m in lookups]
             rows.append(
                 [
                     k,
@@ -31,7 +35,7 @@ def build():
                     x.get("run", 0),
                     x.get("matched", 0),
                     int("reject" not in y),
-                    int(l["status"] == "elaborated"),
+                    int(leanfran["status"] == "elaborated"),
                     int(p["status"] == "named IR"),
                 ]
             )

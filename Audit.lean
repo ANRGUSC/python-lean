@@ -120,3 +120,13 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Py.round_nan
 #print axioms PyLean.Py.round_infinity
 #print axioms PyLean.Py.round_finite
+#print axioms PyLean.Py.residual_identity
+#print axioms PyLean.Py.zero_divisor
+#print axioms PyLean.Py.character_length
+#print axioms PyLean.Py.character_get
+#print axioms PyLean.Py.cell_roundtrip
+#print axioms PyLean.Py.separate_rows
+#print axioms PyLean.Py.shared_rows
+#print axioms PyLean.Py.stream_equiv
+#print axioms PyLean.Py.indices_length
+#print axioms PyLean.Py.remainder_rule

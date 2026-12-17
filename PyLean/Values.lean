@@ -2,12 +2,24 @@ import PyLean.Compiler
 
 namespace PyLean.Py
 
+/-- A scalar element or an explicit heap link in a heterogeneous list. -/
+inductive Cell where
+  | i (n : Int)
+  | f (x : Float)
+  | b (p : Bool)
+  | str (s : String)
+  | ref (address : Nat)
+  | nil
+  deriving Repr, BEq
+
 inductive V where
   | i (n : Int)
   | f (x : Float)
   | b (p : Bool)
   | str (s : String)
   | vec (items : List Int)
+  | cells (items : List Cell)
+  | rows (items : List (List Int))
   | fields (object : Bool) (items : List (String × Int))
   | ref (address : Nat)
   | nil
@@ -66,6 +78,8 @@ def truth : V → Bool
   | .i n => n != 0
   | .f f => f != 0
   | .vec xs => !xs.isEmpty
+  | .cells xs => !xs.isEmpty
+  | .rows xs => !xs.isEmpty
   | .str s => !s.isEmpty
   | .fields obj xs => obj || !xs.isEmpty
   | .nil => false
@@ -76,7 +90,7 @@ def kind : V → String
   | .f _ => "float"
   | .b _ => "bool"
   | .str _ => "str"
-  | .vec _ => "list"
+  | .vec _ | .cells _ | .rows _ => "list"
   | .fields obj _ => if obj then "object" else "dict"
   | .nil => "NoneType"
   | .ref _ => "!ref"

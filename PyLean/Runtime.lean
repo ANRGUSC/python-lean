@@ -24,9 +24,21 @@ def store (s : S) (x : String) (v : V) : S :=
 def write (s : S) (a : Nat) (v : V) : S :=
   {s with heap := (a,v) :: s.heap.filter (fun pair => pair.1 != a)}
 
+/-- Rows produced by a fresh-list comprehension receive distinct addresses. -/
+def allocateRows (s : S) (rows : List (List Int)) : S × List Cell :=
+  let out := rows.foldl (fun (acc : S × List Cell) row =>
+    let a := acc.1.fresh
+    let t := write acc.1 a (.vec row)
+    ({ t with fresh := a+1 }, Cell.ref a :: acc.2)) (s, [])
+  (out.1, out.2.reverse)
+
 def bindVar (s : S) (x : String) (v : V) : S :=
   match v with
-  | .vec _ | .fields .. =>
+  | .rows rows =>
+    let (t,links) := allocateRows s rows
+    let u := write t t.fresh (.cells links)
+    store {u with fresh := t.fresh + 1} x (.ref t.fresh)
+  | .vec _ | .cells _ | .fields .. =>
     let t := write s s.fresh v
     store {t with fresh := s.fresh+1} x (.ref s.fresh)
   | _ => store s x v
