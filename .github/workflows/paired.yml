@@ -39,14 +39,13 @@ jobs:
           lake build PyLean.TextParse
       - name: Run the same four contracts and four mutants in both systems
         run: |
-          python -m pythonlean.paired_laws
+          python -m pythonlean.paired_laws --balanced --check
           python - <<'PY'
           import json
-          rows = json.load(open("results/paired-laws/matched.json"))["runs"]
+          rows = json.load(open("results/paired-laws/balanced.json"))["runs"]
           assert len(rows) == 16
           for r in rows:
-              if r["method"] == "lean":
-                  assert r["status"] == ("unproved" if r["mutant"] else "verified"), r
+              assert r["status"] == ("unproved" if r["mutant"] else "verified"), r
               assert not (r["mutant"] and r["status"] == "verified"), r
           PY
       - uses: actions/upload-artifact@v4
