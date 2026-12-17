@@ -131,13 +131,14 @@ theorem named_write (g : Graph) (s : Ledger) (j : Job) :
     insert_preserves, eq_comm]
   intro p _; rfl
 
-private theorem preserve {g : Graph} {s : Ledger} {j : Job}
+theorem extend_safe {g : Graph} {s : Ledger} {j : Job}
     (w : WellFormed g) (safe : Safe g s)
     (job : j.name ∈ g.tasks) (fresh : j.name ∉ s.map Job.name)
     (ready : ∀ a ∈ g.parents j.name, a ∈ s.map Job.name)
-    (best : Best g s j) :
+    (proc : j.pick.node ∈ g.nodes)
+    (dur : j.pick.stop = j.pick.start + g.duration j.name j.pick.node)
+    (feat : Feasible g.now (row g s j.name j.pick.node) j.pick.start) :
     Safe g (j :: s) := by
-  obtain ⟨proc, dur, feat, _⟩ := best
   refine ⟨List.nodup_cons.mpr ⟨fresh,safe.unique⟩, ?_, ?_⟩
   · intro k hk
     rcases List.mem_cons.mp hk with rfl | hold
@@ -230,7 +231,7 @@ private theorem finish {g : Graph} (w : WellFormed g) (start : Ledger) (todo : L
         · have h := top a ((List.mem_cons.mp later).resolve_left ne)
           exact False.elim (Nat.not_le_of_lt (rank_edge w known ha) h)
       obtain ⟨c,choice,best⟩ := progress w safe known
-      have after := preserve w safe known fresh ready best
+      have after := extend_safe w safe known fresh ready best.1 best.2.1 best.2.2.1
       simp only [choice]
       apply ih _ after (.add hist best) sortedTail rest
       intro y hy

@@ -142,3 +142,11 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Text.transfer_ok
 #print axioms PyLean.Text.heap_edges
 #print axioms PyLean.Text.heap_executable
+#print axioms PyLean.Heft.Whole.extend_safe
+#print axioms PyLean.Heft.Dispatch.append_feasible
+#print axioms PyLean.Heft.Dispatch.compose
+#print axioms PyLean.Heft.Dispatch.complete
+#print axioms PyLean.Heft.Dispatch.compiled_complete
+#print axioms PyLean.Heft.Dispatch.fastest_complete
+#print axioms PyLean.Heft.Dispatch.blocked_valid
+#print axioms PyLean.Heft.Dispatch.unfiltered_counterexample

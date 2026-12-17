@@ -29,6 +29,22 @@ Nagini verified the added signum postcondition and left the false upper bound un
 
 ESBMC reported 19 tool errors and two timeouts across the 27 samples. Of six bounded failures, three report unsupported operations. One flags the documented `ValueError` for nonpositive input to `next_power_of_two` (`e0070`). Transfer reproduced all seven examples including that exceptional behavior. For `d0701` and `h0163` the captured property field gives a caller location only. Neither is credited as a discovered defect. The contended local machine saw four bounded failures and 23 tool errors, including several killed processes. Its Nagini panel produced 20 translation failures and seven timeouts. This variability is why process outcomes are archived by host.
 
+## Matched integer specifications
+
+We added a [paired supplementary experiment](../pythonlean/paired_laws.py) with four definitions in two already inspected development files. It uses one postcondition string per function and the same mutation, substituting z + 1 for z. The correct contracts characterize the output rather than a bound satisfied by many implementations. For both heap children the index minus its offset equals twice the input. The parent z satisfies 2z < x ≤ 2z + 2. The grid key minus the column equals row times width times height. Each property has exactly one possible result for every mathematical integer input. The unmodified bodies give the expected result and violate their paired mutants on all 640 directed CPython inputs, comprising 625 grid cases and five per heap function.
+
+On the [dedicated worker](https://github.com/ANRGUSC/python-lean/actions/runs/50041115541) both systems verified all four true specifications. Neither proved a false variant. The independent [local rerun](../artifacts/paired-local.json) agreed on every source digest, generated input and verdict. The [worker results](../artifacts/paired-laws.json) are from the matched-laws archive at commit 895fa2c, SHA-256 `33e090dfbd34a2f31d7588ef0dc34147bbf50b109225a00e44edc4aa72aeaef2`.
+
+| Worker, four original definitions | True proved | False proved | Seconds, true | Peak MiB, true | Seconds, false | Peak MiB, false |
+|---|---:|---:|---:|---:|---:|---:|
+| Python–Lean | 4 | 0 | 11.263 | 1,139.5 | 11.466 | 1,138.1 |
+| Nagini | 4 | 0 | 50.578 | 985.7 | 46.028 | 618.0 |
+
+Each verifier ran in a fresh process for each specification with a 30-second limit. Times sum verification wall time and include process startup. Memory is the maximum sampled process-tree RSS. Setup and generating the inputs are excluded from the table. Individual generation times appear in the records. We alternated tools in a fixed order. JVM startup and the small arithmetic tasks make throughput extrapolation inappropriate. The Lean route validates exact text in the integer semantics and proves the source postcondition. Three functions use polynomial discovery and a supplied proof pattern. The fourth uses a supplied floor-division lemma. Nagini receives its postcondition inserted before the original return and uses its own frontend and solver. Semantics and proof machinery differ. The match is on the mathematical question, declared integer domain, inputs and time limit. The exercise measures verification with supplied objectives. It does not measure blind discovery, annotation cost, full package behavior or general leadership.
+
+Run `python -m pythonlean.paired_laws --check` after bootstrap and `lake build PyLean.TextParse`. It compares verdicts and source and verifier-input hashes while keeping fresh timings separate. The [workflow](../.github/workflows/paired.yml) preserves every generated file and log.
+
+
 ## What was compared
 
 | Control | Inputs | Endpoint | What it cannot establish |

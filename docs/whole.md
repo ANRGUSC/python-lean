@@ -40,3 +40,21 @@ With the pinned Lean toolchain run `lake build PyLean.Whole` and then `lake env 
 
 The expected order is 0, 1. Task 0 occupies [1,2) and task 1 occupies [2,4). Users can set `patched` to false to replay the original eligibility behavior. Malformed graphs or missing table entries cause an adapter error before the model runs. The wire checker permits an empty eligibility set to exercise the failure path outside the completeness theorem.
 
+
+## Composing five further SAGA models
+
+The [dispatch module](../PyLean/DispatchWhole.lean) separates a scheduler's objective from preservation of the calendar. The shared lemma `Whole.extend_safe` uses only readiness, processor membership, a fresh task name, duration equality and feasibility. HEFT obtains those facts from its minimum-finish theorem. The other five models obtain them from a different relation, legal append at the end of a processor's calendar. We prove that any such append also satisfies the shared feasibility condition. An earlier idle gap may still be better.
+
+The theorem `Dispatch.compose` turns a local contract for an arbitrary selector into safety, success, exact task coverage and a history of optimal append decisions for the complete loop from an empty schedule. The induction consumes topological order and the ledger invariant. It requires the contract only for safe ledgers and known graph tasks. The application `Dispatch.complete` discharges the selector premise using the scan minimum theorem. The equality of the scan and the compiled reduction transfers the conclusion to `Dispatch.compiled_complete`. This holds for arbitrary finite well-formed graphs under the explicit assumptions below, with no bound on the number of tasks or placements.
+
+| Model | Quantity minimized among legal appends | Sufficient eligibility hypothesis |
+|---|---|---|
+| MCT | Completion time | All processors allowed for each task |
+| MST, unclustered | Start time | All processors allowed for each task |
+| MET | Execution duration | All processors allowed for each task |
+| OLB | Processor availability before waiting for parents | All processors allowed for each task |
+| FastestNode | Execution duration on eligible processors | At least one allowed processor for each task |
+
+These hypotheses for the four unfiltered scans are sufficient. They are not necessary conditions for individual graphs. In the kernel-checked example `unfiltered_counterexample`, the processors tie for the only task, the first is forbidden and the second can run it immediately. All four unfiltered models abort with empty schedules. FastestNode runs the task on the second processor from time zero to one. The witness has its own well-formedness proof.
+
+The correspondence to SAGA assumes ordered ready tasks, exact nonnegative timing, positive work, appropriate duration and speed ordering, compatible iteration and tie order, and the [documented modes](dags.md). SAGA's graph and class machinery is still outside the translation proof. The 390 replayed Python calls remain bounded evidence. In particular this result does not claim optimal makespan, arbitrary insertion, resumption or complete Python-level verification of these classes.
