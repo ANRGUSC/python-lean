@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - .github/workflows/competitors.yml
+      - pythonlean/compet_audit.py
 
 permissions:
   contents: read
