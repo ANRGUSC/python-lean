@@ -1,6 +1,7 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const {study}=window;
+$("outcome").textContent="Across all three populations, "+study.repaired.length+" previously unsuccessful calls now agree. All "+study.replayed+" previously executed probes and "+study.controls+" new directed cases matched in the follow-up. These examples were already known. The other 1,725 available probes remain untested.";
 let split="eval", page=0, shown=[];
 const PAGE=10;
 function node(type,text,cls){
@@ -50,7 +51,7 @@ function render(){
       $("subject").textContent=n;
       $("detail").textContent=id+" · "+pr+" · "+(reject?"Rejected — "+reject:"Compiler theorem checked. "+ok+" matches in "+run+" executions from "+total+" inputs.")+" Earlier compiler "+(old?"accepted.":"did not accept.");
       const ws=study[split].witnesses.filter(w=>w.probe.startsWith(id+"."));
-      $("trace").textContent=ws.map(w=>w.probe+"   "+JSON.stringify(w.args)+"\nPython  "+w.python+"\nLean    "+w.lean).join("\n\n");
+      $("trace").textContent=ws.map(w=>w.probe+"   "+JSON.stringify(w.args)+"\nPython  "+w.python+"\nLean    "+w.lean+(study.repaired.includes(w.probe)?"\nLater replay    matched after refinement":"")).join("\n\n");
       $("trace").hidden=ws.length===0;
       document.querySelector("dialog").showModal();
     };
