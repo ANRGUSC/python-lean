@@ -1,0 +1,12 @@
+{
+  "dev": "9c330ffb3da268fd21c571f36a438bd26e2c47f5041569b1061267082149c9b8",
+  "eval": "152b8ccd1f934927ea23ed53beba6f63dc58a1b8cf38d620541be23f0043c607",
+  "humaneval": "400050365e37c1690767f9389116262d71fcd095be4fcd13670aa0d7b82e7b71",
+  "pins": {
+    "algorithms": "9059f70e80e3be3c987b9e7c20d63f5053b0d440",
+    "humaneval": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+    "networkx": "3.7",
+    "numpy": "2.3.5",
+    "pydantic": "2.13.4"
+  }
+}
