@@ -1,0 +1,49 @@
+name: Paired executable transfer
+on:
+  workflow_dispatch:
+  push:
+    branches: [main, validation/transfer]
+    paths:
+      - ".github/workflows/transfer.yml"
+      - "pythonlean/transfer.py"
+      - "pythonlean/extended.py"
+      - "PyLean/Extended.lean"
+      - "artifacts/transfer/**"
+permissions:
+  contents: read
+jobs:
+  transfer:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PYTHONHASHSEED: "0"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Fetch frozen inputs and Lean
+        run: |
+          version=$(cut -d: -f2 lean-toolchain)
+          curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst" \
+            | tar --zstd -x -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-${version#v}-linux/bin" >> "$GITHUB_PATH"
+          python -m pip install -r requirements.txt
+          python -m pythonlean.compet_setup
+      - name: Check sample and both compilers
+        run: |
+          lake build PyLean.Extended
+          python -m pythonlean.panel
+          args=()
+          if test -f artifacts/transfer/extended-dev.json; then args+=(--check); fi
+          for split in dev eval humaneval; do
+            python -m pythonlean.transfer "$split" "${args[@]}"
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: transfer
+          path: results/transfer
+          if-no-files-found: warn
