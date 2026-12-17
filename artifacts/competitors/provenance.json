@@ -1,0 +1,101 @@
+{
+  "api_cost_usd_in_measurement": 0,
+  "compute_cost_usd": null,
+  "development_tokens": null,
+  "edits_during_measurement": 0,
+  "execution_notes": [
+    "Shared machine under memory pressure. Wall time and RSS should not be ranked.",
+    "Preliminary runs stopped before a complete sample. The first complete sample includes all failures and timeouts.",
+    "Nagini evaluation starts were gated on 2.5 GiB available memory, waits excluded."
+  ],
+  "inference_tokens_in_measurement": 0,
+  "input_lock": "benchmark/panel/lock.json",
+  "limits": {
+    "developer_time_hours": null,
+    "lean_seconds_per_bundle": 90,
+    "rss": "Sampled process trees, approximate 10 ms interval. Max of sums in MiB.",
+    "verifier_seconds_per_declaration": 30
+  },
+  "local_py2lean_build": {
+    "log": [
+      "info: mathlib: materializing new dependency",
+      "info: mathlib: fetching revision '0c200c9b54fe785fbaeea52be8f47c60245788bc' from https://github.com/leanprover-community/mathlib4",
+      "info: stderr:",
+      "fatal: unable to access 'https://github.com/leanprover-community/mathlib4/': SSL certificate problem: self-signed certificate in certificate chain",
+      "error: mathlib: failed to fetch the package revision",
+      "  0c200c9b54fe785fbaeea52be8f47c60245788bc",
+      "from the Git repository at",
+      "  https://github.com/leanprover-community/mathlib4"
+    ],
+    "reason": "Mathlib checkout TLS validation failed in a scratch build with the local Lean toolchain. Upstream uses leanprover/lean4:v4.37.0-rc2. No local backend scores.",
+    "status": "unavailable"
+  },
+  "nagini_contract_retry": {
+    "budget_seconds": 30,
+    "counts": {
+      "timeout": 4
+    },
+    "method": "nagini",
+    "peak_rss_mib": 616.1,
+    "rows": [
+      {
+        "code": null,
+        "id": "p036_contract",
+        "peak_rss_mib": 301.5,
+        "seconds": 30.072,
+        "sha256": "30a24b1cbddebbda13e9e939868e171d492af20d0be7b8fbb451fb300a907f3c",
+        "status": "timeout"
+      },
+      {
+        "code": null,
+        "id": "p036_mutant",
+        "peak_rss_mib": 401.4,
+        "seconds": 30.078,
+        "sha256": "9f2660c37af23f61fd3d87bcd5f56b4f26dc232508ccd661fbe23bf6290f932e",
+        "status": "timeout"
+      },
+      {
+        "code": null,
+        "id": "p056_contract",
+        "peak_rss_mib": 523.1,
+        "seconds": 30.053,
+        "sha256": "3661231fc7df7d6d2f3a153c4a571b18386fee60bd0e564f9f855e08e379b5b1",
+        "status": "timeout"
+      },
+      {
+        "code": null,
+        "id": "p056_mutant",
+        "peak_rss_mib": 616.1,
+        "seconds": 30.094,
+        "sha256": "d07868ba3db50d8c8d56ec4b08718f976650a14c3138758c9490a78ebd332f50",
+        "status": "timeout"
+      }
+    ],
+    "seconds": 120.297,
+    "split": "contracts"
+  },
+  "packages": {
+    "nagini": "1.3.1",
+    "networkx": "3.7",
+    "numpy": "2.3.5",
+    "psutil": "7.2.2",
+    "pydantic": "2.13.4"
+  },
+  "platform": {
+    "java": "OpenJDK 21.0.13.1",
+    "lean": "leanprover/lean4:v4.36.0",
+    "machine": "x86_64",
+    "os": "Linux",
+    "python": "3.13.18"
+  },
+  "setup_excluded": true,
+  "tools": {
+    "conao3/lean-leanfran": "6a3027e41fe2cdf86f70692b8a36e4648aff955a",
+    "esbmc": {
+      "archive_sha256": "883c96da91183c53225a1b8d063e9351f8e7049c6add30d2eb6dbfe13add90c3",
+      "binary_sha256": "6207f6462ba081245d54c539dbf1b428da430edd8b88c8f090328c2822912594",
+      "tag": "v8.9"
+    },
+    "siddhartha-gadgil/PastaLean": "cb7bae468344cf75178723e8fdf02c96ab4e3218"
+  }
+}

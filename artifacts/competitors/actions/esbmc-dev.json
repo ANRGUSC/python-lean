@@ -1,0 +1,137 @@
+{
+  "budget_seconds": 30,
+  "counts": {
+    "bounded failure": 4,
+    "tool error": 8
+  },
+  "method": "esbmc",
+  "peak_rss_mib": 1180.2,
+  "rows": [
+    {
+      "code": 6,
+      "diagnostic": "ERROR: Function \"get_letter_count\" not found (d0300.py line 11)",
+      "id": "d0300",
+      "peak_rss_mib": 68.1,
+      "seconds": 0.676,
+      "sha256": "43bd50637b581d6cc95fd8213e633ab5869dd51855a6f0f2bd94bf9a14b718e1",
+      "status": "tool error",
+      "unwind": 16
+    },
+    {
+      "code": 6,
+      "diagnostic": "ERROR: the result of 'open()' is not modelled (no 'file' type)",
+      "id": "d0334",
+      "peak_rss_mib": 161.9,
+      "seconds": 1.042,
+      "sha256": "490430a39944c687fdb8ad418a0203a3f0a39e37c0a246f348f69929af4ee470",
+      "status": "tool error",
+      "unwind": 16
+    },
+    {
+      "code": 1,
+      "diagnostic": "Building error trace",
+      "id": "d0701",
+      "peak_rss_mib": 1180.2,
+      "property": "called from file /tmp/tmpd1pw8k1l/d0701.py line 16 column 8 function min_steps_to_one",
+      "seconds": 27.678,
+      "sha256": "9f2673bb878e4f9ee1244cfafc554d324e3f3124eb3562c2a093dfc57c4fa59e",
+      "status": "bounded failure",
+      "unwind": 16
+    },
+    {
+      "code": 1,
+      "diagnostic": "Building error trace",
+      "id": "d0053",
+      "peak_rss_mib": 161.6,
+      "property": "Unsupported function 'draw' is reached",
+      "seconds": 0.942,
+      "sha256": "7a1fe45e5db6ff793d842df353b34bfeac87c40f22d24cb8bf2cd60e93303329",
+      "status": "bounded failure",
+      "unwind": 16
+    },
+    {
+      "code": 6,
+      "diagnostic": "ERROR: Function \"_swap_node_partition\" not found (d0709.py line 67)",
+      "id": "d0709",
+      "peak_rss_mib": 67.8,
+      "seconds": 0.672,
+      "sha256": "e78ff096ca6e51f40715879d644b47c957df026e6c8df423416ba670388c48ab",
+      "status": "tool error",
+      "unwind": 16
+    },
+    {
+      "code": 6,
+      "diagnostic": "ERROR: except with a dotted/attribute exception type is not supported",
+      "id": "d0575",
+      "peak_rss_mib": 161.9,
+      "seconds": 0.904,
+      "sha256": "27e4260f1d8e0ea0b5530f3b3a6077baccfce94f1434518fff93fdeb5f6ffd42",
+      "status": "tool error",
+      "unwind": 16
+    },
+    {
+      "code": 6,
+      "diagnostic": "ERROR: Could not resolve type of receiver in member call '.pu._valnd()'. Add a type annotation to the function parameter or local variable so the attribute chain can be typed.",
+      "id": "d0438",
+      "peak_rss_mib": 163.1,
+      "seconds": 0.982,
+      "sha256": "f1422882e3f4819683e6818097185f4b71eb325bcb4b0dad5f414bb6c87147b9",
+      "status": "tool error",
+      "unwind": 16
+    },
+    {
+      "code": 1,
+      "diagnostic": "Building error trace",
+      "id": "d0555",
+      "peak_rss_mib": 161.9,
+      "property": "Unsupported function 'imag' is reached",
+      "seconds": 0.971,
+      "sha256": "3029a8309c79bb401c12d5f3f36f707f19885a4cffe604b2a04c8719e1b2a63d",
+      "status": "bounded failure",
+      "unwind": 16
+    },
+    {
+      "code": 1,
+      "diagnostic": "Building error trace",
+      "id": "d0351",
+      "peak_rss_mib": 160.0,
+      "property": "Unsupported: calling method 'addinivalue_line' on a value whose class is not known",
+      "seconds": 0.921,
+      "sha256": "092294bc2f3b4f53ec0839d1c7d9a364b86d432ceafd6147d8aaab581218e243",
+      "status": "bounded failure",
+      "unwind": 16
+    },
+    {
+      "code": 6,
+      "diagnostic": "ERROR: NameError: name 'FieldDecoratorInfo' is not defined",
+      "id": "d0546",
+      "peak_rss_mib": 163.7,
+      "seconds": 0.943,
+      "sha256": "d3db0542f30f790f4e218ace216d87087c15f1602922da102e51f5bf19d28889",
+      "status": "tool error",
+      "unwind": 16
+    },
+    {
+      "code": 6,
+      "diagnostic": "ERROR: NameError: name 'ValidationError' is not defined",
+      "id": "d0531",
+      "peak_rss_mib": 161.1,
+      "seconds": 1.188,
+      "sha256": "764e47e26706791b6ac4091cb731ab0de686a3f6660a0b7a14544d9b030e0747",
+      "status": "tool error",
+      "unwind": 16
+    },
+    {
+      "code": 6,
+      "diagnostic": "ERROR: NameError: name 'CoreSchema' is not defined",
+      "id": "d0409",
+      "peak_rss_mib": 161.7,
+      "seconds": 0.972,
+      "sha256": "f3bfe16e513c74cf7be972ac7fd99811e4c67de4a27a20612b7069bba0e20041",
+      "status": "tool error",
+      "unwind": 16
+    }
+  ],
+  "seconds": 37.891,
+  "split": "dev"
+}

@@ -1,0 +1,1172 @@
+{
+  "cases": 1007,
+  "counts": {
+    "elaborated": 4,
+    "translator rejection": 160
+  },
+  "matched": 12,
+  "method": "leanfran",
+  "peak_rss_mib": 488.0,
+  "rows": [
+    {
+      "cases": 5,
+      "diagnostic": "unsupported comparison Is of None and None",
+      "id": "h0000",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter x of is_simple_power has no type annotation",
+      "id": "h0001",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter arr of can_arrange has no type annotation",
+      "id": "h0002",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter a of triangle_area has no type annotation",
+      "id": "h0003",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "largest_prime_factor has no return annotation",
+      "id": "h0004",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported unary operator Not on list[str]",
+      "id": "h0005",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter s of solve has no type annotation",
+      "id": "h0006",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter nums of order_by_points has no type annotation",
+      "id": "h0007",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter s of reverse_delete has no type annotation",
+      "id": "h0008",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter value of closest_integer has no type annotation",
+      "id": "h0009",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "below_threshold has no return annotation",
+      "id": "h0010",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "median has no return annotation",
+      "id": "h0011",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter nums of minSubArraySum has no type annotation",
+      "id": "h0012",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "prime_fib has no return annotation",
+      "id": "h0013",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "h0014",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter arr of count_nums has no type annotation",
+      "id": "h0015",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter N of solve has no type annotation",
+      "id": "h0016",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter n of even_odd_palindrome has no type annotation",
+      "id": "h0017",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter a of generate_integers has no type annotation",
+      "id": "h0018",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "h0019",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "h0020",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "sort_third has no return annotation",
+      "id": "h0021",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "monotonic has no return annotation",
+      "id": "h0022",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter arr of maximum has no type annotation",
+      "id": "h0023",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter lst of next_smallest has no type annotation",
+      "id": "h0024",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "triples_sum_to_zero has no return annotation",
+      "id": "h0025",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported subscript",
+      "id": "h0026",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter a of iscube has no type annotation",
+      "id": "h0027",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "h0028",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter x of any_int has no type annotation",
+      "id": "h0029",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "common has no return annotation",
+      "id": "h0030",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter a of compare_one has no type annotation",
+      "id": "h0031",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "id": "h0032",
+      "project": "humaneval",
+      "sha256": "675edf778f71f6bfc609242852ab36b63df049e09e281b0c7594191aa05c4281",
+      "status": "elaborated",
+      "typed": 0
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter x of simplify has no type annotation",
+      "id": "h0033",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "h0034",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported unary operator Not on str",
+      "id": "h0035",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call sum(list[float])",
+      "id": "h0036",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "only `for x in ...` is supported",
+      "id": "h0037",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported statement FunctionDef",
+      "id": "h0038",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter file_name of file_name_check has no type annotation",
+      "id": "h0039",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter l of pairs_sum_to_zero has no type annotation",
+      "id": "h0040",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter date of valid_date has no type annotation",
+      "id": "h0041",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "h0042",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter text of fix_spaces has no type annotation",
+      "id": "h0043",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter arr of sort_array has no type annotation",
+      "id": "h0044",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter grid of minPath has no type annotation",
+      "id": "h0045",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter string of prime_length has no type annotation",
+      "id": "h0046",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "find_zero has no return annotation",
+      "id": "h0047",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported statement Import",
+      "id": "h0048",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter arr of pluck has no type annotation",
+      "id": "h0049",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "max_element has no return annotation",
+      "id": "h0050",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter lst of solution has no type annotation",
+      "id": "h0051",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of search has no type annotation",
+      "id": "h0052",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter arr of by_length has no type annotation",
+      "id": "h0053",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter test of histogram has no type annotation",
+      "id": "h0054",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "add has no return annotation",
+      "id": "h0055",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decode_shift has no return annotation",
+      "id": "h0056",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "fizz_buzz has no return annotation",
+      "id": "h0057",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "correct_bracketing has no return annotation",
+      "id": "h0058",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter lst of sorted_list_sum has no type annotation",
+      "id": "h0059",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter arr of add_elements has no type annotation",
+      "id": "h0060",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported expression Dict",
+      "id": "h0061",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of match_parens has no type annotation",
+      "id": "h0062",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "differences": {},
+      "id": "h0063",
+      "matched": 8,
+      "project": "humaneval",
+      "sha256": "13921b78bab63f58ef83d2f79944a053b0ee6668ede7b9ef86a87648f180966f",
+      "status": "elaborated",
+      "typed": 8
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter n of is_prime has no type annotation",
+      "id": "h0064",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "fib4 has no return annotation",
+      "id": "h0065",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "fibfib has no return annotation",
+      "id": "h0066",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter s of encrypt has no type annotation",
+      "id": "h0067",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decode_cyclic has no return annotation",
+      "id": "h0068",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "sum_to_n has no return annotation",
+      "id": "h0069",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter n of get_max_triples has no type annotation",
+      "id": "h0070",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "only `for x in ...` is supported",
+      "id": "h0071",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter text of string_to_md5 has no type annotation",
+      "id": "h0072",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported expression Dict",
+      "id": "h0073",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter arr of prod_signs has no type annotation",
+      "id": "h0074",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter s of is_happy has no type annotation",
+      "id": "h0075",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter q of will_it_fly has no type annotation",
+      "id": "h0076",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported operator Mod on float and float",
+      "id": "h0077",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported statement FunctionDef",
+      "id": "h0078",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter planet1 of bf has no type annotation",
+      "id": "h0079",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter lst of get_row has no type annotation",
+      "id": "h0080",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "modp has no return annotation",
+      "id": "h0081",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "parameter operator of do_algebra has no type annotation",
+      "id": "h0082",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter s of count_upper has no type annotation",
+      "id": "h0083",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "get_positive has no return annotation",
+      "id": "h0084",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter dict of check_dict_case has no type annotation",
+      "id": "h0085",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "change_base has no return annotation",
+      "id": "h0086",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter interval1 of intersection has no type annotation",
+      "id": "h0087",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter a of cycpattern_check has no type annotation",
+      "id": "h0088",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unique has no return annotation",
+      "id": "h0089",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter grid of max_fill has no type annotation",
+      "id": "h0090",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter n of tri has no type annotation",
+      "id": "h0091",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter lst1 of exchange has no type annotation",
+      "id": "h0092",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter S of is_bored has no type annotation",
+      "id": "h0093",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst1 of total_match has no type annotation",
+      "id": "h0094",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter arr of move_one_ball has no type annotation",
+      "id": "h0095",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "incr_list has no return annotation",
+      "id": "h0096",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported statement Import",
+      "id": "h0097",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of sum_squares has no type annotation",
+      "id": "h0098",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "h0099",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter s of digitSum has no type annotation",
+      "id": "h0100",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "sort_even has no return annotation",
+      "id": "h0101",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter grades of numerical_letter_grade has no type annotation",
+      "id": "h0102",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "car_race_collision has no return annotation",
+      "id": "h0103",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter game of compare has no type annotation",
+      "id": "h0104",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter n of x_or_y has no type annotation",
+      "id": "h0105",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter arr of smallest_change has no type annotation",
+      "id": "h0106",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "fib has no return annotation",
+      "id": "h0107",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter lst of add has no type annotation",
+      "id": "h0108",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter a of multiply has no type annotation",
+      "id": "h0109",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "derivative has no return annotation",
+      "id": "h0110",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter n of f has no type annotation",
+      "id": "h0111",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter nums of specialFilter has no type annotation",
+      "id": "h0112",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "iteration over a non-list",
+      "id": "h0113",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter x of unique_digits has no type annotation",
+      "id": "h0114",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "a condition of type int",
+      "id": "h0115",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter x of choose_num has no type annotation",
+      "id": "h0116",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter lst of double_the_difference has no type annotation",
+      "id": "h0117",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter text of remove_vowels has no type annotation",
+      "id": "h0118",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of largest_smallest_integers has no type annotation",
+      "id": "h0119",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter a of is_multiply_prime has no type annotation",
+      "id": "h0120",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter n of is_equal_to_sum_even has no type annotation",
+      "id": "h0121",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "correct_bracketing has no return annotation",
+      "id": "h0122",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported unary operator Not on list[int]",
+      "id": "h0123",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter s of select_words has no type annotation",
+      "id": "h0124",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter array of sort_array has no type annotation",
+      "id": "h0125",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter words of find_max has no type annotation",
+      "id": "h0126",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter number of int_to_mini_roman has no type annotation",
+      "id": "h0127",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter s of fruit_distribution has no type annotation",
+      "id": "h0128",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of is_sorted has no type annotation",
+      "id": "h0129",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "same_chars has no return annotation",
+      "id": "h0130",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter word of get_closest_vowel has no type annotation",
+      "id": "h0131",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter class_name of Strongest_Extension has no type annotation",
+      "id": "h0132",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "differences": {},
+      "id": "h0133",
+      "matched": 4,
+      "project": "humaneval",
+      "sha256": "a214c2e1aeffa4085fabcd02891be83e7dce9fa290ecee6fb303ccfa1d64182b",
+      "status": "elaborated",
+      "typed": 4
+    },
+    {
+      "cases": 6,
+      "id": "h0134",
+      "project": "humaneval",
+      "sha256": "b9d7a077cb4468caa429379f9cb3b4b37891a7edf94b0a746f050e30b2b75995",
+      "status": "elaborated",
+      "typed": 0
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter x of circular_shift has no type annotation",
+      "id": "h0135",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter n of digits has no type annotation",
+      "id": "h0136",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter s of words_string has no type annotation",
+      "id": "h0137",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of sum_squares has no type annotation",
+      "id": "h0138",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter s of vowels_count has no type annotation",
+      "id": "h0139",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter n of get_odd_collatz has no type annotation",
+      "id": "h0140",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "parameter a of triangle_area has no type annotation",
+      "id": "h0141",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter n of starts_one_ends has no type annotation",
+      "id": "h0142",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter message of encode has no type annotation",
+      "id": "h0143",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter a of right_angle_triangle has no type annotation",
+      "id": "h0144",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of skjkasdkd has no type annotation",
+      "id": "h0145",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter n of special_factorial has no type annotation",
+      "id": "h0146",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "parameter lst of odd_count has no type annotation",
+      "id": "h0147",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter string of is_nested has no type annotation",
+      "id": "h0148",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call min(list[float])",
+      "id": "h0149",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter n of rounded_avg has no type annotation",
+      "id": "h0150",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter decimal of decimal_to_binary has no type annotation",
+      "id": "h0151",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter num of hex_key has no type annotation",
+      "id": "h0152",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter num of even_odd_count has no type annotation",
+      "id": "h0153",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter number of eat has no type annotation",
+      "id": "h0154",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported subscript",
+      "id": "h0155",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter lst of strange_sort_list has no type annotation",
+      "id": "h0156",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter txt of split_words has no type annotation",
+      "id": "h0157",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "is_palindrome has no return annotation",
+      "id": "h0158",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter sentence of words_in_sentence has no type annotation",
+      "id": "h0159",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "parameter s of anti_shuffle has no type annotation",
+      "id": "h0160",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter n of count_up_to has no type annotation",
+      "id": "h0161",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "parameter n of make_a_pile has no type annotation",
+      "id": "h0162",
+      "project": "humaneval",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "parameter txt of check_if_last_char_is_a_letter has no type annotation",
+      "id": "h0163",
+      "project": "humaneval",
+      "status": "translator rejection"
+    }
+  ],
+  "seconds": 14.269,
+  "split": "humaneval",
+  "total": 164,
+  "typed": 12
+}

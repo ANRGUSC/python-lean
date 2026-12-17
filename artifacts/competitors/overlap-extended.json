@@ -1,0 +1,171 @@
+[
+  {
+    "arm": "extended",
+    "calls": 1262,
+    "common_probes": {
+      "d0218.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0218.1": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0218.2": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0366.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0366.1": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0461.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0527.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0527.1": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0527.2": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0527.3": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0593.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0593.1": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0593.2": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0593.3": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "d0611.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      }
+    },
+    "declarations": {
+      "both": 6,
+      "neither": 700,
+      "transfer_only": 94
+    },
+    "esbmc": {
+      "bounded failure": 3,
+      "tool error": 9
+    },
+    "nagini": {
+      "timeout": 1,
+      "translation failure": 11
+    },
+    "routines": 800,
+    "split": "dev"
+  },
+  {
+    "arm": "extended",
+    "calls": 316,
+    "common_probes": {},
+    "declarations": {
+      "leanfran_only": 1,
+      "neither": 174,
+      "transfer_only": 25
+    },
+    "esbmc": {
+      "bounded failure": 1,
+      "tool error": 11
+    },
+    "nagini": {
+      "timeout": 6,
+      "translation failure": 6
+    },
+    "routines": 200,
+    "split": "eval"
+  },
+  {
+    "arm": "extended",
+    "calls": 1007,
+    "common_probes": {
+      "h0063.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0063.1": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0063.2": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0063.3": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0063.4": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0063.5": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0063.6": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0063.7": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0133.0": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0133.1": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0133.2": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      },
+      "h0133.3": {
+        "leanfran_return_or_error": true,
+        "transfer_return_or_error_and_state": true
+      }
+    },
+    "declarations": {
+      "both": 2,
+      "leanfran_only": 2,
+      "neither": 93,
+      "transfer_only": 67
+    },
+    "esbmc": {
+      "tool error": 3
+    },
+    "nagini": {
+      "translation failure": 3
+    },
+    "routines": 164,
+    "split": "humaneval"
+  }
+]

@@ -1,0 +1,120 @@
+{
+  "budget_seconds": 30,
+  "counts": {
+    "timeout": 1,
+    "translation failure": 11
+  },
+  "method": "nagini",
+  "peak_rss_mib": 530.7,
+  "rows": [
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"get_letter_count\" is not defined  [name-defined] (d0300.py@11.21)",
+      "id": "d0300",
+      "peak_rss_mib": 241.2,
+      "seconds": 24.045,
+      "sha256": "43bd50637b581d6cc95fd8213e633ab5869dd51855a6f0f2bd94bf9a14b718e1",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"sys\" is not defined  [name-defined] (d0334.py@25.8)",
+      "id": "d0334",
+      "peak_rss_mib": 252.2,
+      "seconds": 13.307,
+      "sha256": "490430a39944c687fdb8ad418a0203a3f0a39e37c0a246f348f69929af4ee470",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Not supported: Unsupported builtin function. (d0701.py@17.14)",
+      "id": "d0701",
+      "peak_rss_mib": 530.7,
+      "seconds": 16.521,
+      "sha256": "9f2673bb878e4f9ee1244cfafc554d324e3f3124eb3562c2a093dfc57c4fa59e",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Encountered Any type. Type annotation missing? (d0053.py@1.0)",
+      "id": "d0053",
+      "peak_rss_mib": 207.1,
+      "seconds": 14.809,
+      "sha256": "7a1fe45e5db6ff793d842df353b34bfeac87c40f22d24cb8bf2cd60e93303329",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"not_implemented_for\" is not defined  [name-defined] (d0709.py@1.1)",
+      "id": "d0709",
+      "peak_rss_mib": 244.2,
+      "seconds": 16.201,
+      "sha256": "e78ff096ca6e51f40715879d644b47c957df026e6c8df423416ba670388c48ab",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"nx\" is not defined  [name-defined] (d0575.py@1.1)",
+      "id": "d0575",
+      "peak_rss_mib": 248.1,
+      "seconds": 14.294,
+      "sha256": "27e4260f1d8e0ea0b5530f3b3a6077baccfce94f1434518fff93fdeb5f6ffd42",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Encountered Any type. Type annotation missing? (d0438.py@1.0)",
+      "id": "d0438",
+      "peak_rss_mib": 215.9,
+      "seconds": 7.658,
+      "sha256": "f1422882e3f4819683e6818097185f4b71eb325bcb4b0dad5f414bb6c87147b9",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"array_function_dispatch\" is not defined  [name-defined] (d0555.py@1.1)",
+      "id": "d0555",
+      "peak_rss_mib": 241.8,
+      "seconds": 16.096,
+      "sha256": "3029a8309c79bb401c12d5f3f36f707f19885a4cffe604b2a04c8719e1b2a63d",
+      "status": "translation failure"
+    },
+    {
+      "code": -9,
+      "diagnostic": "Type error: Encountered Any type. Type annotation missing? (d0351.py@1.0)",
+      "id": "d0351",
+      "peak_rss_mib": 212.0,
+      "seconds": 26.37,
+      "sha256": "092294bc2f3b4f53ec0839d1c7d9a364b86d432ceafd6147d8aaab581218e243",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"FieldDecoratorInfo\" is not defined  [name-defined] (d0546.py@2.10)",
+      "id": "d0546",
+      "peak_rss_mib": 241.5,
+      "seconds": 24.233,
+      "sha256": "d3db0542f30f790f4e218ace216d87087c15f1602922da102e51f5bf19d28889",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"Type\" is not defined  [name-defined] (d0531.py@2.11)",
+      "id": "d0531",
+      "peak_rss_mib": 239.1,
+      "seconds": 21.388,
+      "sha256": "764e47e26706791b6ac4091cb731ab0de686a3f6660a0b7a14544d9b030e0747",
+      "status": "translation failure"
+    },
+    {
+      "code": null,
+      "id": "d0409",
+      "peak_rss_mib": 249.5,
+      "seconds": 30.985,
+      "sha256": "f3bfe16e513c74cf7be972ac7fd99811e4c67de4a27a20612b7069bba0e20041",
+      "status": "timeout"
+    }
+  ],
+  "seconds": 225.907,
+  "split": "dev"
+}

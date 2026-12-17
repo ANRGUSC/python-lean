@@ -1,0 +1,120 @@
+{
+  "budget_seconds": 30,
+  "counts": {
+    "translation failure": 12
+  },
+  "method": "nagini",
+  "peak_rss_mib": 484.7,
+  "rows": [
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"prune\" is not defined  [name-defined] (e0049.py@33.18)",
+      "id": "e0049",
+      "peak_rss_mib": 252.7,
+      "seconds": 5.783,
+      "sha256": "17d5f9efc7b334a45dc4d85a745425dc6d1f08eda6f7a02c3c6ede708352b177",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"Iterator\" is not defined  [name-defined] (e0189.py@2.18)",
+      "id": "e0189",
+      "peak_rss_mib": 246.0,
+      "seconds": 5.943,
+      "sha256": "e06575a15ca9c6f3afea55d196feca3862eaee6a5f5338be78decaa8e6f60cf1",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Not supported: Unsupported builtin function. (e0070.py@25.14)",
+      "id": "e0070",
+      "peak_rss_mib": 484.7,
+      "seconds": 9.381,
+      "sha256": "0df41def1040f845c1310cd02936476671cc20cd2ebf1847c381af0641e97611",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"nx\" is not defined  [name-defined] (e0072.py@1.1)",
+      "id": "e0072",
+      "peak_rss_mib": 245.8,
+      "seconds": 6.338,
+      "sha256": "979403d679c37877a739af150c9df2fe7bf22b7dea7aee27d385274f6aa1fcd0",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"nx\" is not defined  [name-defined] (e0137.py@1.1)",
+      "id": "e0137",
+      "peak_rss_mib": 247.1,
+      "seconds": 6.656,
+      "sha256": "718e10a936b1650f6c60cc53cde4d902d193f30f7f23c7a9e598505d871dd93b",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"nx\" is not defined  [name-defined] (e0183.py@1.1)",
+      "id": "e0183",
+      "peak_rss_mib": 425.8,
+      "seconds": 26.414,
+      "sha256": "3e00a066559e6432d93fdc920d32b0e350c746c6e4758e7216f53a786d6c1478",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Encountered Any type. Type annotation missing? (e0129.py@1.0)",
+      "id": "e0129",
+      "peak_rss_mib": 210.8,
+      "seconds": 3.76,
+      "sha256": "b18de0c9b6e517467db98bcf0070f6d7a88f4ae19209bc819da3be5bca142ace",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Encountered Any type. Type annotation missing? (e0123.py@1.0)",
+      "id": "e0123",
+      "peak_rss_mib": 213.2,
+      "seconds": 3.618,
+      "sha256": "acbb8ef8ea180dd8320514cfc8f6b0395d7bc21cf1a0da9c7d774280db567b1e",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Encountered Any type. Type annotation missing? (e0192.py@1.0)",
+      "id": "e0192",
+      "peak_rss_mib": 211.6,
+      "seconds": 3.737,
+      "sha256": "c200e4f0f7792e933596a1767943c6656b8fc1908c8ea2539adb27727c3b65b1",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"Type\" is not defined  [name-defined] (e0194.py@1.39)",
+      "id": "e0194",
+      "peak_rss_mib": 245.0,
+      "seconds": 6.585,
+      "sha256": "870ecd46197ac54dff6a1e4a922ff31096530d4e69b25377b82a1bcfd18bfa5c",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"CoreSchemaOrField\" is not defined  [name-defined] (e0171.py@2.12)",
+      "id": "e0171",
+      "peak_rss_mib": 245.6,
+      "seconds": 6.462,
+      "sha256": "3bc88102b302e6f567be754a2b076e68ae6eedce7ef696a95dc60fd6c5aafb55",
+      "status": "translation failure"
+    },
+    {
+      "code": 1,
+      "diagnostic": "Type error: Name \"core_schema\" is not defined  [name-defined] (e0063.py@1.0)",
+      "id": "e0063",
+      "peak_rss_mib": 245.4,
+      "seconds": 6.431,
+      "sha256": "e9bf453b7625dcd1b80a6240b8b6172e4006cebf1ee0156528a24c141919f290",
+      "status": "translation failure"
+    }
+  ],
+  "seconds": 91.108,
+  "split": "eval"
+}

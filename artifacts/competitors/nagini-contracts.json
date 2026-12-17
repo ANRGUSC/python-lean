@@ -1,0 +1,44 @@
+{
+  "budget_seconds": 30,
+  "counts": {
+    "timeout": 4
+  },
+  "method": "nagini",
+  "peak_rss_mib": 343.5,
+  "rows": [
+    {
+      "code": null,
+      "id": "p036_contract",
+      "peak_rss_mib": 201.2,
+      "seconds": 30.074,
+      "sha256": "30a24b1cbddebbda13e9e939868e171d492af20d0be7b8fbb451fb300a907f3c",
+      "status": "timeout"
+    },
+    {
+      "code": null,
+      "id": "p036_mutant",
+      "peak_rss_mib": 343.5,
+      "seconds": 30.069,
+      "sha256": "9f2660c37af23f61fd3d87bcd5f56b4f26dc232508ccd661fbe23bf6290f932e",
+      "status": "timeout"
+    },
+    {
+      "code": null,
+      "id": "p056_contract",
+      "peak_rss_mib": 216.6,
+      "seconds": 30.233,
+      "sha256": "3661231fc7df7d6d2f3a153c4a571b18386fee60bd0e564f9f855e08e379b5b1",
+      "status": "timeout"
+    },
+    {
+      "code": null,
+      "id": "p056_mutant",
+      "peak_rss_mib": 322.7,
+      "seconds": 30.066,
+      "sha256": "d07868ba3db50d8c8d56ec4b08718f976650a14c3138758c9490a78ebd332f50",
+      "status": "timeout"
+    }
+  ],
+  "seconds": 120.442,
+  "split": "contracts"
+}

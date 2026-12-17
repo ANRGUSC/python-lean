@@ -1,0 +1,21 @@
+{
+  "budget_seconds": 30,
+  "counts": {
+    "unproved": 1
+  },
+  "method": "nagini",
+  "peak_rss_mib": 614.1,
+  "rows": [
+    {
+      "code": 1,
+      "diagnostic": "The precondition of a % b might not hold.  (p002.py@20.10--20.15).",
+      "id": "p002",
+      "peak_rss_mib": 614.1,
+      "seconds": 11.836,
+      "sha256": "1f175e6d5bbcfaf7f456febe7d7896d88b5f2b1df91c35fe828a40f0dd7d6d3a",
+      "status": "unproved"
+    }
+  ],
+  "seconds": 11.836,
+  "split": "gcd"
+}

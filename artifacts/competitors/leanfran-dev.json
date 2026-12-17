@@ -1,0 +1,5635 @@
+{
+  "cases": 1262,
+  "counts": {
+    "adapter rejection": 347,
+    "elaborated": 6,
+    "translator rejection": 447
+  },
+  "matched": 15,
+  "method": "leanfran",
+  "peak_rss_mib": 511.9,
+  "rows": [
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0000",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement FunctionDef",
+      "id": "d0001",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported type int | float",
+      "id": "d0002",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0003",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "parameter n of pretty_print has no type annotation",
+      "id": "d0004",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0005",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported comparison Lt of float and int",
+      "id": "d0006",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0007",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0008",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0009",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0010",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0011",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0012",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0013",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0014",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unknown name maxsize",
+      "id": "d0015",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0016",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter embedding of triangulate_face has no type annotation",
+      "id": "d0017",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "augmented assignment to an undefined local",
+      "id": "d0018",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of hermgrid3d has no type annotation",
+      "id": "d0019",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0020",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, typing.Any]",
+      "id": "d0021",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0022",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0023",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0024",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "assert does nothing under `python -O`; use `if` and `raise`",
+      "id": "d0025",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0026",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0027",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0028",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0029",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0030",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unknown name speed_chart",
+      "id": "d0031",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0032",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator LShift on int and int",
+      "id": "d0033",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0034",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter c of lagcompanion has no type annotation",
+      "id": "d0035",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0036",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter src of print_distance has no type annotation",
+      "id": "d0037",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0038",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0039",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0040",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of legvander2d has no type annotation",
+      "id": "d0041",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "parameter s of dp_count has no type annotation",
+      "id": "d0042",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0043",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0044",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter ffi of parse_distributions_h has no type annotation",
+      "id": "d0045",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "the annotation does not evaluate: NameError: name 'Heap' is not defined",
+      "id": "d0046",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0047",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0048",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported unary operator Not on list[int]",
+      "id": "d0049",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0050",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0051",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0052",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of draw_kamada_kawai has no type annotation",
+      "id": "d0053",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0054",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0055",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0056",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0057",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "only `for x in ...` is supported",
+      "id": "d0058",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0059",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0060",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0061",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported statement FunctionDef",
+      "id": "d0062",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0063",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0064",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unknown name pi",
+      "id": "d0065",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0066",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0067",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0068",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0069",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0070",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0071",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter points of closest_pair_of_points has no type annotation",
+      "id": "d0072",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0073",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0074",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported subscript",
+      "id": "d0075",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0076",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "external annotation",
+      "id": "d0077",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0078",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0079",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0080",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0081",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0082",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0083",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0084",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported expression JoinedStr",
+      "id": "d0085",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0086",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0087",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0088",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0089",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0090",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0091",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0092",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported type dict[int, list[int]]",
+      "id": "d0093",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unknown name email_validator",
+      "id": "d0094",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported type <class 'tuple'>",
+      "id": "d0095",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported type <class 'dict'>",
+      "id": "d0096",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported unary operator Not on list[list[float]]",
+      "id": "d0097",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0098",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0099",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0100",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0101",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0102",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0103",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'tuple'>",
+      "id": "d0104",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0105",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported unary operator Not on str",
+      "id": "d0106",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0107",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0108",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter c1 of hermemul has no type annotation",
+      "id": "d0109",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0110",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter nodes of find_optimal_binary_search_tree has no type annotation",
+      "id": "d0111",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0112",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter start of bfs_shortest_path has no type annotation",
+      "id": "d0113",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0114",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0115",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0116",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0117",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0118",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0119",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0120",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter c of lagroots has no type annotation",
+      "id": "d0121",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported type set[str]",
+      "id": "d0122",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'tuple'>",
+      "id": "d0123",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0124",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0125",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported type typing.Sequence[float]",
+      "id": "d0126",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0127",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0128",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported comparison In of int and tuple[int, int]",
+      "id": "d0129",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0130",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter c1 of legmul has no type annotation",
+      "id": "d0131",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0132",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0133",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported type dict[int, list[int]]",
+      "id": "d0134",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0135",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0136",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter allow_repetition of knapsack has no type annotation",
+      "id": "d0137",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0138",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0139",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0140",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0141",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "parameter c1 of hermdiv has no type annotation",
+      "id": "d0142",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0143",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0144",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0145",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0146",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter c of lagmulx has no type annotation",
+      "id": "d0147",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0148",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0149",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0150",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "append only to a list created in the function",
+      "id": "d0151",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0152",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0153",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported operator BitAnd on int and int",
+      "id": "d0154",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0155",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0156",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0157",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0158",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0159",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported unary operator Not on str",
+      "id": "d0160",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter graph of check_euler has no type annotation",
+      "id": "d0161",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter source of safe_eval has no type annotation",
+      "id": "d0162",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0163",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0164",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported unary operator Not on str",
+      "id": "d0165",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0166",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported type int | float",
+      "id": "d0167",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of cuthill_mckee_ordering has no type annotation",
+      "id": "d0168",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported subscript",
+      "id": "d0169",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "external annotation",
+      "id": "d0170",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported expression Dict",
+      "id": "d0171",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported expression JoinedStr",
+      "id": "d0172",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "quick_select has no return annotation",
+      "id": "d0173",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of cov has no type annotation",
+      "id": "d0174",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0175",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0176",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0177",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "a list comprehension must not fail",
+      "id": "d0178",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of hermeweight has no type annotation",
+      "id": "d0179",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0180",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported operator Mult on list[int] and int",
+      "id": "d0181",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0182",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison Is of int | None and None",
+      "id": "d0183",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0184",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0185",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported expression JoinedStr",
+      "id": "d0186",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "only assignment to names is supported",
+      "id": "d0187",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0188",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter value of next_prime has no type annotation",
+      "id": "d0189",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0190",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "a value of type list[int] in place of int",
+      "id": "d0191",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0192",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0193",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0194",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0195",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0196",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0197",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0198",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0199",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type set[int]",
+      "id": "d0200",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0201",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unknown name maxsize",
+      "id": "d0202",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0203",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0204",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0205",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0206",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter obj of as_factors has no type annotation",
+      "id": "d0207",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "keyword arguments are not supported",
+      "id": "d0208",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, float]",
+      "id": "d0209",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0210",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0211",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0212",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0213",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0214",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0215",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0216",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0217",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "differences": {},
+      "id": "d0218",
+      "matched": 3,
+      "project": "algorithms",
+      "sha256": "bf5fc4f5f20b61972b7869c22e7dc8f69855bf668ba13982a5c5e04bb5474d9a",
+      "status": "elaborated",
+      "typed": 3
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0219",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0220",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter fd of get_remaining_size has no type annotation",
+      "id": "d0221",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0222",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unknown name TRANSFORMATIONS",
+      "id": "d0223",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0224",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0225",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0226",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0227",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, typing.Any]",
+      "id": "d0228",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of hermval2d has no type annotation",
+      "id": "d0229",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "only assignment to names is supported",
+      "id": "d0230",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0231",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0232",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0233",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter name of f2py_build_generator has no type annotation",
+      "id": "d0234",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter ar1 of setxor1d has no type annotation",
+      "id": "d0235",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0236",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unknown name NUM_SQUARES",
+      "id": "d0237",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0238",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0239",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0240",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0241",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0242",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0243",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0244",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'dict'>",
+      "id": "d0245",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter world of astar has no type annotation",
+      "id": "d0246",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0247",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "only `for x in ...` is supported",
+      "id": "d0248",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter a of compress_cols has no type annotation",
+      "id": "d0249",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'dict'>",
+      "id": "d0250",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0251",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0252",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported comparison In of int and tuple[int, int]",
+      "id": "d0253",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0254",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement Try",
+      "id": "d0255",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0256",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0257",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0258",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0259",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "values of the types float and int",
+      "id": "d0260",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0261",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0262",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0263",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0264",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0265",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported type int | float",
+      "id": "d0266",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0267",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0268",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter obj of as_real has no type annotation",
+      "id": "d0269",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0270",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type dict[str, str]",
+      "id": "d0271",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter cluster of get_support has no type annotation",
+      "id": "d0272",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0273",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0274",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter image of gaussian_filter has no type annotation",
+      "id": "d0275",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0276",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0277",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter func of differentiate has no type annotation",
+      "id": "d0278",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type set[str]",
+      "id": "d0279",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "annotation syntax",
+      "id": "d0280",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0281",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0282",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0283",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0284",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0285",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0286",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0287",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0288",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0289",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0290",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0291",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported expression GeneratorExp",
+      "id": "d0292",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0293",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Iterable[typing.Any]",
+      "id": "d0294",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter expansion of function has no type annotation",
+      "id": "d0295",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0296",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0297",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported operator Mult on list[int] and int",
+      "id": "d0298",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported unary operator Not on int",
+      "id": "d0299",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0300",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0301",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0302",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0303",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0304",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0305",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported expression Set",
+      "id": "d0306",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0307",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0308",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported expression Set",
+      "id": "d0309",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0310",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0311",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0312",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0313",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0314",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter model of plot_partition_boundary has no type annotation",
+      "id": "d0315",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0316",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter a of compress_rows has no type annotation",
+      "id": "d0317",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0318",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0319",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0320",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0321",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0322",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0323",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0324",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "parameter k of kth_permutation has no type annotation",
+      "id": "d0325",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter c of hermcompanion has no type annotation",
+      "id": "d0326",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0327",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter version of parse has no type annotation",
+      "id": "d0328",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type tuple[int, ...]",
+      "id": "d0329",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0330",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "a list comprehension must not fail",
+      "id": "d0331",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0332",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0333",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement Try",
+      "id": "d0334",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of draw_networkx_labels has no type annotation",
+      "id": "d0335",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0336",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0337",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "string or non-type annotation",
+      "id": "d0338",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "relu has no return annotation",
+      "id": "d0339",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0340",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "assert does nothing under `python -O`; use `if` and `raise`",
+      "id": "d0341",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "only assignment to names is supported",
+      "id": "d0342",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0343",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "parameter x of res has no type annotation",
+      "id": "d0344",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type typing.Sequence[float]",
+      "id": "d0345",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0346",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0347",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of log_likelihood has no type annotation",
+      "id": "d0348",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0349",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "external annotation",
+      "id": "d0350",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter config of pytest_configure has no type annotation",
+      "id": "d0351",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported type int | str",
+      "id": "d0352",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0353",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0354",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "a value of type int in place of float",
+      "id": "d0355",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0356",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0357",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported unary operator Not on list[int]",
+      "id": "d0358",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0359",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0360",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0361",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported operator Add on int and float",
+      "id": "d0362",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0363",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0364",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0365",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "differences": {},
+      "id": "d0366",
+      "matched": 2,
+      "project": "algorithms",
+      "sha256": "d2bc5aed1b8599d8f02af44daff426122d88ba09727bd596d4aad5ced593869b",
+      "status": "elaborated",
+      "typed": 2
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0367",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter item of greedy has no type annotation",
+      "id": "d0368",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0369",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0370",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0371",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0372",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0373",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter back_pointer of do_something has no type annotation",
+      "id": "d0374",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter a of pigeonhole_sort has no type annotation",
+      "id": "d0375",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0376",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0377",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0378",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0379",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0380",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator Mult on str and int",
+      "id": "d0381",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0382",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'tuple'>",
+      "id": "d0383",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter matching of matching_dict_to_set has no type annotation",
+      "id": "d0384",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter deg of laggauss has no type annotation",
+      "id": "d0385",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0386",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0387",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0388",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "a value of type tuple[int, int] in place of int",
+      "id": "d0389",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0390",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "external annotation",
+      "id": "d0391",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported type int | float",
+      "id": "d0392",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0393",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported operator BitXor on int and int",
+      "id": "d0394",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0395",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported unary operator Not on str",
+      "id": "d0396",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0397",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0398",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0399",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0400",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0401",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0402",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0403",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0404",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0405",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported unary operator Not on list[int]",
+      "id": "d0406",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of draw_shell has no type annotation",
+      "id": "d0407",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0408",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0409",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0410",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0411",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "append only to a list created in the function",
+      "id": "d0412",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter terminalreporter of pytest_terminal_summary has no type annotation",
+      "id": "d0413",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'set'>",
+      "id": "d0414",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0415",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "external annotation",
+      "id": "d0416",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0417",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported comparison LtE of int and float",
+      "id": "d0418",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "a value of type tuple[int, int] in place of int",
+      "id": "d0419",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0420",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "3 names for a value of type list[int]",
+      "id": "d0421",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0422",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement FunctionDef",
+      "id": "d0423",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0424",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0425",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0426",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0427",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0428",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0429",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0430",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0431",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0432",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of leggrid2d has no type annotation",
+      "id": "d0433",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of pseudo_peripheral_node has no type annotation",
+      "id": "d0434",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0435",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0436",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0437",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of hermeval2d has no type annotation",
+      "id": "d0438",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter lines of parse_gml_lines has no type annotation",
+      "id": "d0439",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "only assignment to names is supported",
+      "id": "d0440",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0441",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0442",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0443",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0444",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0445",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unknown name BinaryUnit",
+      "id": "d0446",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison Lt of float and int",
+      "id": "d0447",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported expression Slice",
+      "id": "d0448",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter s of insert_quotes has no type annotation",
+      "id": "d0449",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0450",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0451",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported operator LShift on int and int",
+      "id": "d0452",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0453",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, typing.Any]",
+      "id": "d0454",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0455",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0456",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0457",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0458",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0459",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter c of legint has no type annotation",
+      "id": "d0460",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "differences": {},
+      "id": "d0461",
+      "matched": 1,
+      "project": "algorithms",
+      "sha256": "4afe8b77614c478677316a9afa59c75859b13af13b3e5f6651cd4249feb46a93",
+      "status": "elaborated",
+      "typed": 1
+    },
+    {
+      "cases": 6,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0462",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0463",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0464",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0465",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0466",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0467",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter img of convert_to_negative has no type annotation",
+      "id": "d0468",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "keyword arguments are not supported",
+      "id": "d0469",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison Lt of float and int",
+      "id": "d0470",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0471",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported operator BitAnd on int and int",
+      "id": "d0472",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0473",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0474",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0475",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported unary operator Not on str",
+      "id": "d0476",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter image of sobel_filter has no type annotation",
+      "id": "d0477",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0478",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter c of lagpow has no type annotation",
+      "id": "d0479",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter embedding of make_bi_connected has no type annotation",
+      "id": "d0480",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0481",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0482",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported expression GeneratorExp",
+      "id": "d0483",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0484",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "string or non-type annotation",
+      "id": "d0485",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0486",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0487",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "parameter index of get_cost_derivative has no type annotation",
+      "id": "d0488",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0489",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported statement Try",
+      "id": "d0490",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0491",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0492",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0493",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0494",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0495",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported unary operator Not on list[list[int]]",
+      "id": "d0496",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0497",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0498",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported operator Sub on int and float",
+      "id": "d0499",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0500",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unknown name email_validator",
+      "id": "d0501",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0502",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0503",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of generate_pajek has no type annotation",
+      "id": "d0504",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0505",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0506",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "values of the types float and int",
+      "id": "d0507",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0508",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "longest_common_subsequence has no return annotation",
+      "id": "d0509",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0510",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0511",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported type dict[str, str]",
+      "id": "d0512",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported type dict[tuple[int, int], int]",
+      "id": "d0513",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0514",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter t of dtype_from_ctypes_type has no type annotation",
+      "id": "d0515",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "a recursive call, which Python ends at its recursion limit",
+      "id": "d0516",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0517",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "only `for x in ...` is supported",
+      "id": "d0518",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported expression Dict",
+      "id": "d0519",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported unary operator Not on list[float]",
+      "id": "d0520",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0521",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0522",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter c of leg2poly has no type annotation",
+      "id": "d0523",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0524",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter alternative_union of jaccard_similarity has no type annotation",
+      "id": "d0525",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator Mult on list[int] and int",
+      "id": "d0526",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "differences": {},
+      "id": "d0527",
+      "matched": 4,
+      "project": "algorithms",
+      "sha256": "31b66371575da7c27b5ec12da27ad5e0deeb84dbf0eed0da3ca23e1583ebf944",
+      "status": "elaborated",
+      "typed": 4
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0528",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter graph of floyd_warshall has no type annotation",
+      "id": "d0529",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "iteration over a non-list",
+      "id": "d0530",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0531",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0532",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of reverse_cuthill_mckee_ordering has no type annotation",
+      "id": "d0533",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0534",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0535",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator Add on int and float",
+      "id": "d0536",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "only assignment to names is supported",
+      "id": "d0537",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'set'>",
+      "id": "d0538",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0539",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0540",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0541",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0542",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "the type of list is unknown",
+      "id": "d0543",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0544",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter pol of poly2herme has no type annotation",
+      "id": "d0545",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0546",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0547",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0548",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator Add on int and float",
+      "id": "d0549",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0550",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0551",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported type typing.Sequence[int]",
+      "id": "d0552",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0553",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0554",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0555",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0556",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported unary operator Not on list[int]",
+      "id": "d0557",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'set'>",
+      "id": "d0558",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0559",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0560",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0561",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter obj of as_number has no type annotation",
+      "id": "d0562",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0563",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0564",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter c of legder has no type annotation",
+      "id": "d0565",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0566",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0567",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0568",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0569",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0570",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unknown name PRESSURE_CONVERSION",
+      "id": "d0571",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0572",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0573",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'dict'>",
+      "id": "d0574",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0575",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0576",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0577",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0578",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0579",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0580",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0581",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0582",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0583",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, typing.Any]",
+      "id": "d0584",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0585",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter predict of manual_accuracy has no type annotation",
+      "id": "d0586",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0587",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0588",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement FunctionDef",
+      "id": "d0589",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0590",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0591",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0592",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "differences": {},
+      "id": "d0593",
+      "matched": 4,
+      "project": "algorithms",
+      "sha256": "df2b4bf00be8d8676ec085ba617eda0893698a573764655623b2a6696b4b06ad",
+      "status": "elaborated",
+      "typed": 4
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0594",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0595",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0596",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator Div on int and int",
+      "id": "d0597",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0598",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0599",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0600",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0601",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0602",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0603",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0604",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported type <class 'tuple'>",
+      "id": "d0605",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0606",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0607",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0608",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0609",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0610",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "differences": {},
+      "id": "d0611",
+      "matched": 1,
+      "project": "algorithms",
+      "sha256": "f73407b64ed93e3c3d45b19e19f2caab64bd18b3d7480dbc0fc25a7ade84aece",
+      "status": "elaborated",
+      "typed": 1
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported statement FunctionDef",
+      "id": "d0612",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0613",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0614",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0615",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter a of mask_rowcols has no type annotation",
+      "id": "d0616",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0617",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "assert does nothing under `python -O`; use `if` and `raise`",
+      "id": "d0618",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0619",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0620",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0621",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter off of hermline has no type annotation",
+      "id": "d0622",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0623",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported expression Dict",
+      "id": "d0624",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0625",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0626",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0627",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0628",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0629",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0630",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported expression Dict",
+      "id": "d0631",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0632",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0633",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0634",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0635",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0636",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0637",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter arr of odd_even_transposition has no type annotation",
+      "id": "d0638",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0639",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter obj of as_expr has no type annotation",
+      "id": "d0640",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0641",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0642",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, float]",
+      "id": "d0643",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported expression JoinedStr",
+      "id": "d0644",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0645",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, float]",
+      "id": "d0646",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0647",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0648",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0649",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported operator Sub on int and float",
+      "id": "d0650",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported unary operator Not on list[tuple[int, int]]",
+      "id": "d0651",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter G of write_weighted_edgelist has no type annotation",
+      "id": "d0652",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "external annotation",
+      "id": "d0653",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0654",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0655",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0656",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0657",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0658",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0659",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported operator Mult on list[int] and int",
+      "id": "d0660",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "only assignment to names is supported",
+      "id": "d0661",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter x of hermvander has no type annotation",
+      "id": "d0662",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0663",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0664",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter msg of deprecate_with_doc has no type annotation",
+      "id": "d0665",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported operator Mult on list[int] and int",
+      "id": "d0666",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0667",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0668",
+      "project": "pydantic",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0669",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0670",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter image of img_convolve has no type annotation",
+      "id": "d0671",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unknown name ASCII_UPPERCASE_START",
+      "id": "d0672",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0673",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, float]",
+      "id": "d0674",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0675",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0676",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0677",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0678",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0679",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0680",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter arr of print_array has no type annotation",
+      "id": "d0681",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0682",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported operator Mult on int and float",
+      "id": "d0683",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0684",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0685",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0686",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0687",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0688",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0689",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0690",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported type <class 'dict'>",
+      "id": "d0691",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0692",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0693",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0694",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported operator Div on int and int",
+      "id": "d0695",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0696",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0697",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "chained assignment is not supported",
+      "id": "d0698",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0699",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator BitAnd on int and int",
+      "id": "d0700",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported expression JoinedStr",
+      "id": "d0701",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter string of parse_memory has no type annotation",
+      "id": "d0702",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0703",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter style of set_default_printstyle has no type annotation",
+      "id": "d0704",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0705",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0706",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0707",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter c1 of hermesub has no type annotation",
+      "id": "d0708",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0709",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0710",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0711",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0712",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator LShift on int and int",
+      "id": "d0713",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported expression GeneratorExp",
+      "id": "d0714",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0715",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0716",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0717",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported subscript",
+      "id": "d0718",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "assert does nothing under `python -O`; use `if` and `raise`",
+      "id": "d0719",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0720",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0721",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported operator Mult on list[int] and int",
+      "id": "d0722",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0723",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported expression GeneratorExp",
+      "id": "d0724",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0725",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[str, list[tuple[str, int]]]",
+      "id": "d0726",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported unary operator Not on list[float]",
+      "id": "d0727",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0728",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "only assignment to names is supported",
+      "id": "d0729",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0730",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0731",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter module of set_module has no type annotation",
+      "id": "d0732",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0733",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Any",
+      "id": "d0734",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter m of findf90modules has no type annotation",
+      "id": "d0735",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0736",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0737",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter parser of pytest_addoption has no type annotation",
+      "id": "d0738",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0739",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0740",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0741",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0742",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0743",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0744",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0745",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0746",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported comparison Lt of float and int",
+      "id": "d0747",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0748",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 2,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0749",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0750",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0751",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "knapsack_with_example_solution has no return annotation",
+      "id": "d0752",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0753",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "unsupported statement Expr",
+      "id": "d0754",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0755",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0756",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0757",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0758",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0759",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type typing.Iterable[tuple[float, float]]",
+      "id": "d0760",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0761",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0762",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 3,
+      "diagnostic": "range with a step is not supported",
+      "id": "d0763",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 7,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0764",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "unsupported call sum(list[float])",
+      "id": "d0765",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 8,
+      "diagnostic": "unknown name KILOGRAM_CHART",
+      "id": "d0766",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type dict[int, list[int]]",
+      "id": "d0767",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0768",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0769",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0770",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0771",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0772",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unknown name N_POPULATION",
+      "id": "d0773",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter pymod of buildhooks has no type annotation",
+      "id": "d0774",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0775",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported operator FloorDiv on float and float",
+      "id": "d0776",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0777",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter parent of set_position has no type annotation",
+      "id": "d0778",
+      "project": "networkx",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0779",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 6,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0780",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 1,
+      "diagnostic": "parameter c1 of lagmul has no type annotation",
+      "id": "d0781",
+      "project": "numpy",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0782",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0783",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported comparison LtE of float and int",
+      "id": "d0784",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "keyword arguments are not supported",
+      "id": "d0785",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'tuple'>",
+      "id": "d0786",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0787",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "unsupported type <class 'list'>",
+      "id": "d0788",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0789",
+      "project": "numpy",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "nonliteral default",
+      "id": "d0790",
+      "project": "pydantic",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0791",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 5,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0792",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0793",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "annotation syntax",
+      "id": "d0794",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0795",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "decorators or generic parameters",
+      "id": "d0796",
+      "project": "networkx",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "external annotation",
+      "id": "d0797",
+      "project": "algorithms",
+      "status": "adapter rejection"
+    },
+    {
+      "cases": 4,
+      "diagnostic": "unsupported call (only len, abs, min, max, sum and @model functions of the module)",
+      "id": "d0798",
+      "project": "algorithms",
+      "status": "translator rejection"
+    },
+    {
+      "cases": 0,
+      "diagnostic": "parameter c of hermecompanion has no type annotation",
+      "id": "d0799",
+      "project": "numpy",
+      "status": "translator rejection"
+    }
+  ],
+  "seconds": 10.833,
+  "split": "dev",
+  "total": 800,
+  "typed": 15
+}

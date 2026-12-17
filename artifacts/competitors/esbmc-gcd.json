@@ -1,0 +1,23 @@
+{
+  "budget_seconds": 30,
+  "counts": {
+    "bounded failure": 1
+  },
+  "method": "esbmc",
+  "peak_rss_mib": 160.4,
+  "rows": [
+    {
+      "code": 1,
+      "diagnostic": "Building error trace",
+      "id": "p002",
+      "peak_rss_mib": 160.4,
+      "property": "uncaught exception: ZeroDivisionError",
+      "seconds": 2.43,
+      "sha256": "1f175e6d5bbcfaf7f456febe7d7896d88b5f2b1df91c35fe828a40f0dd7d6d3a",
+      "status": "bounded failure",
+      "unwind": 16
+    }
+  ],
+  "seconds": 2.43,
+  "split": "gcd"
+}
