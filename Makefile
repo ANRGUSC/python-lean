@@ -80,6 +80,7 @@ full:
 
 .PHONY: graphs
 graphs:
+	$(MAKE) bounds
 	$(MAKE) ledger
 	python -m pythonlean.dags --check
 	python -m venv .deps/dag-env
@@ -118,3 +119,9 @@ ledger:
 	lake build PyLean.Ledger PyLean.Hybrid
 	python -m pythonlean.ledger
 	cmp results/ledger/counts.json artifacts/ledger/counts.json
+
+.PHONY: bounds
+bounds:
+	lake build PyLean.Makespan
+	python -m pythonlean.makespan
+	cmp results/ledger/bounds.json artifacts/ledger/bounds.json

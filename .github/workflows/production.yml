@@ -3,6 +3,9 @@ on:
   workflow_dispatch:
   push:
     paths:
+      - pythonlean/verify.py
+      - pythonlean/scan_panel.py
+      - pythonlean/frontier.py
       - .github/workflows/production.yml
       - pythonlean/paired_count.py
       - pythonlean/production.py
@@ -47,12 +50,13 @@ jobs:
           version=$(cut -d: -f2 lean-toolchain)
           curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst" | tar --zstd -x -C "$RUNNER_TEMP"
           export PATH="$RUNNER_TEMP/lean-${version#v}-linux/bin:$PATH"
-          lake build PyLean.EscapeSpec PyLean.DerangementSpec PyLean.PackageContracts
+          lake build PyLean.EscapeSpec PyLean.DerangementSpec PyLean.PackageContracts PyLean.FoldText
           python -m pythonlean.production
           python -m pythonlean.frontier
           cmp artifacts/production/frontier.json results/production/frontier.json
           cmp artifacts/production/checks.json results/production/checks.json
           python -m pythonlean.paired_count
+          python -m pythonlean.scan_panel
       - uses: actions/upload-artifact@v4
         if: always()
         with:

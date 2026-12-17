@@ -1,0 +1,87 @@
+{
+  "oracle": [
+    1,
+    0,
+    1,
+    2,
+    9,
+    44,
+    265,
+    1854,
+    14833
+  ],
+  "runs": [
+    {
+      "method": "lean",
+      "mutant": false,
+      "peak_rss_mib": 953.4,
+      "rc": 0,
+      "seconds": 1.214,
+      "sha256": "e3338b7e158856c6e454b6b92ca5e31e6ed764afcee8ca84a7f115ee8be4e5a6",
+      "status": "verified"
+    },
+    {
+      "method": "nagini",
+      "mutant": false,
+      "peak_rss_mib": 961.4,
+      "rc": 1,
+      "seconds": 17.357,
+      "sha256": "a9db3e7eff02398ccda9015d98a58a320c435f3fcd645dbfedf5f67b41fa7801",
+      "status": "unproved"
+    },
+    {
+      "method": "esbmc",
+      "mutant": false,
+      "peak_rss_mib": 161.2,
+      "rc": 0,
+      "seconds": 1.181,
+      "sha256": "7c94e96647639310c59ed4290236264e2c08bd69518338b8f8a41e31f505b4fd",
+      "status": "bounded success"
+    },
+    {
+      "method": "nagini_while",
+      "mutant": false,
+      "peak_rss_mib": 770.0,
+      "rc": 0,
+      "seconds": 14.335,
+      "sha256": "0259465b8609a8447973f05dc9e664a4a1b0e7d875064c4b974d941e9956bd8a",
+      "status": "verified"
+    },
+    {
+      "method": "lean",
+      "mutant": true,
+      "peak_rss_mib": 953.4,
+      "rc": 1,
+      "seconds": 1.145,
+      "sha256": "625b5fe9cb44716c0a2293b6f7309bac639c09bcab08da7f41e090d2db6f07ce",
+      "status": "unproved"
+    },
+    {
+      "method": "nagini",
+      "mutant": true,
+      "peak_rss_mib": 840.9,
+      "rc": 1,
+      "seconds": 15.877,
+      "sha256": "688c149213d3e2d8364e54f8cabb10f5c483ff5e2b9d3f9f78e51516efb50964",
+      "status": "unproved"
+    },
+    {
+      "method": "esbmc",
+      "mutant": true,
+      "peak_rss_mib": 162.1,
+      "rc": 1,
+      "seconds": 1.041,
+      "sha256": "cbea9b2efabcfe15385a651fbbbd0a3efc52d4a87ad0db4c3e83339143329f6a",
+      "status": "bounded failure"
+    },
+    {
+      "method": "nagini_while",
+      "mutant": true,
+      "peak_rss_mib": 692.1,
+      "rc": 1,
+      "seconds": 14.395,
+      "sha256": "d716f73bc0b3d30f29e2ad41ea1a591586616a9d59dd687c46d2119479f4a65a",
+      "status": "unproved"
+    }
+  ]
+}

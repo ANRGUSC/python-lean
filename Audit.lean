@@ -196,3 +196,12 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Frontier.b1xaf0b7a074754bbe_preserves
 #print axioms PyLean.Frontier.b2x394305dc19398f3_preserves
 #print axioms PyLean.Frontier.b3xea23deb5643803b_preserves
+#print axioms PyLean.Ledger.beaten
+#print axioms PyLean.Ledger.below
+#print axioms PyLean.Ledger.present
+#print axioms PyLean.Ledger.two
+#print axioms PyLean.Ledger.ready
+#print axioms PyLean.Ledger.separate
+#print axioms PyLean.Ledger.eligible
+#print axioms PyLean.Ledger.releases
+#print axioms PyLean.Ledger.resumed
