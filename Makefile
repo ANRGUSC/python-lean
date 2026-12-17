@@ -93,6 +93,7 @@ graphs:
 evidence:
 	python -m pythonlean.refine --check
 	python -m pythonlean.refine --sweep --check
+	python -m pythonlean.supplement --check
 	python -m pythonlean.ablate --check
 	python -m pythonlean.textcert --check
 	python -m pythonlean.laws --check

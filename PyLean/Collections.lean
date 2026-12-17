@@ -114,4 +114,27 @@ theorem shared_rows (x y : Int) :
       resolve u (.ref 0) = .vec [y] := by
   exact ⟨rfl,rfl⟩
 
+
+/-- A materialized list uses the same compensated update as the generator.
+References inside a sum are outside this arithmetic fragment. -/
+def listSum (arg : E) : E := fun s => do
+  let v ← readE arg s
+  match v with
+  | .cells xs =>
+    let add (total : V × Float) (item : Cell) := match item with
+      | .ref _ => (.error "!nested sum" : Except String (V × Float))
+      | _ => compensated total item.unpack
+    let (a,c) ← xs.foldlM add (.i 0,0)
+    if let .f t := a then
+      if c != 0 && c.isFinite then return .f (t+c)
+    return a
+  | _ => intrinsic "sum" [v]
+
+theorem vector_sum_unchanged (arg : E) (s : S) (xs : List Int)
+    (h : readE arg s = .ok (.vec xs)) :
+    listSum arg s = call "sum" [arg] s := by
+  unfold listSum call
+  rw [List.mapM_cons, h]
+  rfl
+
 end PyLean.Py

@@ -1,14 +1,27 @@
 # From Python source to a checked claim
 
-## Three boundaries
+## Choose the proof boundary
+
+| Starting point | Command or proof | What the kernel establishes |
+|---|---|---|
+| Integer expression in a single definition | [textcert and laws](text.md) | The embedded string parses and agrees with independent integer semantics. A separate generator proposes polynomial expressions and finite differences. |
+| Scalar integer range reduction | [loopcert](text.md#certifying-scalar-loops-from-source-text) | The materialized reference fold and compiled streaming implementation agree, including errors. Selected prefix invariants also give value theorems. |
+| Existing function with effects | [extended](transfer.md) and [refine](refinement.md) | The command interpreter and compiled Lean target agree under common primitive contracts. Source elaboration remains trusted. |
+| SAGA scheduler | [Whole HEFT and five dispatch policies](whole.md) | Complete modeled schedules satisfy safety, coverage and local objectives under the stated premises. Python graph adapters and timing models remain outside the theorem. |
+
+For a new claim, record the source span, observable result, admissible inputs, resource assumptions and mathematical postcondition. A theorem about the wrong input model can be true while the observed Python behavior differs. See the [comparison protocol](competitors.md) for examples of distinct endpoints.
+
+## Three boundaries in the general compiler
 
 1. **Python to the command model.** [The elaborator](../pythonlean/compiler.py) uses CPython's AST. It produces a Lean module with initial state, body and observation. Its closed-world assumptions, translations of builtins and representation of the heap are trusted. Source hashes, negative tests and comparisons against CPython reduce the risk of a wrong projection. They do not prove the frontend faithful.
 2. **Commands to functions.** [The interpreter](../PyLean/Compiler.lean) executes commands by syntax recursion. The compiler fuses sequences into continuations, specializes branches and replaces repeated execution by a list fold. The theorem `correctness` quantifies over every state, continuation and command. `link` lifts the equality through recursive calls by induction on fuel. Each accepted routine specializes this theorem to its own generated term. Source and target share primitive state operations including expression evaluation. Changing the meaning of a primitive on both sides can leave every certificate valid.
 3. **Behavior to mathematics.** State the property without calling the implementation to define correctness. Prove it for one side, then rewrite through the generated certificate. For example [Applications](../PyLean/Applications.lean) proves a nonnegative triangular-number recurrence, signum's integer range, nonnegative powers at sufficient depth, and exhaustion for every finite depth on negative exponents. [HEFT](../PyLean/Patched.lean) minimizes over *all* feasible starts. The [scalar adapter](../pythonlean/pure.py) instead cross-checks a separate translator with a reflected syntax tree for integer polynomials.
 
-The project audit checks [56 declarations](../artifacts/extended-axioms.txt). The only permitted axiom dependencies are Lean's standard `propext`, `Quot.sound` and `Classical.choice`. Generated corpus modules print their own dependencies and the runner checks each report. Kernel replay covers project modules. Lean elaborates generated corpus files directly. Compiled execution additionally trusts Lean's code generator, runtime and I/O.
+The project audit checks [165 declarations](../artifacts/transfer-axioms.txt). The [original audit](../artifacts/extended-axioms.txt) covered 56. The only permitted axiom dependencies are Lean's standard `propext`, `Quot.sound` and `Classical.choice`. Generated corpus modules print their own dependencies and the runner checks each report. Kernel replay covers project modules. Lean elaborates generated corpus files directly. Compiled execution additionally trusts Lean's code generator, runtime and I/O.
 
-## The executable fragment
+## The executable fragment in the original 120-routine study
+
+This table describes the earlier compiler. The [frozen extension](transfer.md) adds selected loop control, handlers, strings, filtering and helper links. [Post-evaluation work](refinement.md) adds mixed lists, row updates, further floating-point operations and streamed reductions. Check the version used in each claim.
 
 | Area | Modeled behavior | Required restrictions |
 | --- | --- | --- |
@@ -43,9 +56,9 @@ ETF's ready-node order and PEFT's processor order are taken from the observed Py
 
 ## Reused work and alternatives
 
-* [PastaLean](https://github.com/siddhartha-gadgil/PastaLean/tree/cb7bae468344cf75178723e8fdf02c96ab4e3218) supplies JSON syntax and annotations. We reuse this frontend for HEFT and the polynomial path. The full backend uses another Lean toolchain and Mathlib. Its proof success is unmeasured here.
+* [PastaLean](https://github.com/siddhartha-gadgil/PastaLean/tree/cb7bae468344cf75178723e8fdf02c96ab4e3218) supplies JSON syntax and annotations. We reuse this frontend for HEFT and the polynomial path. The full backend uses another Lean toolchain and Mathlib. The [full backend experiment](competitors.md#common-elaboration-endpoint) measures elaboration. It makes no claim about proof success.
 * [Leanfran](https://github.com/conao3/lean-leanfran/tree/6a3027e41fe2cdf86f70692b8a36e4648aff955a) provides an independent typed translator and executable primitive definitions. We use its translator for scalar certificates and elaborate its benchmark output with its own Py library.
 * [PySem](https://arxiv.org/abs/2612.07467) informed the separation of state, exceptional outcomes and explicit semantic assumptions. We did not identify a reusable pinned executable for this setup. There is no refinement theorem to PySem.
 * [Stanford Lean Club](https://github.com/StanfordLeanClub/software-verification) and [LeanCert](https://docs.leancert.io/python/reference/public-api/) motivate separate differential checks and evidence provenance. No proof result from these systems is imported.
 
-The next trust reduction would verify a typed expression frontend against a separate syntax-directed semantics. Independent reference execution for heap effects and a proof for the full float conversion would address two other important gaps.
+The integer expression and reduction routes give a limited source-to-target proof. Extending that proof to aliased objects, dynamic bindings and correctly rounded floating-point arithmetic remains open.

@@ -45,6 +45,14 @@ class RefinementTests(unittest.TestCase):
         self.assertEqual(encode_nested([1, -0.0, "A"]), "m[i1,f9223372036854775808,s[65]]")
         self.assertNotEqual(encode_nested([1, -0.0]), encode_nested([1, 0.0]))
 
+    def test_supplement(self):
+        data = json.loads((ARCHIVE.parent / "supplement.json").read_text())
+        rows = list(data["observations"].values())
+        self.assertEqual(sum(r["extra"] for r in rows), 26)
+        self.assertEqual(len(rows), 70)
+        self.assertEqual(sum(r["expected"] != r["before"] for r in rows), 4)
+        self.assertTrue(all(r["after"] == r["expected"] for r in rows))
+
     def test_preserve_all_failed_examples(self):
         original = set()
         for split in ("dev", "eval", "humaneval"):

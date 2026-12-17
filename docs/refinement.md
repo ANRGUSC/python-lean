@@ -37,3 +37,11 @@ lake env lean /tmp/Distance.lean
 
 The module defines `extracted` and a proof `extracted_preserves` quantified over call depth. The default iteration limit is 1,024. Set `--limit N` to choose a different positive limit. Equal internal cutoffs on both sides still satisfy the theorem. The elaborator, binding decisions and modeled primitives remain external to this compiler theorem. To start with a literal Python string and a separate interpreter, see the [exact integer fragment](text.md).
 
+
+## Closing the replay gaps on the evaluation certificates
+
+Three of the 25 evaluation certificates had no literal, full-arity calls. Examples used local variables, assertions or arithmetic inside the arguments. After evaluation we supplied twelve inputs for totient, eight for Karatsuba and six for the harmonic progression, including a zero starting value and a zero denominator. These directed inputs are additional to the frozen 2,585 probes.
+
+The first repair pass matched 22 of those 26. Four successful float sums in the harmonic series returned an internal unsupported-operation marker in Lean. The [current compiler](../pythonlean/refine.py) handles numeric lists with the same compensated step as generator sums. The [integer preservation lemma](../PyLean/Collections.lean) proves this dispatch leaves the previous sum unchanged when the argument evaluates to an integer vector. Imported floating-point semantics remain external.
+
+The [supplement](../artifacts/supplement.json) preserves the old and new outcomes. The [driver](../pythonlean/supplement.py) compares code generation for all 194 prior certificates and rechecks the nine changed programs as well as the three formerly unprobed programs, allowing for overlap. All 26 additional calls and all 44 affected original calls matched after the change. Run `python -m pythonlean.supplement --check` to reproduce the comparisons. The standalone `--emit` command uses this latest implementation. The original follow-up commands retain the first repair pass so their archived digests remain reproducible.

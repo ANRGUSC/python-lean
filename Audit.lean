@@ -166,3 +166,4 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Text.Fold.sumTo_preserves
 #print axioms PyLean.Text.Fold.sumTo_value
 #print axioms PyLean.Text.Fold.sumTo_target
+#print axioms PyLean.Py.vector_sum_unchanged

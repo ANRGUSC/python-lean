@@ -20,6 +20,10 @@ class Matched(unittest.TestCase):
         data = json.loads(ARCHIVE.read_text())
         local = json.loads(ARCHIVE.with_name("paired-local.json").read_text())
         self.assertEqual(verdicts(data), verdicts(local))
+        balanced = json.loads(ARCHIVE.with_name("paired-balanced.json").read_text())
+        self.assertEqual(verdicts(data), verdicts(balanced))
+        self.assertEqual(balanced["cpu_count"], 2)
+        self.assertEqual(balanced["sampled_rss_limit_mib"], 2048)
         self.assertEqual(data["budget_seconds"], 30)
         by_key = {(r["name"], r["mutant"], r["method"]): r for r in data["runs"]}
         self.assertEqual(len(by_key), 16)

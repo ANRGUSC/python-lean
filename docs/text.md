@@ -56,3 +56,26 @@ The [four additional exact definitions](../PyLean/Laws.lean) come from two devel
 * In the priority queue used by Prim’s algorithm, both child indices exceed their nonnegative parent, they are consecutive, and applying the original parent function to either returns the parent. This composition holds for all nonnegative indices in the exact source semantics and for the three compiled functions. The proof makes no claim about the rest of either algorithm.
 
 Run `python -m pythonlean.laws --check` to verify the source selection and regeneration, then `lake build PyLean.IndexContracts` to check the proofs. This is a directed study on known programs, separate from the eight contracts in the [synthesis experiment](synth.md).
+
+## Certifying scalar loops from source text
+
+The [loop grammar and simulation](../PyLean/FoldText.lean) add an exact-source route for an isolated positional integer function. A single accumulator is initialized from a pure expression. A loop over range(1, n + 1) uses one augmented arithmetic assignment. The function returns that accumulator. An optional preceding guard raises ValueError on negative inputs. Index, parameter and accumulator must be pairwise distinct. The parser rejects shadowing of range and unsupported updates. It accepts the existing integer expression language, including division by zero and lazy branches, for initialization and update expressions. It requires spaces around the assignment operators. No external execution limit appears in the theorem.
+
+```sh
+lake build PyLean.FoldText
+cat >/tmp/reduction.py <<'PY'
+def total(n: int) -> int:
+    acc = 0
+    for i in range(1, n + 1):
+        acc += i
+    return acc
+PY
+python -m pythonlean.loopcert /tmp/reduction.py >/tmp/Reduction.lean
+lake env lean /tmp/Reduction.lean
+```
+
+The kernel re-parses the literal string. The source semantics folds a materialized mathematical range using the independent expression interpreter. The target uses tail recursion and calls the compiled initializer and update. A simulation lemma generalizes over index, length and current accumulator. It transfers a failed update as well as a successful continuation. The proof of termination uses structural recursion on remaining length. This model assumes unbounded integers and sufficient resources in the Python execution environment.
+
+A generic induction rule accepts a candidate value after k iterations, a base case, and an obligation for each step k < n. The [generator](../pythonlean/loopcert.py) recognizes two templates, product and sum of consecutive integers. Other accepted bodies receive preservation only. The [committed examples](../PyLean/FoldExamples.lean) include a source-locked factorial from [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python/blob/9059f70e80e3be3c987b9e7c20d63f5053b0d440/data_structures/binary_tree/number_of_possible_binary_trees.py), and a summation fixture. The factorial of any nonnegative input satisfies the independently specified product recurrence and is positive. Every negative input raises ValueError. The second example has the closed form 2·sum(n) = n·(n+1) on naturals. The application results transfer to the compiled functions through the preservation proofs.
+
+The [regression test](../tests/test_loopcert.py) compares all inputs from −10 through 100 plus 300 and 512 against CPython, checking successful values independently against math.factorial. It changes the loop bound in another source and requires the kernel to reject the old translation. These are directed tests on known cases. Rebuild with `python -m pythonlean.loopcert --check` and `lake build PyLean.FoldExamples`.

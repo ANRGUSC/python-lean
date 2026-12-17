@@ -12,7 +12,7 @@ Python–Lean takes an existing Python function, expresses its behavior as a sta
 
 [Research paper](paper/Python-Lean-Transfer.pdf) · [LaTeX source](paper/Python-Lean-Transfer.tex) · [Program explorer](https://anrgusc.github.io/python-lean/) · [Reproducibility guide](docs/transfer.md) · [Comparison protocols](docs/competitors.md)
 
-We froze 1,000 public functions from four projects before optimization. The wider compiler checked **25 of 200** held-out command translations. **18 of 200** matched every available probe. No held-out production library routine received a certificate. The principal barriers are Python binding, dynamic containers, decorators and missing library semantics. We have no evidence for a 95% coverage claim or an overall lead over the alternatives.
+We froze 1,000 public functions from four projects before optimization. The wider compiler checked **25 of 200** held-out command translations. **18 of 200** matched every available probe. None of the 76 held-out production library routines received a certificate or contributed a literal call. The principal barriers are Python binding, dynamic containers, decorators and missing library semantics. We have no evidence for a 95% coverage claim or an overall lead over the alternatives.
 
 | Population | Earlier certificates | Extended certificates | Extended routines matching all probes | Matched / executed / available calls |
 |---|---:|---:|---:|---:|
@@ -20,12 +20,14 @@ We froze 1,000 public functions from four projects before optimization. The wide
 | Held out, 200 | 17 | 25 | 18 | 103 / 113 / 316 |
 | HumanEval canonical solutions, 164 | 49 | 69 | 59 | 391 / 407 / 1,007 |
 
-* [Source strings](docs/text.md) now enter a restricted Lean parser, an independently defined integer interpreter and the command compiler. Nine exact definitions include a [grid key and a heap index family](PyLean/IndexContracts.lean). The new [polynomial generator](pythonlean/laws.py) infers and proves finite differences on source strings. The general compiler still trusts its frontend.
+* [Source strings](docs/text.md) now enter a restricted Lean parser, an independently defined integer interpreter and the command compiler. Eleven exact definitions include a [factorial loop without fuel](PyLean/FoldExamples.lean), a [grid key and a heap index family](PyLean/IndexContracts.lean). The new [polynomial generator](pythonlean/laws.py) infers and proves finite differences on source strings. The general compiler still trusts its frontend.
 * [Synthesis](docs/synth.md) uses Property Scout, Stateright and Z3. Lean checked all eight learned contracts in two selected families. A wrong XOR coefficient failed. A separate [halving proof](PyLean/SynthPower.lean) derives an explicit recursion budget.
 * [Pydantic](PyLean/NameContracts.lean) supplies two real name predicates. The Lean model proves disjointness on arbitrary strings. A separate replay covers 682 calls. [Rounding](PyLean/Rounding.lean) proves a half-unit error bound and even ties against a decoded binary rational.
 * [Baselines](docs/competitors.md) include Leanfran, PastaLean, Nagini, ESBMC and a [separate agent](docs/independent.md). On [four matched integer specifications](docs/competitors.md#matched-integer-specifications), Nagini and Python–Lean both proved all four and accepted no false mutants. [Raw evidence](artifacts/transfer/) includes every rejection and disagreement.
 
-**After evaluation** we used the 36 recorded differences to improve float operations, recursion, aliasing, mixed lists, matrix writes and streaming reduction. [All 860 formerly executed calls now match](docs/refinement.md), including prior failures. The other 1,725 available calls were outside this replay. This is regression evidence on known inputs. The frozen coverage and fidelity estimates above remain unchanged.
+**Comparable translation endpoint.** On the same 200 functions, [PastaLean elaborated 52 definitions, Python–Lean 37 and Leanfran one](docs/competitors.md#common-elaboration-endpoint). Of the first two systems, 29 definitions overlap. Elaboration alone establishes neither Python agreement nor the intended application property. The 25 Python–Lean certificates above also passed a domain gate.
+
+**After evaluation** we used the 36 recorded differences to improve float operations, recursion, aliasing, mixed lists, matrix writes and streaming reduction. [All 860 formerly executed calls now match](docs/refinement.md), including prior failures. The other 1,725 available calls were outside this replay. A [supplement](artifacts/supplement.json) adds 26 directed calls on the three evaluation certificates without probes and records four further differences, all fixed. This is regression evidence on known inputs. The frozen coverage and fidelity estimates above remain unchanged.
 
 ## HEFT on whole graphs
 
@@ -79,7 +81,7 @@ make full
 To translate a new function after setup and build, run
 
 ```sh
-python -m pythonlean.compiler examples/effects.py post > /tmp/Post.lean
+python -m pythonlean.refine --emit examples/effects.py post > /tmp/Post.lean
 lake env lean /tmp/Post.lean
 ```
 

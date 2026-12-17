@@ -162,3 +162,4 @@
 'PyLean.Text.Fold.sumTo_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PyLean.Text.Fold.sumTo_value' depends on axioms: [propext, Classical.choice, Quot.sound]
 'PyLean.Text.Fold.sumTo_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PyLean.Py.vector_sum_unchanged' depends on axioms: [propext, Classical.choice, Quot.sound]

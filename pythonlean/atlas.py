@@ -10,7 +10,7 @@ def load(name):
 
 
 def build():
-    data = {"paired": load("paired-laws")["runs"]}
+    data = {"paired": load("paired-balanced")["runs"]}
     sweep = load("sweep")
     data["repaired"] = sweep["repaired"]
     data["replayed"] = sweep["rerun"]

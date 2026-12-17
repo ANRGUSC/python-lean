@@ -166,6 +166,25 @@ class Refined(Extended):
         return super().bin(op, x, y)
 
 
+class Current(Refined):
+    """Keep the earlier repair pass separately reproducible."""
+
+    def expr(self, n):
+        if (
+            isinstance(n, ast.Call)
+            and self.symbol(n.func) == "sum"
+            and not n.keywords
+            and len(n.args) == 1
+            and not isinstance(n.args[0], ast.GeneratorExp)
+        ):
+            original = super().expr(n)
+            prefix = '(call "sum" ['
+            if original.startswith(prefix) and original.endswith("])"):
+                return f"(listSum {original[len(prefix) : -2]})"
+            return original
+        return super().expr(n)
+
+
 def encode_nested(x):
     if type(x) is list and not all(type(i) is int for i in x):
         return "m[" + ",".join(map(encode_nested, x)) + "]"
@@ -296,7 +315,7 @@ if __name__ == "__main__":
             p.error("--emit requires a positive limit and cannot replay a benchmark")
         path, name = args.emit
         tree = ast.parse(Path(path).read_bytes())
-        print(HEADER + Refined(tree, select(tree, name), args.limit or 1024).generate("extracted"))
+        print(HEADER + Current(tree, select(tree, name), args.limit or 1024).generate("extracted"))
         raise SystemExit
     if args.limit is not None:
         p.error("--limit applies only to --emit")
