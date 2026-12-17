@@ -229,7 +229,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--saga", type=Path, required=True)
     parser.add_argument("--check", action="store_true")
-    parser.add_argument("--stage", choices=("all", "python", "policies"), default="all")
+    parser.add_argument("--stage", choices=("all", "python", "policies", "finite"), default="all")
     args = parser.parse_args()
     if os.environ.get("PYTHONHASHSEED") != "0":
         os.execve(
@@ -238,10 +238,32 @@ def main():
             {**os.environ, "PYTHONHASHSEED": "0"},
         )
     lib = load(args.saga)
+    if args.stage == "finite":
+        # PySMT invokes native Z3. Run these controls without a sampling thread
+        # or solver objects left over from the infinite-bandwidth profile.
+        print(json.dumps(finite_control(lib), allow_nan=False))
+        return
     if args.stage in ("all", "python"):
         with measure() as resources:
             rows, witnesses, times = run(lib)
-            finite = finite_control(lib)
+            child = subprocess.run(
+                [
+                    sys.executable,
+                    "-X",
+                    "faulthandler",
+                    "-m",
+                    "pythonlean.dags_suite",
+                    "--stage",
+                    "finite",
+                    "--saga",
+                    str(args.saga),
+                ],
+                stdout=subprocess.PIPE,
+                text=True,
+                check=True,
+                timeout=850,
+            )
+            finite = json.loads(child.stdout)
         verify_smt(finite, args.check)
         verify("suite.json", dict(revision=LOCK["pr75"]["revision"], schedulers=rows), args.check)
         verify("witnesses.json", witnesses, args.check)

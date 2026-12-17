@@ -86,7 +86,7 @@ graphs:
 	git init -q .deps/dag-saga
 	git -C .deps/dag-saga fetch --depth=1 https://github.com/ANRGUSC/saga.git e48e9aef4064147afcd5777f4fd99821eca8a434
 	git -C .deps/dag-saga checkout -q --detach FETCH_HEAD
-	.deps/dag-env/bin/python -m pythonlean.dags_suite --saga .deps/dag-saga --check
+	.deps/dag-env/bin/python -X faulthandler -m pythonlean.dags_suite --saga .deps/dag-saga --check
 	.deps/dag-env/bin/python -m pythonlean.dags_nested --saga .deps/dag-saga --check
 
 .PHONY: evidence transfer

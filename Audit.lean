@@ -116,3 +116,6 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Names.disjoint
 #print axioms PyLean.Names.d0625_preserves
 #print axioms PyLean.Names.d0655_preserves
+#print axioms PyLean.Py.integer_round_correct
+#print axioms PyLean.Py.round_nan
+#print axioms PyLean.Py.round_infinity
