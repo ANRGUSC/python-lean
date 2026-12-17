@@ -31,13 +31,14 @@ function selectSplit(value){
   }
   $("runtime").textContent="Extended · "+t.seconds.toFixed(2)+" s · "+t.peak_rss_mib+" MiB peak RSS";
   $("calls").textContent=m.matched+" of "+m.run+" executed calls matched across "+m.calls+" available probes. "+(m.run-m.matched)+" calls differed or reached a model limit. "+(m.certified-m.tested)+" certified functions had no replay."+(value==="humaneval"?" These are literal examples from canonical solutions, separate from the official test suite.":"");
+  $("coverage").textContent="Elaborated definitions only · PastaLean "+rows.filter(x=>x[10]==="elaborated").length+", Python–Lean "+rows.filter(x=>x[11]).length+", Leanfran "+rows.filter(x=>x[8]).length+" of "+rows.length+". Only "+m.certified+" Python–Lean definitions passed the separate domain gate.";
   $("project").replaceChildren(new Option("All projects",""),...[...new Set(rows.map(x=>x[1]))].sort().map(k=>new Option(k,k)));
   $("query").value="";$("filter").value="all";filter();
 }
 function filter(){
   const q=$("query").value.toLowerCase(), project=$("project").value, f=$("filter").value;
-  shown=study[split].rows.filter(([id,pr,n,reject,total,run,ok,,lean])=>{
-    const keep={all:true,cert:!reject,miss:run>ok,clean:ok===total&&total>0,none:!run&&!reject,rejected:!!reject,only:!!reject&&lean};
+  shown=study[split].rows.filter(([id,pr,n,reject,total,run,ok,,lean,,backend,emitted])=>{
+    const keep={all:true,cert:!reject,miss:run>ok,clean:ok===total&&total>0,none:!run&&!reject,rejected:!!reject,only:!!reject&&lean,pasta:backend==="elaborated"&&!emitted,ours:backend!=="elaborated"&&emitted,both:backend==="elaborated"&&emitted};
     return keep[f]&&(!project||pr===project)&&(id+" "+n+" "+reject).toLowerCase().includes(q);
   });
   page=0;render();
@@ -45,27 +46,28 @@ function filter(){
 function render(){
   $("grid").replaceChildren();
   const first=page*PAGE;
-  for(const [id,pr,n,reject,total,run,ok,old,lean,pasta] of shown.slice(first,first+PAGE)){
+  for(const [id,pr,n,reject,total,run,ok,old,lean,pasta,backend,emitted] of shown.slice(first,first+PAGE)){
     const r=node("tr",""),cell=node("td",""),button=node("button",n);
     button.onclick=()=>{
       $("subject").textContent=n;
       $("detail").textContent=id+" · "+pr+" · "+(reject?"Rejected — "+reject:"Compiler theorem checked. "+ok+" matches in "+run+" executions from "+total+" inputs.")+" Earlier compiler "+(old?"accepted.":"did not accept.");
+      $("detail").textContent+=" PastaLean frontend "+(pasta?"retained the name":"did not retain the name")+". Backend result · "+backend+". Python–Lean definition "+(emitted?"elaborated.":"did not elaborate.");
       const ws=study[split].witnesses.filter(w=>w.probe.startsWith(id+"."));
       $("trace").textContent=ws.map(w=>w.probe+"   "+JSON.stringify(w.args)+"\nPython  "+w.python+"\nLean    "+w.lean+(study.repaired.includes(w.probe)?"\nLater replay    matched after refinement":"")).join("\n\n");
       $("trace").hidden=ws.length===0;
       document.querySelector("dialog").showModal();
     };
     cell.append(button,node("div",id+" · "+pr));
-    r.append(cell,node("td",reject?"Rejected":"Certificate",reject?"":"good"),
+    r.append(cell,node("td",reject?(emitted?"Outside domain":"Rejected"):"Certificate",reject?"":"good"),
       node("td",reject?"—":!run?"No replay":ok+" / "+total,run>ok?"bad":""),
-      node("td",lean?"Elaborated":"—"),node("td",pasta?"Named IR":"—"));
+      node("td",lean?"Elaborated":"—"),node("td",backend==="elaborated"?"Elaborated":pasta?"IR only":"—"));
     $("grid").append(r);
   }
   $("count").textContent=shown.length?(first+1)+"–"+Math.min(first+PAGE,shown.length)+" of "+shown.length:"No programs match";
   $("prev").disabled=!page;$("next").disabled=first+PAGE>=shown.length;
 }
 $("download").onclick=()=>{
-  const csv=["id,project,name,rejection,probes,replayed,matched,earlier_cert,leanfran_elaborated,pasta_named_ir",...shown.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(","))].join("\r\n");
+  const csv=["id,project,name,rejection,probes,replayed,matched,earlier_cert,leanfran_elaborated,pasta_named_ir,pasta_backend,transfer_elaborated",...shown.map(r=>r.map(v=>'"'+String(v).replaceAll('"','""')+'"').join(","))].join("\r\n");
   const a=node("a","");a.href=URL.createObjectURL(new Blob([csv],{type:"text/csv"}));a.download=split+"-programs.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);
 };
 $("next").onclick=()=>{page++;render()};
