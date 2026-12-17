@@ -32,6 +32,14 @@
 <div class="pages"><span id="count" aria-live="polite"></span><button id="prev">← Back</button><button id="next">Next →</button></div>
 <aside>Select a function to inspect its recorded failure or result. Leanfran checks elaboration. PastaLean checks named intermediate representations. Dashes mark an endpoint the adapter did not reach. <a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/competitors.md">Comparison protocol ↗</a></aside>
 <dialog><form method="dialog"><button>Close ×</button></form><h3 id="subject"></h3><p id="detail"></p><pre id="trace"></pre></dialog></section>
+<section id="paired">
+<small>Matched verification &nbsp; / &nbsp; Four development functions</small>
+<h2>The same integer contracts in two tools</h2>
+<p>Both verifiers proved four correct specifications. Neither accepted a variant that shifts the result by one. Choose a function to see the shared mathematical condition and the cost of each check.</p>
+<label for="goal">Function &nbsp;</label><select id="goal"></select>
+<p id="clause"></p>
+<div class="scroll"><table><thead><tr><th>Tool</th><th>True contract</th><th>False variant</th><th>Time for true</th><th>Peak for true</th></tr></thead><tbody id="pairdata"></tbody></table></div>
+<aside>Each run starts a fresh verifier with a 30-second budget. The true specification characterizes the integer result z. The false variant substitutes z + 1 for z. Timing includes startup. Four selected functions cannot establish a general speed ranking. <a href="https://github.com/ANRGUSC/python-lean/blob/main/docs/competitors.md#matched-integer-specifications">Protocol and original records ↗</a></aside></section>
 <section id="saga"><small>02 &nbsp; / &nbsp; SAGA</small><h2>One forbidden processor can stop HEFT</h2>
 <p>For every unplaced task, the original model requires all processors to be eligible. The patch needs at least one. This result assumes a well-formed DAG, a safe starting schedule and exact timing.</p>
 <div class="pair" id="graphs"></div>
@@ -39,6 +47,10 @@
 <p>Both HEFT revisions move task 1 to the other processor to finish it at tick 6. Its output then takes three ticks to reach task 3. Keeping both branches together finishes the graph earlier.</p>
 <div id="chart"></div>
 <aside>Four tasks, two processors. Task 0 feeds tasks 1 and 2, which both feed task 3. The Lean witness proves feasibility at 8 and a HEFT makespan of 10. <a href="https://github.com/ANRGUSC/python-lean/blob/main/PyLean/DagWitness.lean">Inspect the proof ↗</a></aside>
+<details><summary>Five more proofs for complete schedules</summary>
+<p>Lean proves that five models produce valid schedules and minimize their local objectives when each new placement follows earlier bookings on the same processor. MCT minimizes finish, MST start, MET duration and OLB processor availability. These four proofs require unrestricted placement. FastestNode filters first and needs one eligible processor per task.</p>
+<p>On a one-task graph, the first processor is forbidden and ties the second. All four unfiltered scans fail. FastestNode finishes at time one. Lean checks the witness and the general composition theorem. Mapping Python objects and times to the graph remains trusted.</p>
+<a href="https://github.com/ANRGUSC/python-lean/blob/main/PyLean/DispatchWhole.lean">Read the proof ↗</a></details>
 <details><summary>Inspect bounded runs for all 39 scheduler classes</summary>
 <p>Valid schedules out of 26 per deterministic profile. Some schedulers ignore optional inputs. A failed probe need not violate the published contract. Stochastic results use 52 trials per transfer model.</p>
 <div class="scroll"><table><thead><tr><th>Scheduler</th><th>Plain</th><th>Release</th><th>Pinned</th><th>Resume</th></tr></thead><tbody id="matrix"></tbody></table></div>

@@ -101,3 +101,20 @@ for(const [target,data,cap] of [["matrix",study.suite,26],["stochastic",study.sa
     $(target).append(row);
   }
 }
+
+const goal=$("goal");
+for(const f of new Set(study.paired.map(r=>r.name))) goal.add(new Option(f,f));
+goal.onchange=()=>{
+  const rows=study.paired.filter(r=>r.name===goal.value);
+  $("clause").replaceChildren(node("code",rows[0].spec),node("span"," · "+rows[0].observations+" directed Python calls"));
+  $("pairdata").replaceChildren();
+  for(const [id,name] of [["lean","Python–Lean"],["nagini","Nagini"]]){
+    const pos=rows.find(r=>r.method===id&&!r.mutant);
+    const neg=rows.find(r=>r.method===id&&r.mutant);
+    const tr=node("tr","");
+    tr.append(node("td",name),node("td",pos.status,"good"),node("td",neg.status),
+      node("td",pos.seconds.toFixed(3)+" s"),node("td",pos.peak_rss_mib.toFixed(1)+" MiB"));
+    $("pairdata").append(tr);
+  }
+};
+goal.onchange();
