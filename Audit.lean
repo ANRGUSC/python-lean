@@ -167,3 +167,6 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Text.Fold.sumTo_value
 #print axioms PyLean.Text.Fold.sumTo_target
 #print axioms PyLean.Py.vector_sum_unchanged
+
+#print axioms PyLean.Py.dispatch_exact
+#print axioms PyLean.Py.short_circuit

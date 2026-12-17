@@ -1,0 +1,69 @@
+name: Blind package transfer
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/blind.yml
+      - pythonlean/blind.py
+      - pythonlean/packages.py
+      - PyLean/Packages.lean
+
+permissions:
+  contents: read
+
+jobs:
+  comparison:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {method: current, split: all}
+          - {method: packages, split: all}
+          - {method: leanfran, split: all}
+          - {method: py2lean, split: '0'}
+          - {method: py2lean, split: '1'}
+          - {method: py2lean, split: '2'}
+          - {method: py2lean, split: '3'}
+    runs-on: ubuntu-24.04
+    timeout-minutes: ${{ matrix.method == 'py2lean' && 300 || 35 }}
+    env:
+      METHOD: ${{ matrix.method }}
+      PYTHONHASHSEED: '0'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Resolve source pins and run harness regression tests
+        run: |
+          mkdir -p results/competitors
+          sha256sum -c artifacts/competitors/frozen.sha256
+          python -m pip install -r requirements.txt
+          python -m pythonlean.compet_setup
+          python -m unittest discover -s tests -p test_competitors.py
+      - name: Install the selected Lean toolchain
+        run: |
+          if [ "$METHOD" = py2lean ]; then cd .deps/PastaLean; fi
+          version=$(cut -d: -f2 lean-toolchain)
+          url="https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst"
+          curl -fsSL --retry 3 "$url" | tar --zstd -x -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/lean-${version#v}-linux/bin" >> "$GITHUB_PATH"
+      - name: Build the complete PastaLean backend and runtime
+        if: matrix.method == 'py2lean'
+        working-directory: .deps/PastaLean
+        run: |
+          set -o pipefail
+          { lean --version && lake exe cache get && lake build; } 2>&1 | tee "$GITHUB_WORKSPACE/results/competitors/build.log"
+          test -x .lake/build/bin/py2lean
+      - name: Elaborate every declaration and check every generated certificate
+        run: |
+          if [ "$METHOD" = packages ] || [ "$METHOD" = current ]; then lake build PyLean.Packages; fi
+          python -m pythonlean.blind "$METHOD" "${{ matrix.split }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: blind-${{ matrix.method }}-${{ matrix.split }}
+          path: results/blind
+          if-no-files-found: error
