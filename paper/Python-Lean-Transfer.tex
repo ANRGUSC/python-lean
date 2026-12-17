@@ -23,7 +23,7 @@
  pdfauthor={Python-Lean research draft},pdfdisplaydoctitle=true}
 \urlstyle{same}
 \newcommand{\repo}{https://github.com/ANRGUSC/python-lean}
-\newcommand{\rev}{4b3782c88571d042f75fad2275143d03fad64bc4}
+\newcommand{\rev}{a6d364c33a769a59ebd19b3526db53ac1fbc9947}
 \newcommand{\file}[2]{\href{\repo/blob/\rev/#1}{#2}}
 \newcommand{\dashurl}{https://anrgusc.github.io/python-lean/}
 \newcommand{\src}[1]{\texttt{#1}}
@@ -73,7 +73,7 @@
 \emphhead{Abstract}
 A Python scheduler can abort even when a feasible placement is available. We characterize exactly when this happens in a model of SAGA's HEFT implementation. Assuming well-formed graphs, positive durations and exact timing, the original loop succeeds precisely when every unplaced task can run on every processor. Filtering by eligibility before querying finish times reduces the requirement to one eligible processor per task. Lean also verifies a four-task example in which both versions finish at time 10 although a feasible schedule finishes at 8. These results concern a formal scheduling model. We measure its agreement with Python on 1,094 graphs per revision and identify the remaining correspondence obligations.
 
-Python--Lean also checks transformations of existing functions. On a file-disjoint evaluation of 200 functions, 25 received a compiler certificate and 18 matched all their recorded examples. No production library function in the evaluation split received a certificate. For a smaller integer language, a separate parser and interpreter in Lean connect proofs to exact source strings. We distinguish these endpoints throughout so that a proof of the compiler cannot be mistaken for a proof of the application.
+Of 200 file-disjoint evaluation functions, Python--Lean certified 25 command translations and matched every recorded example for 18. No production library function in that split received a certificate. At the weaker definition-elaboration endpoint, PastaLean led with 52, followed by Python--Lean with 37 and Leanfran with one. A separate integer semantics ties proofs to exact Python text. On four selected integer contracts, both Python--Lean and Nagini proved all four and accepted no false variants.
 
 \section{Which claim is being checked?}
 Consider a ready task that could finish on processor 0 in one tick. Processor 1 is forbidden. A scan that takes the minimum of two completion times appears reasonable until the query for processor 1 raises an exception. A compiler that reproduces the exception faithfully has done its job. The scheduler has failed to place the task. Both conclusions can hold on exactly the same input.
@@ -83,7 +83,7 @@ This question arises in SAGA, a framework for comparing task-graph schedulers~\c
 \tabtitle{1}{Evidence and the question each result answers}
 {\tabstyle\begin{tabularx}{\linewidth}{@{}L{1.22in}X L{2.28in}@{}}\toprule
 Evidence & Question & Result in this study\\\midrule
-Closed theorem & Does a formal translation preserve its specified observation? & All accepted integer strings, with five concrete parse witnesses.\\
+Closed theorem & Does a formal translation preserve its specified observation? & Two integer grammars with nine expression and two loop witnesses.\\
 Conditional theorem & Which assumptions guarantee complete, feasible HEFT placement? & An exact boundary for the original and a weaker sufficient condition for the fix.\\
 Bounded comparison & What did actual Python and Lean executions return? & Agreement on both revisions' graph runs, including failure prefixes.\\\bottomrule
 \end{tabularx}}
@@ -98,7 +98,7 @@ For literal source text $s$, let $P(s)$ be a partial parser in Lean, $I$ an inde
  \forall\, a:\mathrm{List}(\mathbb Z),\quad
  \Obs(C(L(d)),a)=\operatorname{encode}(I(d,a)).
 \]
-The conclusion observes an integer result or exception class. Incorrect arity produces a type error. A generated equality establishes the premise by reducing the parser on the exact string. A generator that proposed a different syntax tree would have to prove the wrong equality. A rejected string cannot earn a certificate through agreement on rejection.
+The conclusion observes an integer result or exception class. This expression route rejects incorrect arity with a type error. A generated equality establishes the premise by reducing the parser on the exact string. A generator that proposed a different syntax tree would have to prove the wrong equality. A rejected string cannot earn a certificate through agreement on rejection.
 
 The grammar accepts one isolated function with positional parameters, restricted annotations and docstrings, an optional negative guard, and a return. Expressions include arithmetic, signed floor division and remainder, conditional expressions and explicit value errors. Variable lookup and exception propagation are defined independently of the target heap and primitive dispatcher. Structural induction handles arithmetic and lazy selection. A separate arithmetic theorem states that, for $y\ne0$, the joint quotient and remainder are characterized by
 \[
@@ -108,7 +108,9 @@ The grammar accepts one isolated function with positional parameters, restricted
    y<r\le0 & y<0 .
  \end{cases}
 \]
-Of the five \file{PyLean/TextFixtures.lean}{parse witnesses}, three are arithmetic fixtures and two are original development definitions. For triangular numbers we transfer the successor recurrence. For signum we prove that the result belongs to $[-1,1]$ on integers, even though the original annotation says \src{float}. A separate suite of 12 definitions on $9^2$ input pairs gave 972 agreements with CPython, including 36 zero-divisor exceptions. Correctness of the grammar as an account of CPython, source selection and unshadowed builtins remain external.
+The \file{PyLean/TextFixtures.lean}{first five parse witnesses} cover three fixtures and two algorithms. We prove a triangular-number recurrence and a signum range of $[-1,1]$ on integers despite the latter's \src{float} annotation. Twelve definitions on $9^2$ input pairs gave 972 agreements with CPython, including 36 zero-divisor exceptions. Source selection, grammar adequacy and unshadowed builtins remain external.
+
+The \file{PyLean/FoldText.lean}{loop extension} compares a reference fold over $1,\ldots,n$ with a streaming loop calling compiled arithmetic expressions. Induction on the remaining length preserves exceptions without an external iteration budget. A prefix invariant proves the factorial recurrence on an original Python function for all $n\ge0$ and a separate theorem establishes \src{ValueError} for $n<0$. All 113 directed calls matched. A second loop proves the triangular sum. Section 9 adds four further exact definitions.
 
 \midhead{A wider compiler with a larger trusted boundary}
 For the general route a Python elaborator builds a program $m$ on a state containing an environment, heap, input references and an optional outcome. The interpreter $E$ walks structured commands. The compiler $K$ fuses continuations, implements iteration by folding and supplies recursively linked environments. Lean establishes
@@ -120,14 +122,14 @@ Induction on recursion depth then gives equality of module observations at equal
 This route shares primitive operations on both sides. A wrong primitive can therefore survive compilation and fail a Python test. A resource cutoff is an internal outcome, never evidence that Python raised the same exception. The replay observes a result or exception class and the contents of input arguments after the call. It omits exception messages, object identity in the return value, module effects and callbacks. This approach builds on translation validation~\cite{tv} and Lean's kernel~\cite{lean}. PySem~\cite{pysem} informed the design of separate semantics. We did not establish refinement to PySem.
 \newpage
 \section{The success boundary of an HEFT run}
-Let $G=(V,E)$ be a finite DAG, $P$ a finite ordered processor set and $A_v\subseteq P$ the eligible processors for task $v$. Processing time $w_{vp}$ is positive and transfer delay $c_{uv}(q,p)$ is nonnegative. The release time is $t_0$. The ledger $S$ records task IDs, processors and half-open intervals. It may already contain a safe partial schedule. An initial entry need not be greedy or start after the new release. Its own parents must already be safely placed.
+Let $G=(V,E)$ be a finite DAG, $P$ a finite ordered processor set and $A_v\subseteq P$ the eligible processors for task $v$. Processing time $w_{vp}$ is positive and transfer delay $c_{uv}(q,p)$ is nonnegative. All times, including feasible starts and the release $t_0$, are nonnegative integer ticks after exact scaling. The ledger $S$ records task IDs, processors and half-open intervals. It may already contain a safe partial schedule. An initial entry need not be greedy or start after the new release. Its own parents must already be safely placed.
 
 We take the graph in topological order, with distinct task and processor names. The normalized mean computation weights $\bar w_v$ are positive and mean communication weights $\bar c_{uv}$ nonnegative. Upward rank is computed over the graph itself,
 \[
  r(v)=\bar w_v+\max\bigl(\{0\}\cup
        \{\,\bar c_{vu}+r(u)\mid(v,u)\in E\,\}\bigr).
 \]
-The model stably sorts by decreasing rank. For every edge $v\to u$, positivity implies $r(v)>r(u)$. Lean proves this inequality from the recurrence and proves stability on ties. Multiplying all rank weights by a common positive integer scales every score equally and preserves order. This permits clearing rational denominators when the normalization is exact.
+A stable sort orders tasks by decreasing rank. For every edge $v\to u$, positivity implies $r(v)>r(u)$. Lean proves this inequality from the recurrence and proves stability on ties. Multiplying all rank weights by a common positive integer scales every score equally and preserves order. This permits clearing rational denominators when the normalization is exact.
 
 For an unscheduled task $v$, let $\mathcal F_v(S)$ be all pairs $(p,t)$ with $p\in A_v$, $t\ge t_0$, a free interval $[t,t+w_{vp})$ in $p$'s calendar, and $t\ge f_u+c_{uv}(p_u,p)$ for each parent $u$. Here $p_u,f_u$ denote the parent's processor and finish. On a finite calendar, an eligible processor always has a free tail after all arrivals. We require $A_v\ne\varnothing$ for each task.
 
@@ -178,7 +180,7 @@ Task 0 precedes tasks 1 and 2, both of which precede task 3. Workloads are $(2,2
 \figcap{1}{The \file{PyLean/DagWitness.lean}{kernel-checked witness} evaluates both HEFT models to 10 and proves a feasible alternative of 8. Feasibility alone refutes global optimality. The separate finite enumerator also finds 8.}
 
 \midhead{Other SAGA schedulers}
-A second driver exercised 24 exported and 15 nested scheduler classes. Of 4,056 calls, 2,888 met the respective validity checks. Some profiles test optional behavior a scheduler does not promise. Five Lean policies matched 390 Python calls, including 86 exceptions. A separate \file{artifacts/dags/lookahead.json}{two-task trace} shows a depth-one scheduler choosing a forecast of 4 even though the next forecast is 2. Its comparison reads the outer schedule's unchanged makespan. An uninstrumented rerun reproduces the result.
+Of 4,056 calls to 39 scheduler classes, 2,888 passed the respective checks, some of which test optional behavior. Five models matched 390 Python calls, including 86 exceptions. A \file{PyLean/DispatchWhole.lean}{shared induction} proves complete safe placement from an empty ledger and minimization of each policy's own score among legal appends in topological order. MCT, MST, MET and OLB assume unrestricted placement. FastestNode needs one eligible processor per task. A separate \file{artifacts/dags/lookahead.json}{depth-one trace} shows a scheduler choosing a forecast of 4 over 2 because it compares the unchanged outer schedule.
 \newpage
 \section{Transfer to unfamiliar programs}
 We fixed the population before extending the compiler. The \href{\repo/commit/ab393a6f4943d269bf98d0d160117b41894a6426}{first commitment} recorded paths, hashes, function names and source revisions. The \href{\repo/commit/f2b841e2582a3dac36c6b7485f1e5282ae38e886}{second} fixed the compiler arms and scoring before their evaluation. The independent baseline runners used separate locks. We sampled public, top-level functions with positional parameters. Distinct files supply development and evaluation material. The selector excludes identical syntax-tree bodies after docstring removal and files used in the earlier 120-routine study. It does not exclude semantic clones or prior exposure during language model training.
@@ -211,7 +213,7 @@ HumanEval, extended & 76 & 69 & 66 & 59 & 391 / 407 & 4.17 & 886\\\bottomrule
 \end{tabularx}}
 \note{Emit counts proposed translations before eligibility checks. Run counts routines with replay. All counts routines meeting the stricter criterion. Available calls were 1,262, 316 and 1,007 respectively.}
 
-The extension gained nine evaluation certificates and lost one. Only 103 of 316 available evaluation calls can be credited. Reporting $103/113$ alone would discard 203 unavailable observations. Ten calls hit model limits involving lists, floating-point operators or size. Only two of 380 production routines obtained certificates. The 12.5\% aggregate coverage masks this concentration.
+The extension gained nine evaluation certificates and lost one. Only 103 of 316 available calls matched. Reporting $103/113$ alone would omit 203 unexecuted probes. All 316 probes came from TheAlgorithms. The 76 production functions contributed none. Across both splits, only two of 380 production routines received certificates. Their fidelity cannot be estimated from this panel.
 
 \newpage
 \section{Discovering and proving mathematical laws}
@@ -241,12 +243,14 @@ For exponentiation by squaring, a hand-written induction connects the generated 
 Finally, for a finite binary64 value decoded as $n/d$, $d>0$, Lean proves that integer rounding returns $z$ with $2|n-zd|\le d$ and $z$ even at equality. NaN and infinity have distinct error theorems. The bit interface remains trusted. This theorem does not extend to all IEEE operations.
 \newpage
 \section{Comparisons and their limits}
-The alternative systems solve different problems. We used their actual frontends, translators or verifiers where available and retained failures in the denominator. The common splits support paired counts. They do not by themselves create equivalent mathematical objectives. Table 6 separates the endpoints and reports the dedicated workers, whose results can differ from those of a resource-constrained local machine.
+We compared the systems on the same subjects. A new definition must elaborate in Lean to count in the three elaboration rows. This is a weaker question than source equivalence. The last two verifier rows ask different questions on a smaller, shared sample.
 
 \tabtitle{6}{Independent tools on the frozen populations}
 {\tabstyle\begin{tabularx}{\linewidth}{@{}Xrrr@{}}\toprule
 Endpoint & Development & Held out & HumanEval\\\midrule
 PastaLean, named IR~\cite{pasta} & 760 / 800 & 188 / 200 & 164 / 164\\
+PastaLean, elaborated & 193 / 800 & 52 / 200 & 131 / 164\\
+Python--Lean, elaborated & 133 / 800 & 37 / 200 & 76 / 164\\
 Leanfran, elaborated~\cite{leanfran} & 6 / 800 & 1 / 200 & 4 / 164\\
 Nagini, translation failures~\cite{nagini} & 12 / 12 & 12 / 12 & 3 / 3\\
 ESBMC, bounded failures~\cite{esbmc} & 4 / 12 & 1 / 12 & 1 / 3\\\bottomrule
@@ -254,9 +258,9 @@ ESBMC, bounded failures~\cite{esbmc} & 4 / 12 & 1 / 12 & 1 / 3\\\bottomrule
 \note{The last two rows use the same deterministic sample of up to three subjects per project per split, with a 30-second limit per call. A reported failure is not necessarily a program defect.}
 
 \midhead{Translators}
-The strict PastaLean frontend retained the named function in 948 of 1,000 cases. We reuse it in the arithmetic and HEFT paths. A separate \href{\repo/actions/runs/50033259327/job/154236206297}{full backend job} built Mathlib and \src{py2lean}. Its executable comparison was still running at this snapshot, so we report no backend rate. The Leanfran adapter calls the upstream translator and runtime, using Lean 4.36 instead of the upstream 4.35 pin. On the held-out set, its adapter rejected 85 declarations, the translator rejected 114 and one elaborated. That routine used nested lists and was rejected by Python--Lean.
+The strict PastaLean frontend retained 948 names in 1,000 functions. Its \href{\repo/actions/runs/50033259327/job/154236206297}{full backend} led on elaboration in all three splits. On evaluation, 52 elaborated, 118 failed the Lean check, 18 failed translation and 12 produced tool errors. The evaluation split took 399 s and reached 14,935 MiB sampled RSS. The post-hoc \file{artifacts/elaboration.json}{common check} elaborated every Python--Lean emission, including 12 outside the evaluation domain gate. Of 200 cases, 29 elaborated in both, 23 only in PastaLean, eight only in Python--Lean and 140 in neither. There was no behavioral replay of the PastaLean outputs.
 
-Across the three populations, 27 calls could run in both Leanfran and Python--Lean. Each matched Python on its respective observation, with Leanfran checking return values or exception classes and our adapter also checking argument contents. None of these shared calls came from the held-out partition. The data therefore cannot rank the systems by fidelity on new inputs.
+Leanfran used Lean 4.36 instead of its 4.35 pin. In evaluation its adapter rejected 85 cases, the translator rejected 114 and one elaborated. Across all populations, the 27 calls shared with Python--Lean matched CPython on their respective observations. Leanfran omitted input poststate. No shared call came from evaluation. Different toolchains, helper linking and batching limit comparisons.
 
 \midhead{Verifiers and direct formalization}
 Nagini verified a signum range contract and left an intentionally false bound unproved. It rejected both triangular-number variants at translation. The signum contract kept the original float annotation, whereas the Lean proof uses integer arguments. On an additional GCD control, Nagini flagged the remainder precondition and ESBMC found a zero-divisor execution. ESBMC used unwind 16. Of its six reported panel failures, three involved unsupported operations, one an intended exception and two inconclusive diagnostics. The other outcomes were 19 tool errors and two timeouts.
@@ -264,12 +268,66 @@ Nagini verified a signum range contract and left an intentionally false bound un
 A separate LLM agent received five fixed development tasks and the original Python bodies, without the framework translations. It produced checked hand translations for triangular numbers, exponentiation, signum, parity and positive GCD. All 22 integer calls and a Boolean exception case matched. Five other inputs were outside the chosen types. These are five targeted successes with supplied goals and unverified transcription. They do not estimate success on unseen code or establish a cost advantage for automation.
 
 \newpage
+\section{What the failed calls revealed}
+The extended compiler matched 824 of 860 calls. The \file{docs/refinement.md}{follow-up} used the 36 failures on 13 functions as development examples. We kept sources and arguments fixed, added typed observations for mixed lists and raised the iteration budget to 16,384 for two failing cases. The results measure changes to the whole pipeline.
+
+\tabtitle{7}{Cumulative replay on the same 36 known failures}
+{\tabstyle\begin{tabularx}{\linewidth}{@{}Xrr@{}}\toprule
+Last change included & Repaired & Outstanding\\\midrule
+Finite float division, character indexing, recursion and budgets & 16 & 20\\
+Compensated summation of floating-point generators & 18 & 18\\
+Mixed-type lists, aliasing and mutable matrix rows & 35 & 1\\
+A streaming reduction for filtered integer ranges & \tick{36} & 0\\\bottomrule
+\end{tabularx}}
+\note{Each row retains earlier repairs. The archive includes every failure set. These inputs are no longer unseen.}
+
+\midhead{Two implementation details that affect the answer}
+For a finite pair of floating-point values, scaling to a common dyadic denominator makes it possible to compute an integer residual, then correct its sign and the quotient. We prove the underlying integer decomposition and the exception on division by zero. Native binary64 operations and bit conversion remain trusted. Two series also required a compensated sum following the \href{https://github.com/python/cpython/blob/v3.13.18/Python/bltinmodule.c\#L2676-L2728}{CPython 3.13.18 implementation}. A one-bit difference fails the observer.
+
+A matrix comprehension that creates a fresh row on each iteration requires distinct addresses. A write through either alias of a shared row must instead affect both views. Lean checks both cases. We also test appending a float through an alias of an integer list.
+
+\midhead{A large range without a large temporary list}
+The last failing example, \src{e0131.4}, traverses 16,775,168 indices in a perfect-number test. The old implementation materialized the range and stopped at a limit of 100,000. For an accumulator type $A$ and an update $f:A\times\mathbb Z\to A+\mathsf{Error}$, the \file{PyLean/Streaming.lean}{streaming theorem} states
+\[
+ \mathsf{stream}(f,d,n,i,z)=
+ \mathsf{foldM}(f,z,[i,i+d,\ldots,i+(n-1)d]).
+\]
+For $n=0$ both sides return $z$. Otherwise the first step either returns the same error or produces a new accumulator to which induction applies. The theorem permits negative strides. Recognizing the corresponding generator expression in Python remains a frontend obligation.
+
+The \file{artifacts/sweep.json}{final sweep} regenerated all 194 previously certified declarations. It matched all 860 previously executable observations and 185 additional directed checks. The run took 121.96 s and reached 883.6 MiB sampled peak RSS on a shared host. The remaining 1,725 of 2,585 available calls were outside this replay. Table 4 remains the estimate of generalization.
+
+A \file{artifacts/supplement.json}{later study} supplied 26 new calls to the three evaluation certificates without literal probes. Four differences exposed a missing sum over stored float lists. Extending the compensated update resolved those four. The final check matched all 26 and the 44 original calls whose generated code changed.
+
+\newpage
+\section{From fitted formulas to application contracts}
+Can discovery and source validation be combined without trusting a learned expression? We selected two development files from TheAlgorithms/Python~\cite{corpus}. A word-search routine encodes grid coordinates as integers. A heap implementation in Prim's algorithm computes parent and child indices. Two selected functions belong to the 1,000-function panel. Two are additional helpers in the same heap file. We use all four original definition strings.
+
+\midhead{A conjecture generator with an independent check}
+For a polynomial with $p$ variables and proposed degree $d$, the \file{pythonlean/laws.py}{generator} samples the integer simplex $\{\alpha\in\mathbb N^p:\sum_i\alpha_i\le d\}$. In increasing order of total degree, the Newton coefficient at $\alpha$ is the remaining residual after subtracting all lower terms evaluated there. The basis function $\prod_i\binom{x_i}{\alpha_i}$ equals one at its own point and zero at earlier points. Exact rational expansion gives a candidate in ordinary powers. We reject nonintegral coefficients.
+
+On three definitions, Lean separately checks the parse, the proposed polynomial for every integer input, its value after compilation and an identity for the change under an arbitrary shift. The parent function uses floor division and receives a separate proof. A negative control exposes why finite fitting cannot suffice. The polynomial
+\[
+      x(x+1)(x-2)(x-5)(x+5)(x+2)(x-1)
+\]
+vanishes at every training and challenge point of the constant fit. It takes the value $-1920$ at $x=3$. The generator proposes zero and Lean rejects the universal claim.
+
+\midhead{Two independent functional requirements}
+The grid key is $K(i,j)=mni+j$ for a board of height $m$ and width $n$. If $m>0$ and $0\le j,l<n$, Lean proves $K(i,j)=K(k,l)$ exactly when $i=k$ and $j=l$. The proof bounds the entire column offset by a single row increment. A collision at $(0,3)$ and $(1,0)$ when $m=1,n=3$ demonstrates why column bounds matter. This is a statement about key uniqueness, independent of whether the search visits the correct cells.
+
+For every nonnegative heap position $i$, the two children $l,r$ satisfy $i<l$, $r=l+1$ and $\mathsf{parent}(l)=\mathsf{parent}(r)=i$. The \file{PyLean/IndexContracts.lean}{composition proof} uses independently checked contracts for each call. It holds in the source semantics and again for the three compiled functions. Correctness of the surrounding priority queue and spanning-tree algorithm remains open.
+
+\midhead{Matched comparison with Nagini}
+For each function, we supplied the same integer postcondition and a false variant substituting $z+1$ for result $z$. For example, the parent of position $x$ must satisfy $2z<x\le2z+2$. We checked both predicates on 640 inputs. On a \href{\repo/actions/runs/50043846241}{dedicated worker}, both tools proved all four true goals and no mutant with two logical CPUs, a sampled 2\,GiB RSS limit and 30 seconds per case. Checking the true goals took 9.89 s in Lean and 41.69 s in Nagini. Peak RSS was 1,142 and 958 MiB respectively. One local Nagini mutant timed out.
+
+Nagini reads annotated Python. Lean checks generated proofs using a prebuilt parser and a supplied division lemma. These timings include fresh process startup and exclude setup, input generation and proof design. Four selected examples cannot establish general speed or proof superiority.
+
+\newpage
 \section{Reproduction and open obligations}
 \emphhead{Audit trail}
-The \href{\repo/tree/\rev}{release snapshot} includes the pins, split manifests, tests, CI and observations~\cite{artifact}. With CPython 3.13 on Linux, Lean 4.36, JDK 21 and Rust 1.90, run \src{make bootstrap} and \src{make full}. Separate \file{docs/competitors.md}{comparison workflows} install the alternative systems. A second \href{\repo/actions/runs/50034476719}{transfer run} reproduced all six deterministic reports byte for byte. The main audit checks 118 declarations against Lean's standard logical dependencies. Generated batches carry separate dependency checks. Runtime and RSS vary. These are individual runs, with process-tree RSS sampled at roughly 10\,ms intervals. Shared pages can be counted twice and short peaks missed.
+The \href{\repo/tree/\rev}{release snapshot} includes the pins, split manifests, tests, CI and observations~\cite{artifact}. With CPython 3.13 on Linux, Lean 4.36, JDK 21 and Rust 1.90, run \src{make bootstrap} and \src{make full}. Separate \file{docs/competitors.md}{comparison workflows} install the alternative systems. A second \href{\repo/actions/runs/50034476719}{transfer run} reproduced all six deterministic reports byte for byte. The main audit checks 165 declarations against Lean's standard logical dependencies. Generated batches carry separate dependency checks. Runtime and RSS vary. These are individual runs, with process-tree RSS sampled at roughly 10\,ms intervals. Shared pages can be counted twice and short peaks missed.
 
 \emphhead{Remaining obligations}
-The widest gap is at the Python boundary. The general compiler assumes closed-world bindings and uses flat integer containers, selected string and library operations, restricted exceptions and plain record methods. Replay caps recursion at 128 and loops at 1,024 iterations. Descriptors, general alias graphs, imports with effects, complex container types and full IEEE semantics remain open. The HEFT proofs still rely on graph extraction, normalized rank inputs and exact comparisons. The \file{artifacts/pr75/rounding.json}{saved example at $2^{53}$} shows why finite precision matters. Our checks cover multiple scheduler applications but do not certify an entire Python package.
+The widest gap is at the Python boundary. The frozen compiler assumes closed-world bindings and uses flat integer containers, selected string and library operations, restricted exceptions and plain record methods. Replay caps recursion at 128 and loops at 1,024 iterations. Descriptors, general alias graphs, imports with effects, complex container types and full IEEE semantics remain open. The HEFT proofs still rely on graph extraction, normalized rank inputs and exact comparisons. The \file{artifacts/pr75/rounding.json}{saved example at $2^{53}$} shows why finite precision matters. Our checks cover multiple scheduler applications but do not certify an entire Python package.
 
 \emphhead{Conclusion}
 The strongest result is a precise explanation of when HEFT fails and what its correction guarantees. General verification remains far from 95\% coverage. The next experiment should target package-level bindings and heap contracts, then freeze fresh projects and match both specifications and budgets across tools. The available results do not establish overall leadership.
@@ -308,7 +366,7 @@ M. Eilers and P. M\"uller.
 \href{https://doi.org/10.1007/978-3-319-96145-3_33}{Nagini: A Static Verifier for Python}.
 \emph{CAV}, 596--603, 2018.
 \bibitem{artifact}
-ANRGUSC. \href{\repo/tree/\rev}{Python--Lean, 4b3782c}. Code, proofs, experimental records and \href{\dashurl}{interactive dashboard}, 2026.
+ANRGUSC. \href{\repo/tree/\rev}{Python--Lean, a6d364c}. Code, proofs, experimental records and \href{\dashurl}{interactive dashboard}, 2026.
 \bibitem{tv}
 A. Pnueli, M. Siegel and E. Singerman.
 \href{https://dblp.org/rec/conf/tacas/PnueliSS98.html}{Translation Validation}. \emph{TACAS}, 151--166, 1998.
