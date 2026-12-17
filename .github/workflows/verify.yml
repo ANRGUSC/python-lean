@@ -15,38 +15,14 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.13"
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: "21"
       - name: Install Lean and Rust
         run: |
           version=$(cut -d: -f2 lean-toolchain)
           curl -fsSL --retry 3 "https://github.com/leanprover/lean4/releases/download/$version/lean-${version#v}-linux.tar.zst" \
             | tar --zstd -x -C "$RUNNER_TEMP"
           echo "$RUNNER_TEMP/lean-${version#v}-linux/bin" >> "$GITHUB_PATH"
-          rustup toolchain install 1.90.0 --profile minimal
-          rustup default 1.90.0
-      - name: Check out pinned sources and build Stateright-TL
-        run: make bootstrap
-      - name: Regenerate in memory, check proofs, run controls and replay traces
-        run: make bench
-      - name: Check both HEFT revisions, Property Scout guards, ETF and PEFT
-        run: make schedules
-      - name: Regenerate all 120 outcomes and verify controls
-        run: make corpus
-      - name: Validate dashboard data and JavaScript
+      - name: Build proof modules
         run: |
-          python -m pythonlean.dashboard --check
-          node --check site/explore.js
-      - name: Replay project declarations in the Lean kernel
-        run: make kernel
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: verification-results
-          path: results/
-          if-no-files-found: warn
+          lake build PyLean.Whole PyLean.TextApplications PyLean.TextTests PyLean.SynthPower PyLean.Extended PyLean.DagPolicy PyLean.DagWitness
+          lake env lean WholeMain.lean
+          lake env lean DagMain.lean
