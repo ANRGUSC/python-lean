@@ -178,3 +178,14 @@ open PyLean PyLean.Heft
 #print axioms PyLean.Heft.Hybrid.optimal
 #print axioms PyLean.Heft.Hybrid.first_failure
 #print axioms PyLean.Heft.Hybrid.pair
+#print axioms PyLean.Replace.fusion
+#print axioms PyLean.Replace.excluded
+#print axioms PyLean.Replace.Generated.exact_source
+#print axioms PyLean.Replace.Markup.correctness
+#print axioms PyLean.Replace.Markup.bounded
+#print axioms PyLean.Text.PairLoop.preserves
+#print axioms PyLean.Text.PairLoop.Generated.translation
+#print axioms PyLean.Text.PairLoop.Generated.application
+#print axioms PyLean.Text.PairLoop.Generated.negative
+#print axioms PyLean.Text.PairLoop.Derangement.exact_count
+#print axioms PyLean.Text.PairLoop.Derangement.positive

@@ -19,3 +19,5 @@ import PyLean.FoldExamples
 import PyLean.Packages
 import PyLean.Ledger
 import PyLean.Hybrid
+import PyLean.EscapeSpec
+import PyLean.DerangementSpec

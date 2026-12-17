@@ -1,0 +1,18 @@
+{
+  "enumerated": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "integers": 106,
+  "output_sha256": "317c2d404e9880b29f6050321111e999c73e37000a7c62a9e1e8262f5ae6b166",
+  "rejected_mutants": 2,
+  "strings": 400
+}
