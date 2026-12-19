@@ -92,3 +92,7 @@ lake env lean /tmp/Post.lean
 ```
 
 For a smaller independent translation check, run `python -m pythonlean.generate --pure examples/arithmetic.py`. This route checks Leanfran output against reflected PastaLean syntax. See the [supported fragment and trust assumptions](docs/framework.md), [baseline comparisons](docs/benchmark.md), [original HEFT experiment](docs/experiment.md) and [original design brief](docs/brief.md).
+
+## Contributing
+
+We welcome contributions, including AI-assisted work. See [CONTRIBUTING.md](CONTRIBUTING.md) for project-specific starting points and review guidelines.
